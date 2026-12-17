@@ -38,6 +38,7 @@ if [ "$mode" != --local ]; then
   fi
 fi
 if [ "$mode" = --view ]; then exit 0; fi
+git --no-pager show "$main:BRAIN.md" | sed -n '/^## Poster assignments$/,/^## Check that laptops agree$/{ /^## Check that laptops agree$/d; p; }'
 git status --short --branch
 echo 'Local-only and main-only commit counts'
 git rev-list --left-right --count HEAD..."$main"
