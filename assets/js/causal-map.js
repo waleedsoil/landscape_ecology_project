@@ -40,7 +40,7 @@ var NODES = [
     m: 'Not measured; calculated from the DGM and the sun position (see the simulator).',
     d: 'Direct beam radiation received by the slope surface above the canopy.' },
   { id: 'can', cat: 'nrg', s: 'Canopy|closure', l: 'Canopy closure in winter', meas: true,
-    m: 'GLAMA hemispherical photos; canopy openness is its inverse.',
+    m: 'Sky fraction of one upward phone photo per plot (GLAMA, no fisheye lens); canopy openness is its inverse.',
     d: 'How much of the sky the crowns cover in November and December.' },
   { id: 'lgt', cat: 'nrg', s: 'Light at the|forest floor', l: 'Light at the forest floor', meas: true,
     m: 'HOBO Pendant at 2 m (lux), 1 per plot.',

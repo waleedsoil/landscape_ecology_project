@@ -11,7 +11,7 @@
 window.G4_RESULTS = {
   note: '',   // for example 'Microclimate: means of the 5 clear days, 27 Nov – 9 Dec. Soil: 3 Dec, 4 replicates per plot.'
 
-  open:  { unit: '%',   'N-C': null, 'N-D': null, 'S-C': null, 'S-D': null },  // canopy openness, GLAMA photo at the Pendant
+  open:  { unit: '%',   'N-C': null, 'N-D': null, 'S-C': null, 'S-D': null },  // sky fraction, one upward phone photo per plot, GLAMA
   lgt:   { unit: 'lux', 'N-C': null, 'N-D': null, 'S-C': null, 'S-D': null },  // light at the floor, HOBO Pendant 2 m, daytime mean
   tair:  { unit: 'K',   'N-C': null, 'N-D': null, 'S-C': null, 'S-D': null },  // air temperature daily range at 1 m, HOBO Pro v2
   tsur:  { unit: 'K',   'N-C': null, 'N-D': null, 'S-C': null, 'S-D': null },  // surface temperature daily range at +2 cm, TOMST

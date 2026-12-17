@@ -57,7 +57,7 @@
     <thead><tr><th>Parameter</th><th>Instrument and placement</th><th class="n">Per plot</th><th>Why we measure it</th><th>Tests</th></tr></thead>
     <tbody>
       <tr><td data-l="Parameter">Light at the forest floor</td><td data-l="Instrument and placement">HOBO Pendant, 2 m, level, on a pole in the middle of the triangle</td><td class="n" data-l="Per plot">1</td><td data-l="Why">Radiation is the mechanism behind both the aspect and the canopy effect.</td><td data-l="Tests">H1, H2</td></tr>
-      <tr><td data-l="Parameter">Canopy openness</td><td data-l="Instrument and placement">GLAMA smartphone hemispherical photo at the Pendant</td><td class="n" data-l="Per plot">1</td><td data-l="Why">Measures the forest-type contrast (evergreen vs leaf-off) instead of assuming it.</td><td data-l="Tests">H1, H2</td></tr>
+      <tr><td data-l="Parameter">Canopy openness (sky fraction)</td><td data-l="Instrument and placement">One upward smartphone photo per plot, no fisheye lens, analysed with GLAMA (10 Dec)</td><td class="n" data-l="Per plot">1</td><td data-l="Why">Measures the forest-type contrast (evergreen vs leaf-off) instead of assuming it.</td><td data-l="Tests">H1, H2</td></tr>
       <tr><td data-l="Parameter">Air temperature and relative humidity at 1 m</td><td data-l="Instrument and placement">HOBO Pro v2 on a tree at each triangle corner, in a home-made plastic rain shield</td><td class="n" data-l="Per plot">3</td><td data-l="Why">Standard height for stand climate; shows how strongly each canopy buffers temperature; humidity controls drying of litter and soil.</td><td data-l="Tests">H1, H2</td></tr>
       <tr><td data-l="Parameter">Air +15 cm, surface +2 cm, soil −6 cm temperature; soil moisture 0–15 cm</td><td data-l="Instrument and placement">TOMST TMS-4 next to each HOBO Pro v2, pushed into the mineral soil</td><td class="n" data-l="Per plot">3</td><td data-l="Why">The ground surface is where radiation is absorbed and litter decomposes; aspect and canopy effects are largest here.</td><td data-l="Tests">H1, H2</td></tr>
       <tr><td data-l="Parameter">Litter and O-horizon thickness, humus form</td><td data-l="Instrument and placement">Folding ruler at the 4 soil replicates and in the profile</td><td class="n" data-l="Per plot">4 + profile</td><td data-l="Why">Integrates years of litter input and decomposition; the humus form (mull, moder, mor) shows how much earthworms mix.</td><td data-l="Tests">H1, H2</td></tr>
@@ -75,7 +75,7 @@
   <h2>The same sensors at every plot</h2>
   <div class="two">
     <div class="ladder" role="group" aria-label="Vertical sensor profile">
-      <div class="rung"><b>2 m</b><div><span>HOBO Pendant</span><small>One per plot, on a pole in the middle of the triangle · light (lux) and air temperature · GLAMA photo here</small></div></div>
+      <div class="rung"><b>2 m</b><div><span>HOBO Pendant</span><small>One per plot, on a pole in the middle of the triangle · light (lux) and air temperature</small></div></div>
       <div class="rung"><b>1 m</b><div><span>HOBO Pro v2</span><small>Three per plot, on trees at the triangle corners · air temperature and relative humidity, in a plastic rain shield</small></div></div>
       <div class="rung"><b>+15 cm</b><div><span>TOMST TMS-4</span><small>Three per plot, next to the HOBO Pro v2 · near-ground air temperature</small></div></div>
       <div class="rung"><b>+2 cm</b><div><span>TOMST TMS-4</span><small>Surface temperature</small></div></div>
@@ -150,9 +150,9 @@
 <section class="band pan" id="fieldwork"><div class="wrap">
   <h2>Three field days</h2>
   <ol class="days">
-    <li><div class="dt">Thu 26 Nov<small>09:00–16:00 · installation</small></div><p>Mark the plots on the contour; install per plot a triangle with 3 HOBO Pro v2 on trees at 1 m and 3 TOMST next to them, and 1 Pendant at 2 m in the middle; GLAMA photos; GPS, slope, aspect and stand description.</p></li>
+    <li><div class="dt">Thu 26 Nov<small>09:00–16:00 · installation</small></div><p>Mark the plots on the contour; install per plot a triangle with 3 HOBO Pro v2 on trees at 1 m and 3 TOMST next to them, and 1 Pendant at 2 m in the middle; GPS, slope, aspect and stand description.</p></li>
     <li><div class="dt">Thu 3 Dec<small>09:00–16:00 · vegetation and soils</small></div><p>Spade pit and 4 auger cores per plot: horizons, texture, O-horizon, humus form; 32 pH samples; check the loggers.</p></li>
-    <li><div class="dt">Thu 10 Dec<small>09:00–12:00 · deinstallation</small></div><p>Retrieve all loggers and read them out with TOMST Lolly and HOBOware. No soil work is left for this half day.</p></li>
+    <li><div class="dt">Thu 10 Dec<small>09:00–12:00 · deinstallation</small></div><p>Take one upward photo per plot for GLAMA, then retrieve all loggers and read them out with TOMST Lolly and HOBOware. No soil work is left for this half day.</p></li>
   </ol>
 </div></section>
 
@@ -180,7 +180,7 @@
     <li>GPS, compass, clinometer, measuring tape, folding ruler, flagging tape</li>
     <li>Spade, auger, 4 soil cylinders</li>
     <li>32 sample bags and a marker; pH meter and distilled water in the lab</li>
-    <li>Smartphone with the GLAMA app</li>
+    <li>Smartphone with the GLAMA app (no fisheye lens: sky fraction of the camera’s view, for comparing plots only)</li>
   </ul>
 </div></section>
 
