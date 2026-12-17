@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aspect and forest type in early winter · Group 4</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#163d34;background:#f8f7ef;font:17px/1.42 'Segoe UI',sans-serif}
+article{max-width:1450px;margin:auto;padding:3.5%}header{border-top:9px solid;padding:18px 0}
+small,footer{font-weight:700;letter-spacing:.1em;font-size:.78em;text-transform:uppercase}
+small{display:flex;justify-content:space-between}b{color:#984118}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.07;margin:.4em 0}
+h1{font-size:clamp(34px,4.6vw,74px);max-width:21em}h2{font-size:1.65em}
+main{display:grid;grid-template-columns:1fr 1.14fr 1.2fr;gap:3%}
+section,footer{border-top:2px solid;padding-top:12px}p{margin:.65em 0 1em}
+img{width:100%;display:block}figure{margin:1em 0}figcaption{font-size:.87em;margin-top:8px}
+.row{display:grid;grid-template-columns:3em 1fr 4em;align-items:center;margin:.38em 0;font-variant-numeric:tabular-nums}
+.row span{text-align:right}.row i{height:1.05em;background:#1f6a44}.row.d i{background:#c9650f}
+.metric{font:2.7em Georgia;color:#984118}footer{margin-top:24px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:6px 0;border-bottom:1px solid #bdc9be}th:first-child{text-align:left}
+@media(max-width:850px){main{display:block}section{margin-top:20px}}
+@media print{body{print-color-adjust:exact;font-size:1.28vw}main{display:grid}article{padding:1%}h1{font-size:4vw}}
+</style>
+<article>
+<header><small>Landscape ecology · Göttingen · Group 4 <b>Working draft · 17 Dec 2026</b></small>
+<h1>South-facing plots received more light, but topsoil temperatures varied little</h1>
+Amatulifa · Waleed · Pramodya · Muhammad &nbsp; / &nbsp; Forest Botanical Garden, Göttingen</header>
+<main>
+<section><small>01 &nbsp; Field design</small>
+<h2>Does the light difference reach the soil?</h2>
+<p>We compared north- and south-facing slopes under coniferous and deciduous canopies. We expected stronger contrasts on clear days and less light under conifers.</p>
+<p>Four plots on one contour each held three TOMST probes, three HOBO Pro loggers and one HOBO Pendant. We compared 13 complete days from 27 November to 9 December 2026.</p>
+<figure><img src="../output/figures/2_daily_course.png" alt="Daily light peaks near noon. Temperature curves flatten with depth."><figcaption>Mean daily cycles in local time. Solid lines show north-facing plots and dashed lines show south-facing plots.</figcaption></figure>
+</section>
+<section><small>02 &nbsp; Microclimate</small>
+<h2>More light on both southern plots</h2>
+<div class="metric" id="difference"></div>
+Mean south minus north, averaged across forest types
+<figure><div id="light"></div><figcaption>Mean illuminance at 2 m, 08:00–16:00 CET, in lux. N and S denote aspect. C and D denote coniferous and deciduous forest.</figcaption></figure>
+<h2>Daily temperature range</h2>
+<table><thead><tr><th>Plot</th><th>Air</th><th>Surface</th><th>Soil</th></tr></thead><tbody id="ranges"></tbody></table>
+<figcaption>Mean daily maximum minus minimum (K) at 1 m, 2 cm above ground and 6 cm below ground.</figcaption>
+<p>Both southern plots had larger mean daily air temperature ranges than their northern counterparts. At 6 cm depth, the contrast reversed. Mean daily soil ranges were 0.44–0.59 K.</p>
+<h2>One afternoon stood out</h2>
+<p>The southern plot was brighter on 9 of 13 days under conifers and 12 of 13 under deciduous trees. Both differences peaked on 5 December, when station cloud cover fell from 8/8 at 08:00 to 0/8 at 15:00 CET.</p>
+</section>
+<section><small>03 &nbsp; Soil and interpretation</small>
+<h2>The pH contrast changed with aspect</h2>
+<figure><img src="../output/figures/4_soil_ph.png" alt="Soil pH by plot at two depths with four measurements per plot and depth."><figcaption>Soil pH in water. Points show individual samples and horizontal bars mark plot means.</figcaption></figure>
+<p>At 0–5 cm, mean pH was higher under conifers on the north slope (7.87 vs 7.66) and lower on the south slope (7.51 vs 7.73). The four deeper means clustered between 7.83 and 7.97.</p>
+<h2>What can we conclude?</h2>
+<p>Higher mean light on the southern slopes coincided with slightly smaller daily temperature ranges in the soil. The 13-day comparison leaves the clear-day prediction open.</p>
+<p>Each combination had one plot. Repeated days and sensors describe variation within plots. They cannot establish a general forest effect. Only seven of 16 soil profiles had both litter and O-horizon measurements, with no pairs in S-C.</p>
+</section>
+</main><footer>Group 4 field observations · Preliminary analysis · Verify against final run<br>
+Cloud cover · <a href="https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/hourly/cloudiness/recent/">DWD CDC, Göttingen 01691</a> · Provisional hourly records, converted to CET · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></footer>
+</article>
+<script src="../data/results.js"></script>
+<script>
+const plots=['N-C','N-D','S-C','S-D'], data=window.G4_RESULTS;
+const lux=plots.map(p=>data.lgt[p]);
+document.getElementById('difference').textContent='+'+Math.round((lux[2]+lux[3]-lux[0]-lux[1])/2)+' lux';
+plots.forEach((p,i)=>{
+  document.getElementById('light').insertAdjacentHTML('beforeend','<div class="row '+(i%2?'d':'')+'">'+p+'<i style="width:'+100*lux[i]/Math.max(...lux)+'%"></i><span>'+Math.round(lux[i]).toLocaleString('en-US')+'</span></div>');
+  document.getElementById('ranges').insertAdjacentHTML('beforeend','<tr><th>'+p+'</th>'+['tair','tsur','tsoil'].map(k=>'<td>'+data[k][p][0].toFixed(2)+'</td>').join('')+'</tr>');
+});
+</script></html>
