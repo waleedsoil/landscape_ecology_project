@@ -62,8 +62,10 @@ if ($mode eq '--enable' || ($mode eq '--auto' && $setting && $setting ne 'off'))
         if $mode ne '--enable' && $setting ne $login;
 }
 my %latest;
+my $refresh = time;
 for (my $page=1;;$page++) {
-    my $list = request('GET',"$issue?per_page=100&page=$page");
+    # Avoid a stale public response immediately after a member checks in.
+    my $list = request('GET',"$issue?per_page=100&page=$page&refresh=$refresh");
     for my $c (@$list) {
         my $name = $c->{user}{login};
         next unless grep { $_ eq $name } @team;
