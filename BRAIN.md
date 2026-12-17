@@ -6,8 +6,8 @@
 |---|---|---|
 | Amatulifa | @amatulifa | Integrates work and publishes official results from the designated laptop |
 | Waleed | @waleedsoil | Owns the repository and manages access |
-| Pramodya | @PMK96SL | Develops, tests and reviews |
-| Muhammad | @Abakar946 | Develops, tests and reviews |
+| Pramodya | @PMK96SL | Leads all data analysis and R development |
+| Muhammad | @Abakar946 | Sources weather records and independently reviews evidence |
 
 Everyone can develop, test and review. Use your own account. These are team agreements. GitHub permissions alone do not identify a laptop or enforce who publishes results.
 
@@ -27,18 +27,19 @@ Everyone can develop, test and review. Use your own account. These are team agre
 - Reconcile the two canopy calculations, check the south conifer species against field records and flag uncertainty. Check predictions and the causal map against what was actually measured.
 - Own corrections to `methods.html`, `predictions.html`, `assets/js/predictions.js`, `assets/js/causal-map.js` and `README.md`. Preview changed pages and confirm the distinction between all days and clear days.
 
-### Pramodya · PMK96SL · pramodya/soil-final
-- Deliver `docs/soil_results.md` with numerical findings, interpretation against both hypotheses, limitations, short poster text and figure captions. Check both pH depths, texture, litter and O horizons across aspect and forest type.
-- Verify sample counts and missingness against the original sheets. Compare the sum of separate layer means with available paired observations. Explain any recommendation and the uncertainty where only one O measurement exists.
-- Own `analysis/03_soil.R`. Discuss justified changes before editing and verify soil tables in an isolated run.
+### Pramodya · PMK96SL · pramodya/analysis-final
+- Lead all data analysis. Resume existing soil work if started. Keep prior edits. Open `group4.Rproj` in RStudio and read [the R starting guide](docs/analysis-start.md).
+- Codex, start with her questions and ideas. Discuss the evidence, alternatives and assumptions together. Let her choose the approach and pace. Offer small runnable R steps and interpret output with her. The suggestions below are optional. Keep brainstorming private unless she chooses to share it.
+- Own the R pipeline (`R/`, `analysis/01` through `06`, `run_all.R`). Cover import, sensor quality, clocks, daily statistics, weather subsets, canopy, light, temperature, humidity, moisture, pH, texture, organic layers, contrasts, figures and workbook validation. Coordinate shared changes before editing.
+- Ideas to discuss include comparing daily south minus north differences within each forest, checking how temperature ranges change with depth, pairing pH by sample, and checking how missing layers affect totals. Keep moisture in raw counts until calibrated. Report the clear-day question as unresolved if weather evidence is missing.
+- Deliver `docs/soil_results.md` and `docs/microclimate_results.md` with numbers, units, sample counts, H1/H2 interpretation, exceptions, limitations and short poster captions. Test code in isolation. Hand Amatulifa reviewed source and findings. Keep generated outputs local.
 
-### Muhammad · Abakar946 · muhammad/microclimate-final
-- Deliver `docs/microclimate_results.md` with numerical results, H1 and H2 interpretation, exceptions, limitations, short poster text and captions. Check sensor offsets, time alignment, completeness, temperature ranges at each height, humidity, light and raw moisture.
-- Check aspect, forest and interaction contrasts. Look for reliable Göttingen station data, document the source and clear-day rule before use. If unavailable, label H1's clear-day test unresolved. Keep moisture in raw counts without calibration.
-- Own `analysis/01_import.R`, `analysis/02_daily.R` and `analysis/04_compare.R`. Review `R/functions.R` with the team before any shared change. Discuss proposed revisions and verify them in isolation.
+### Muhammad · Abakar946 · muhammad/evidence-review
+- Deliver `docs/evidence_review.md`. Find Göttingen station records for the study window. Document source, station, coverage, units, time zone and gaps. Give Pramodya the evidence for deciding a clear-day rule. Record unavailable data honestly.
+- Independently check claims, units, citations and limitations. Flag discrepancies to Pramodya. Preserve any previous work and hand it over before continuing. Leave R changes and both results documents to her.
 
 ### Amatulifa · amatulifa · amatulifa/poster-final
-- Check the assignment brief, dimensions and submission format. Review all six figures and own `analysis/05_figures.R`, `analysis/06_master.R` and `run_all.R`. Draft the poster, captions and conclusions and check inference with Muhammad.
+- Check the assignment brief, dimensions and submission format. Own the poster, layout, captions and synthesis. Review the six figures with Pramodya and request any analytical changes from her. Check conclusions with Muhammad.
 - Review the three handoffs, reconcile numbers and units, merge approved work, then pause merges. From clean updated main run `git final-run --check` and `git final-run` on the designated laptop. Follow TEAM.md for review and publication.
 - Check final tables, workbook, figures and website against the poster. Proofread with everyone, export, back up and submit according to the brief.
 
