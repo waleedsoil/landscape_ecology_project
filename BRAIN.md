@@ -20,9 +20,19 @@ Everyone can develop, test and review. Use your own account. These are team agre
 
 ## Check that laptops agree
 
-After setup or a rules update, run `bash scripts/brain.sh` from the project root (or `git brain` with the local alias). Compare the first three lines in the team chat. Include your GitHub username and the time checked. Share only those lines, never credentials or a full configuration dump.
+See [public check-ins on issue #2](https://github.com/waleedsoil/landscape_ecology_project/issues/2) or run `git brain --view` for all four accounts. Each row represents the last successful report from that account. Multiple laptops using one account share one row. Missing or old reports leave current status unknown.
 
-The repository and main commit should agree when checked against the same revision. **MATCH** means the local instructions and report script match that revision. **DIFFERENT** can mean a draft edit or an older checkout. Preserve your work and review the differences before syncing. A matching report verifies files at that moment. Check account permissions separately.
+| Command | Effect |
+|---|---|
+| `git brain --enable` | Publish now and enable automatic check-ins in this clone for the signed-in account. |
+| `git brain` | Fetch, compare and show team status. If enabled, update your own public comment. |
+| `git brain --view` | Fetch and show the dashboard without posting. |
+| `git brain --local` | Fetch and show the original report without accessing the issue. |
+| `git brain --off` | Disable future posts in this clone. Existing comments remain on GitHub. |
+
+Use the same flags with `bash scripts/brain.sh` if the alias is missing. Enable only with the laptop user's consent. The public comment includes the account, check time, fetched main commit, brain comparison and whether HEAD includes that commit. GitHub may retain comment edit history. No private branch names, paths, local commit IDs or file contents are posted.
+
+Read the **Received** timestamp first. **OLD REVISION** means main has changed since that check, so the results refer to an earlier revision. **MATCH** compares AGENTS.md, BRAIN.md, TEAM.md and both reporting scripts. **DIFFERENT** can mean a draft edit or an older checkout. **INCLUDES** means the checked-out commit contains the reported main revision, including on a task branch. **BEHIND** means it lacks that revision. **UNKNOWN** can occur with shallow history. Preserve drafts and review differences before syncing. These checks do not certify a clean working tree, a particular physical device or a successful analysis.
 
 ## Live state
 
@@ -34,7 +44,7 @@ Every push updates its branch on GitHub. Main shows integrated work. Click a com
 bash scripts/brain.sh
 ```
 
-The report refreshes remote references and reads Git history on demand. It leaves local files and your current branch alone. It lists recent changes, pending branch work and analysis inputs changed since the latest marked final run. For full reachable history use `git log --all --name-status`. Keep meaningful commits when merging if individual changes matter. Deleted branches, rewritten history and unpushed work can leave gaps.
+The report fetches remote references without merging. After opt-in it also updates issue #2. It lists recent changes, pending branch work and analysis inputs changed since the latest marked final run. For full reachable history use `git log --all --name-status`. Deleted branches, rewritten history and unpushed work can leave gaps.
 
 ## Scientific baseline at d1761c3
 

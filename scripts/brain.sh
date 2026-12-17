@@ -9,13 +9,35 @@ esac
 git fetch --no-tags origin '+refs/heads/*:refs/remotes/origin/*' --prune --no-prune-tags || { echo 'Refresh failed. Check GitHub before editing.' >&2; exit 1; }
 main=refs/remotes/origin/main
 printf 'Repository: %s\nMain: %s\n' "$repo" "$(git rev-parse --verify "$main")"
-brain_files=(AGENTS.md BRAIN.md TEAM.md scripts/brain.sh)
+brain_files=(AGENTS.md BRAIN.md TEAM.md scripts/brain.sh scripts/checkin.pl)
 if git diff --quiet "$main" -- "${brain_files[@]}"; then
+  brain=MATCH
   echo 'Brain files: MATCH'
 else
+  brain=DIFFERENT
   echo 'Brain files: DIFFERENT or unavailable. Review before syncing.'
   git --no-pager diff --name-status "$main" -- "${brain_files[@]}"
 fi
+revision=$(git rev-parse --verify "$main")
+base=BEHIND
+if git merge-base --is-ancestor "$revision" HEAD; then
+  base=INCLUDES
+elif [ "$(git rev-parse --is-shallow-repository)" = true ]; then
+  base=UNKNOWN
+fi
+mode=${1:---auto}
+case "$mode" in
+  --off) git config --local brain.share off; echo 'Automatic check-ins disabled for this clone.'; exit 0 ;;
+  --auto|--enable|--view|--local) ;;
+  *) echo 'Usage: git brain [--enable | --view | --local | --off]' >&2; exit 2 ;;
+esac
+if [ "$mode" != --local ]; then
+  if ! perl scripts/checkin.pl "$mode" "$revision" "$brain" "$base"; then
+    echo 'Check-in unavailable. Verify Perl with JSON::PP, curl and GitHub sign-in. Do not rely on a cached status.' >&2
+    if [ "$mode" != --auto ]; then exit 1; fi
+  fi
+fi
+if [ "$mode" = --view ]; then exit 0; fi
 git status --short --branch
 echo 'Local-only and main-only commit counts'
 git rev-list --left-right --count HEAD..."$main"
