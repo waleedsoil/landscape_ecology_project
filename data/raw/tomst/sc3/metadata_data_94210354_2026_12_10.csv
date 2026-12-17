@@ -1,0 +1,2 @@
+file;serial;device;device_code;custom_name;site_name;note;latitude;longitude;altitude_m;downloaded_at;first_record;last_record;records;gaps;holes;photos;clock_diff_s;clock_diff_after_s;memory_used_pct;soil_calibration;download_scope;download_status;time_zone;faulty_verdict
+data_94210354_2026_12_10.csv;94210354;TMS-4;202;;;;;;;2026-12-10 10:42:35;2026-11-10 00:00:00;2026-12-10 09:30:00;1878;0;0;;14.8;0.8;37;;from_date:10.11.2026;complete;;

@@ -1,0 +1,29 @@
+file,instrument,serial,plot,replicate,position
+raw/hobo_pendant/NC.csv,HOBO Pendant,20494375,NC,,"pole, 2 m, triangle centre"
+raw/hobo_pendant/ND.csv,HOBO Pendant,20494389,ND,,"pole, 2 m, triangle centre"
+raw/hobo_pendant/SC.csv,HOBO Pendant,20494399,SC,,"pole, 2 m, triangle centre"
+raw/hobo_pendant/SD.csv,HOBO Pendant,20494400,SD,,"pole, 2 m, triangle centre"
+raw/hobo_prov2/V2-NC1.csv,HOBO Pro v2,20159244,NC,1,"tree, 1 m, triangle corner"
+raw/hobo_prov2/V2-NC2.csv,HOBO Pro v2,20159250,NC,2,"tree, 1 m, triangle corner"
+raw/hobo_prov2/V2-NC3.csv,HOBO Pro v2,20159246,NC,3,"tree, 1 m, triangle corner"
+raw/hobo_prov2/V2-ND1.csv,HOBO Pro v2,20159256,ND,1,"tree, 1 m, triangle corner"
+raw/hobo_prov2/V2-ND2.csv,HOBO Pro v2,20159251,ND,2,"tree, 1 m, triangle corner"
+raw/hobo_prov2/V2-ND3.csv,HOBO Pro v2,20159258,ND,3,"tree, 1 m, triangle corner"
+raw/hobo_prov2/V2-SC1.csv,HOBO Pro v2,20159253,SC,1,"tree, 1 m, triangle corner"
+raw/hobo_prov2/V2-SC2.csv,HOBO Pro v2,20159142,SC,2,"tree, 1 m, triangle corner"
+raw/hobo_prov2/V2-SC3.csv,HOBO Pro v2,20159242,SC,3,"tree, 1 m, triangle corner"
+raw/hobo_prov2/V2-SD1.csv,HOBO Pro v2,20159143,SD,1,"tree, 1 m, triangle corner"
+raw/hobo_prov2/V2-SD2.csv,HOBO Pro v2,20159243,SD,2,"tree, 1 m, triangle corner"
+raw/hobo_prov2/V2-SD3.csv,HOBO Pro v2,20159245,SD,3,"tree, 1 m, triangle corner"
+raw/tomst/nc1/data_95137649_2026_12_10.csv,TOMST TMS-4,95137649,NC,1,triangle corner
+raw/tomst/nc2/data_95137607_2026_12_10.csv,TOMST TMS-4,95137607,NC,2,triangle corner
+raw/tomst/nc3/data_95137611_2026_12_10.csv,TOMST TMS-4,95137611,NC,3,triangle corner
+raw/tomst/nd1/data_95328198_2026_12_10.csv,TOMST TMS-4,95328198,ND,1,triangle corner
+raw/tomst/nd2/data_95137615_2026_12_10_1.csv,TOMST TMS-4,95137615,ND,2,triangle corner
+raw/tomst/nd3/data_95141872_2026_12_10_1.csv,TOMST TMS-4,95141872,ND,3,triangle corner
+raw/tomst/sc1/data_95137609_2026_12_10.csv,TOMST TMS-4,95137609,SC,1,triangle corner
+raw/tomst/sc2/data_94210316_2026_12_10.csv,TOMST TMS-4,94210316,SC,2,triangle corner
+raw/tomst/sc3/data_94210354_2026_12_10.csv,TOMST TMS-4,94210354,SC,3,triangle corner
+raw/tomst/sd1/data_95137628_2026_12_10.csv,TOMST TMS-4,95137628,SD,1,triangle corner
+raw/tomst/sd2/data_95137621_2026_12_10_1.csv,TOMST TMS-4,95137621,SD,2,triangle corner
+raw/tomst/sd3/data_94210380_2026_12_10.csv,TOMST TMS-4,94210380,SD,3,triangle corner

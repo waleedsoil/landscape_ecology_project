@@ -1,0 +1,17 @@
+plot,replicate,litter_cm,o_cm,observation
+S-C,1,NA,NA,"A lot of roots, earthworms, concretions in 25cm, some white stuffs visible"
+S-C,2,2,NA,NA
+S-C,3,NA,6,NA
+S-C,4,4,NA,NA
+S-D,1,6,NA,25cm yellow
+S-D,2,5,NA,NA
+S-D,3,9,4.5,NA
+S-D,4,7,NA,NA
+N-D,1,10,6,"earthworm activity, darker colour, concretions visible"
+N-D,2,8,10,NA
+N-D,3,7,NA,"more clay due to moisture, start 23 B horizon mixing of limestone"
+N-D,4,7,NA,NA
+N-C,1,6,8,"earthworm activity, concretions, bedrock at 10-15cm, stones found"
+N-C,2,6,4,"snail activity, lot of concretions, no earthworm found"
+N-C,3,4,8,more stones
+N-C,4,3,6,NA
