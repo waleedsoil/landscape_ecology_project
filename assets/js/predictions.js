@@ -14,7 +14,7 @@ var PLOTS = ['N-C', 'N-D', 'S-C', 'S-D'];
    '+' higher, '-' lower, '0' no difference expected, 'n' not predicted, '?' chains disagree.
    pat = the predicted pattern on a relative 0–1 scale, used only for the sketch; it is checked against exp on load. */
 var VARS = [
-  { id: 'open', node: 'can', name: 'Canopy openness', stat: 'sky fraction, 1 photo per plot', inst: 'Upward smartphone photo (no fisheye), GLAMA', hyp: 'Design check',
+  { id: 'open', node: 'can', name: 'Canopy openness', stat: 'sky fraction, 1 photo per plot', inst: 'Upward smartphone photo, no fisheye lens', hyp: 'Design check',
     exp: { asp: '0', for: '-', int: 'n' }, pat: { 'N-C': .2, 'N-D': .8, 'S-C': .2, 'S-D': .8 },
     why: 'This checks the design rather than a hypothesis: evergreen conifers should keep a closed canopy in winter, and the leafless deciduous stands should be open on both slopes. If this contrast is weak, H2 and the interaction in H1 have little to work with.' },
   { id: 'lgt', node: 'lgt', name: 'Light at the forest floor', stat: 'daytime mean', inst: 'HOBO Pendant at 2 m, 1 per plot', hyp: 'H1, H2',
@@ -60,8 +60,8 @@ var NODES = [
     d: 'All four plots lie on one contour line (about 259 m on the DGM), so differences in elevation cannot explain differences between the plots. It has no arrows here because the design removes them.' },
   { id: 'rad', c: 1, y: 150, k: 'u', t: 'Direct sun on the slope', s: 'calculated in the simulator',
     d: 'Direct beam on the slope above the canopy, not measured. Calculated in the simulator for the plot positions of 21 Nov, for a clear sky and the terrain only, as a mean over 27 Nov – 9 Dec: N-C 0.0×, N-D 0.1×, S-C 1.9× and S-D 1.5× the direct sun on open flat ground. S-D gets less than S-C because its slope is gentler (6° against 13°).' },
-  { id: 'can', c: 1, y: 260, k: 'm', t: 'Canopy closure', s: 'in winter · GLAMA photo', v: ['open'],
-    d: 'How much of the sky the crowns cover in November and December, estimated as the sky fraction of one upward phone photo per plot (GLAMA, no fisheye lens). It checks that the forest-type contrast is really there.' },
+  { id: 'can', c: 1, y: 260, k: 'm', t: 'Canopy closure', s: 'in winter · sky photo', v: ['open'],
+    d: 'How much of the sky the crowns cover in November and December, estimated as the sky fraction of one upward phone photo per plot (no fisheye lens). It checks that the forest-type contrast is really there.' },
   { id: 'wat', c: 1, y: 390, k: 'u', t: 'Rain interception', s: 'and winter transpiration',
     d: 'Rain caught by evergreen crowns evaporates before it reaches the ground, and conifers keep drawing water from the soil on mild winter days. Not measured; assumed from the literature.' },
   { id: 'lit', c: 1, y: 503, k: 'u', t: 'Needle litter', s: 'poor in bases, acidic',
