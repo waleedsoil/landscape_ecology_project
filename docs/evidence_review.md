@@ -62,11 +62,12 @@ The local daily file named `Reinshof_WeatherData_1981-2025.csv` contains daily p
 - Scientific QC remains provisional because every in-window `QN_8` value is 1 (formal control only).
 - Station sunshine data do not cover the study period. The older Reinshof daily series also does not cover it.
 - No clear-day threshold is assigned here. Pramodya should select and document a weather-only rule before comparing clear-day and all-day plot results. Keep the 13-day analysis as the baseline and disclose the provisional station QC and proxy limitation.
-- No files in `data/raw/`, analysis scripts, generated tables, figures or result files were modified for this review.
+- No existing logger files in `data/raw/`, analysis scripts, generated tables, figures or result files were altered. At the user's request, the original DWD cloudiness and sunshine archives were added byte-for-byte under [`data/raw/weather/`](../data/raw/weather/). The sunshine archive is included only to document coverage; it has no records for the study window.
 
 ## Sources
 
 - DWD [hourly cloudiness recent archive](https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/hourly/cloudiness/recent/) and [cloudiness dataset description](https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/hourly/cloudiness/DESCRIPTION_obsgermany_climate_hourly_cloudiness_en.pdf).
 - DWD [hourly sunshine recent archive](https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/hourly/sun/recent/).
+- DWD CDC OpenData [terms of use (CC BY 4.0)](https://opendata.dwd.de/climate_environment/CDC/Terms_of_use.pdf); attribution details and source-file hashes are recorded in [`data/raw/weather/README.md`](../data/raw/weather/README.md).
 - DWD station geography and parameter metadata were read from the metadata files distributed in the station archives. Files were retrieved on 17 December 2026.
 - Project alignment checked against `R/functions.R`, `analysis/02_daily.R`, `analysis/04_compare.R`, `data/loggers.csv`, and `docs/analysis-start.md` at project revision `2f7e44f`.
