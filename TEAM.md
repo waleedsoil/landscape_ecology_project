@@ -9,14 +9,18 @@
 **Just want the data?** Open `output/master/group4_master.xlsx`; the `about` sheet explains every column. Do not edit it, copy it first.
 
 ## Every session
-1. **GitHub Desktop: Fetch origin, then Pull.**
-2. In RStudio, make your change.
-3. `source("run_all.R")` and check it finishes without errors.
-4. GitHub Desktop: write one line about what you changed, **Commit to main**, **Push origin**.
+1. Read [the project brain](BRAIN.md). Fetch origin in GitHub Desktop, switch to main and pull with a clean working folder.
+2. Agree on a task and files in the group chat or a GitHub issue. Create a new branch from main such as `pramodya/soil-ph`. Publish it so others can see it.
+3. Edit and test your work. Review the Changes list and select only your intended source files. Commit to your branch with a specific summary. Push origin and open a pull request into main.
+4. Ask a teammate to review. Coordinate merges with the person running the final analysis. If two people need the same script, take turns or agree on separate sections and review the combined diff.
+5. Keep using your own GitHub accounts. Ask Waleed for collaborator access if you cannot publish a branch.
 
-Sitting together on one laptop, only its owner needs to be signed in.
-
-To push from your own laptop you need to be a collaborator: send your GitHub username to Waleed.
+## Final run on amatulifa's laptop
+- Agree on a short merge pause. Pull the approved main, record its commit ID, then create a fresh branch such as `amatulifa/results-01`.
+- Close the Excel workbook. Open group4.Rproj, run `source("R/setup.R")` if dependencies changed, then `source("run_all.R")` in a fresh R session. Stop on errors. Inspect the tables, figures, workbook and website results.
+- Select the intended changes in output/ (including output/master/.source_md5 if changed) and data/results.js. Leave output/readings.rds ignored. Never hand-edit generated files.
+- Commit with a subject starting with `Final run:` followed by the tested main commit ID. Include checks and limitations in the body. Push and open a pull request. If inputs or scripts change before merge, incorporate them and rerun. Preserve the subject when merging. If outputs are unchanged, record the tested commit and checks in the PR or issue.
+- After merge, tell everyone to pull main. For a submission, share a link to the exact merged commit. Keep a second copy of the submission outside the laptop.
 
 ## Rules
 - Never edit or re-save anything in `data/raw/` (opening a CSV in Excel and saving it changes the dates).
@@ -32,7 +36,7 @@ To push from your own laptop you need to be a collaborator: send your GitHub use
 | `analysis/03_soil.R` | pH, texture, litter and O-horizon | `soil_*.csv` |
 | `analysis/04_compare.R` | plot means, aspect, forest and interaction effects | `plot_means.csv`, `effects.csv`, `data/results.js` |
 | `analysis/05_figures.R` | poster figures (PNG, 300 dpi) | `output/figures/` |
-| `analysis/06_master.R` | **the cleaned data in one file**, with units and checks | `output/master/group4_master.xlsx` + CSV |
+| `analysis/06_master.R` | checks logger intervals and soil samples | `output/master/` workbook, CSVs and checksum |
 
 Shared settings (time window, colours, plot names) are at the top of `R/functions.R`.
 
