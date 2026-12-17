@@ -11,7 +11,7 @@
 window.G4_RESULTS = {
   note: '',   // for example 'Microclimate: means of the 5 clear days, 27 Nov – 9 Dec. Soil: 3 Dec, 4 replicates per plot.'
 
-  open:  { unit: '%',   'N-C': null, 'N-D': null, 'S-C': null, 'S-D': null },  // canopy openness, GLAMA, mean of the 2 photos
+  open:  { unit: '%',   'N-C': null, 'N-D': null, 'S-C': null, 'S-D': null },  // canopy openness, GLAMA photo at the Pendant
   lgt:   { unit: 'lux', 'N-C': null, 'N-D': null, 'S-C': null, 'S-D': null },  // light at the floor, HOBO Pendant 2 m, daytime mean
   tair:  { unit: 'K',   'N-C': null, 'N-D': null, 'S-C': null, 'S-D': null },  // air temperature daily range at 1 m, HOBO Pro v2
   tsur:  { unit: 'K',   'N-C': null, 'N-D': null, 'S-C': null, 'S-D': null },  // surface temperature daily range at +2 cm, TOMST
@@ -19,6 +19,6 @@ window.G4_RESULTS = {
   rh:    { unit: '%',   'N-C': null, 'N-D': null, 'S-C': null, 'S-D': null },  // relative humidity at 1 m, daily mean, HOBO Pro v2
   smo:   { unit: '%',   'N-C': null, 'N-D': null, 'S-C': null, 'S-D': null },  // soil moisture 0–15 cm, daily mean, TOMST
   ohz:   { unit: 'cm',  'N-C': null, 'N-D': null, 'S-C': null, 'S-D': null },  // O-horizon thickness (L + Of + Oh), mean of the 4 points
-  ph1:   { unit: '',    'N-C': null, 'N-D': null, 'S-C': null, 'S-D': null },  // pH (CaCl₂) of the upper depth (0–5 cm), mean of 4 replicates
-  ph2:   { unit: '',    'N-C': null, 'N-D': null, 'S-C': null, 'S-D': null }   // pH (CaCl₂) of the lower depth (5–15 cm), mean of 4 replicates
+  ph1:   { unit: '',    'N-C': null, 'N-D': null, 'S-C': null, 'S-D': null },  // pH (in water) of the upper depth (0–5 cm), mean of 4 replicates
+  ph2:   { unit: '',    'N-C': null, 'N-D': null, 'S-C': null, 'S-D': null }   // pH (in water) of the lower depth (5–15 cm), mean of 4 replicates
 };

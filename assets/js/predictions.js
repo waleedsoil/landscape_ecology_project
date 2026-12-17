@@ -14,10 +14,10 @@ var PLOTS = ['N-C', 'N-D', 'S-C', 'S-D'];
    '+' higher, '-' lower, '0' no difference expected, 'n' not predicted, '?' chains disagree.
    pat = the predicted pattern on a relative 0–1 scale, used only for the sketch; it is checked against exp on load. */
 var VARS = [
-  { id: 'open', node: 'can', name: 'Canopy openness', stat: 'mean of the 2 GLAMA photos', inst: 'GLAMA smartphone photo at each Pendant', hyp: 'Design check',
+  { id: 'open', node: 'can', name: 'Canopy openness', stat: 'GLAMA photo at the plot centre', inst: 'GLAMA smartphone photo at the Pendant', hyp: 'Design check',
     exp: { asp: '0', for: '-', int: 'n' }, pat: { 'N-C': .2, 'N-D': .8, 'S-C': .2, 'S-D': .8 },
     why: 'This checks the design rather than a hypothesis: evergreen conifers should keep a closed canopy in winter, and the leafless deciduous stands should be open on both slopes. If this contrast is weak, H2 and the interaction in H1 have little to work with.' },
-  { id: 'lgt', node: 'lgt', name: 'Light at the forest floor', stat: 'daytime mean', inst: 'HOBO Pendant at 2 m, 2 per plot', hyp: 'H1, H2',
+  { id: 'lgt', node: 'lgt', name: 'Light at the forest floor', stat: 'daytime mean', inst: 'HOBO Pendant at 2 m, 1 per plot', hyp: 'H1, H2',
     exp: { asp: '+', for: '-', int: '+' }, pat: { 'N-C': .1, 'N-D': .25, 'S-C': .35, 'S-D': .9 },
     why: 'Direct sun reaches the slope (H1) and then has to pass the canopy (H2). Where more sun arrives, the same canopy removes more of it, so the gap between the coniferous and the deciduous plot should be largest on the south slope. That is the interaction in H1.' },
   { id: 'tair', node: 'tmp', name: 'Air temperature range at 1 m', stat: 'mean daily maximum − minimum', inst: 'HOBO Pro v2 at 1 m, 3 per plot', hyp: 'H1, H2',
@@ -35,13 +35,13 @@ var VARS = [
   { id: 'smo', node: 'smo', name: 'Soil moisture (0–15 cm)', stat: 'daily mean', inst: 'TOMST TMS-4 moisture probe, 3 per plot', hyp: 'H1, H2',
     exp: { asp: '-', for: '-', int: '?' }, pat: { 'N-C': .55, 'N-D': .8, 'S-C': .35, 'S-D': .6 },
     why: 'Sun and evaporation dry the south slope (H1). Under conifers, rain interception and winter transpiration dry the soil (H2), but their shade also reduces evaporation. On the south slope these chains pull in opposite directions, so no interaction is predicted. Texture shifts soil moisture too, which is one reason for the auger cores.' },
-  { id: 'ohz', node: 'ohz', name: 'O-horizon thickness', stat: 'mean of the 4 points (L + Of + Oh)', inst: 'Folding ruler at the 4 sampling points and in the profile', hyp: 'H1, H2',
+  { id: 'ohz', node: 'ohz', name: 'O-horizon thickness', stat: 'mean of the measured replicates (litter + O-horizon)', inst: 'Folding ruler at the 4 soil replicates and in the profile', hyp: 'H1, H2',
     exp: { asp: '-', for: '+', int: 'n' }, pat: { 'N-C': .9, 'N-D': .5, 'S-C': .6, 'S-D': .2 }, rank: true,
     why: 'Litter decomposes more slowly where it is cool (the north slope, H1) and where it is needle litter (H2), so N-C should have the thickest O-horizon and S-D the thinnest. The O-horizon records years of litter input and decomposition, not the two logging weeks.' },
-  { id: 'ph1', node: 'ph', name: 'Topsoil pH, upper depth (0–5 cm)', stat: 'mean of 4 replicates', inst: 'pH meter in 0.01 M CaCl₂, samples from the auger cores', hyp: 'H2',
+  { id: 'ph1', node: 'ph', name: 'Topsoil pH, upper depth (0–5 cm)', stat: 'mean of 4 replicates', inst: 'pH meter in distilled water, samples from the auger cores', hyp: 'H2',
     exp: { asp: 'n', for: '-', int: 'n' }, pat: { 'N-C': .3, 'N-D': .7, 'S-C': .3, 'S-D': .7 },
     why: 'Decomposing needles release organic acids, and conifers receive more nitrogen and sulphur with throughfall, so the topsoil under conifers should be more acidic (H2). Neither hypothesis predicts an aspect effect on pH.' },
-  { id: 'ph2', node: 'ph', name: 'Topsoil pH, lower depth (5–15 cm)', stat: 'mean of 4 replicates', inst: 'pH meter in 0.01 M CaCl₂, samples from the auger cores', hyp: 'H2',
+  { id: 'ph2', node: 'ph', name: 'Topsoil pH, lower depth (5–15 cm)', stat: 'mean of 4 replicates', inst: 'pH meter in distilled water, samples from the auger cores', hyp: 'H2',
     exp: { asp: 'n', for: '-', int: 'n' }, pat: { 'N-C': .5, 'N-D': .62, 'S-C': .5, 'S-D': .62 },
     why: 'Same direction as the upper depth but weaker, because carbonates from the limestone and the calcareous fill can buffer the acids below the top few centimetres. H2 says the difference is largest in the upper mineral soil.' }
 ];
@@ -78,16 +78,16 @@ var NODES = [
     d: 'Water content of the topsoil. Two of its incoming arrows come from forest type with opposite signs, so the forest-type effect depends on which chain is stronger.' },
   { id: 'ohz', c: 2, y: 465, k: 'm', t: 'O-horizon thickness', s: 'L, Of, Oh', v: ['ohz'],
     d: 'The organic layer on top of the mineral soil: years of litter input minus decomposition.' },
-  { id: 'ph', c: 2, y: 540, k: 'm', t: 'Topsoil pH', s: 'CaCl₂, 2 depths', v: ['ph1', 'ph2'],
+  { id: 'ph', c: 2, y: 540, k: 'm', t: 'Topsoil pH', s: 'in water, 2 depths', v: ['ph1', 'ph2'],
     d: 'Acidity of the uppermost mineral soil, the main chemical response we measure.' },
-  { id: 'pen', c: 3, y: 90, k: 'i', t: 'HOBO Pendant', s: '2 m · 2 per plot',
-    d: 'Light (lux) and air temperature at 2 m, mounted level on a pole at least 1 m from stems. A GLAMA photo is taken at each Pendant.' },
+  { id: 'pen', c: 3, y: 90, k: 'i', t: 'HOBO Pendant', s: '2 m · 1 per plot',
+    d: 'Light (lux) and air temperature at 2 m, mounted level on a pole in the middle of the logger triangle. A GLAMA photo is taken at the Pendant.' },
   { id: 'pro', c: 3, y: 230, k: 'i', t: 'HOBO Pro v2', s: '1 m · 3 per plot',
-    d: 'Air temperature and relative humidity at 1 m, in a radiation shield.' },
+    d: 'Air temperature and relative humidity at 1 m, on trees at the triangle corners, in home-made plastic rain shields.' },
   { id: 'tms', c: 3, y: 330, k: 'i', t: 'TOMST TMS-4', s: '3 per plot',
     d: 'Air at +15 cm, surface at +2 cm and soil at −6 cm temperature, and soil moisture at 0–15 cm.' },
-  { id: 'soil', c: 3, y: 503, k: 'i', t: 'Ruler, auger, pH', s: '4 points + profile',
-    d: 'O-horizon measured with a folding ruler before augering; pH samples from the auger cores at two depths, measured in 0.01 M CaCl₂.' }
+  { id: 'soil', c: 3, y: 503, k: 'i', t: 'Ruler, auger, pH', s: '4 replicates + profile',
+    d: 'O-horizon measured with a folding ruler before augering; pH samples from the auger cores at two depths, measured in distilled water.' }
 ];
 /* s: '+' / '-' effect, 'm' measured by. h: hypotheses the arrow belongs to. */
 var EDGES = [
