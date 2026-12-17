@@ -1,0 +1,9 @@
+.DS_Store
+.Rproj.user/
+.Rhistory
+.RData
+Rplots.pdf
+output/readings.rds
+data/raw/**/*.hobo
+data/raw/**/*.comlog
+data/raw/**/*.jpg

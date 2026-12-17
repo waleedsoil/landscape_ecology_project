@@ -42,6 +42,10 @@ group4-landscape-ecology/
 
 The folders `assets` and `data` must be uploaded with all their files and keep their names and their place next to the HTML files.
 
+## Analysis
+
+The logger and soil data are analysed in R. Open `group4.Rproj`, run `R/setup.R` once, then `source("run_all.R")`. Tables and figures land in `output/`, and the plot means go into `data/results.js`. Setup and the team routine are in [TEAM.md](TEAM.md).
+
 ## Publish on GitHub Pages
 
 **Cleanest way (recommended after a broken upload):** delete the old repository (Settings → General → scroll to *Danger Zone* → Delete this repository) and create it again with the same name, so no old files are left behind. The website address stays the same.
