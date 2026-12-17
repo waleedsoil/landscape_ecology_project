@@ -22,6 +22,8 @@ Everyone can develop, test and review. Use your own account. These are team agre
 
 17 December 2026 · Match your GitHub login to your section. Check existing work and PRs before starting. Use the named branch from current main or resume it if it exists. These are responsibilities, not proof of completion.
 
+**Current handoff** · [Weather review](docs/evidence_review.md) and [16 soil profiles](docs/soil-profiles/README.md) are available. Pramodya can now evaluate a weather-only rule. The provisional DWD record shows afternoon clearing on 5 December. Do not label the full day clear from that alone. Only seven profiles have both thickness measurements and none are paired in S-C. Keep the 13-day baseline. Review [the poster draft](docs/poster.html) against the methods and both results documents before the official run.
+
 ### Waleed · waleedsoil · waleed/methods-final
 - Deliver `docs/methods.md` with poster introduction, questions, H1 and H2, design, methods and sources. Verify sensor counts, positions, depths, time conversions and comparison dates against the R scripts.
 - Reconcile the two canopy calculations, check the south conifer species against field records and flag uncertainty. Check predictions and the causal map against what was actually measured.
@@ -35,7 +37,7 @@ Everyone can develop, test and review. Use your own account. These are team agre
 - Deliver `docs/soil_results.md` and `docs/microclimate_results.md` with numbers, units, sample counts, H1/H2 interpretation, exceptions, limitations and short poster captions. Test code in isolation. Hand Amatulifa reviewed source and findings. Keep generated outputs local.
 
 ### Muhammad · Abakar946 · muhammad/evidence-review
-- Deliver `docs/evidence_review.md`. Find Göttingen station records for the study window. Document source, station, coverage, units, time zone and gaps. Give Pramodya the evidence for deciding a clear-day rule. Record unavailable data honestly.
+- The station evidence is in `docs/evidence_review.md`. Check the draft poster and forthcoming results against the source, coverage, units, time zone and gaps. The sunshine archive ends before the project window.
 - Independently check claims, units, citations and limitations. Flag discrepancies to Pramodya. Preserve any previous work and hand it over before continuing. Leave R changes and both results documents to her.
 
 ### Amatulifa · amatulifa · amatulifa/poster-final

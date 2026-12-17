@@ -48,6 +48,6 @@ Shared settings (time window, colours, plot names) are at the top of `R/function
 - HOBO files are stamped GMT−1 and TOMST files UTC; the import converts both.
 
 ## Open questions
-- Which days were clear? H1 expects the aspect effect mainly on those, and this needs station weather data.
+- Which days meet a documented clear-day rule? Use the [provisional cloud observations](docs/evidence_review.md) independently of the light results. Retain the full baseline even if no days qualify.
 - Soil moisture is in raw TOMST counts until it is calibrated for texture.
 - Species of the south conifer plot (larch drops its needles).
