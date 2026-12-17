@@ -40,13 +40,13 @@ Each value below is the mean of eight hourly cloud-cover observations at 08:00�
 | 2 Dec | 8 | 8.00 |
 | 3 Dec | 8 | 8.00 |
 | 4 Dec | 8 | 7.88 |
-| 5 Dec | 8 | 5.88 |
+| 5 Dec | 8 | 4.88 |
 | 6 Dec | 8 | 8.00 |
 | 7 Dec | 8 | 7.88 |
 | 8 Dec | 8 | 7.88 |
 | 9 Dec | 8 | 7.88 |
 
-Across all 328 hourly observations in the complete logger window, 289 report 8/8 cloud cover. The lower daytime mean on 5 December is evidence for Pramodya to consider alongside a rule chosen independently of the plot-light results. Its eight values are 8, 8, 8, 8, 7, 6, 1 and 1 eighths. The preliminary quality flag means the table should not be presented as final validated weather classification.
+Across the complete logger window, 290 of 328 hourly observations report 8/8 cloud cover. On 5 December, the eight values at 07:00–14:00 UTC (08:00–15:00 CET) were 8, 8, 8, 7, 6, 1, 1 and 0 eighths. Their mean was 39/8 = 4.875 eighths. The afternoon clearing does not by itself establish a clear day. Pramodya should document an independent weather rule and retain the provisional quality caveat.
 
 ## Sunshine record availability
 
