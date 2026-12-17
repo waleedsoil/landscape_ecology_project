@@ -13,7 +13,7 @@ read_logger <- function(i) {
     stop("unknown instrument: ", l$instrument))
   d |>
     pivot_longer(-time, names_to = "variable") |>
-    mutate(plot = plot_id(l$plot), replicate = coalesce(l$replicate, 1), serial = l$serial)
+    mutate(plot = plot_id(l$plot), replicate = coalesce(l$replicate, 1), serial = l$serial, instrument = l$instrument)
 }
 
 readings <- bind_rows(lapply(seq_len(nrow(loggers)), read_logger))

@@ -1,0 +1,17 @@
+plot,aspect,forest,replicate,ph_water_0_5cm,ph_water_5_15cm,texture,litter_cm,o_horizon_cm,observation
+N-C,North,Coniferous,1,7.81,7.96,Sandy clay loam,6,8,"earthworm activity, concretions, bedrock at 10-15cm, stones found"
+N-C,North,Coniferous,2,7.95,7.95,Sandy clay loam,6,4,"snail activity, lot of concretions, no earthworm found"
+N-C,North,Coniferous,3,7.94,8.04,Sandy clay loam,4,8,more stones
+N-C,North,Coniferous,4,7.78,7.75,Sandy clay loam,3,6,
+N-D,North,Deciduous,1,7.58,7.99,Silty clay,10,6,"earthworm activity, darker colour, concretions visible"
+N-D,North,Deciduous,2,7.62,7.9,Silty clay loam,8,10,
+N-D,North,Deciduous,3,7.62,7.93,Silty clay loam,7,,"more clay due to moisture, start 23 B horizon mixing of limestone"
+N-D,North,Deciduous,4,7.81,8.05,Sandy clay loam,7,,
+S-C,South,Coniferous,1,7.9,7.76,Silty clay,,,"A lot of roots, earthworms, concretions in 25cm, some white stuffs visible"
+S-C,South,Coniferous,2,7.13,7.97,Sandy clay loam,2,,
+S-C,South,Coniferous,3,7.35,7.84,Sandy clay,,6,
+S-C,South,Coniferous,4,7.66,7.9,Sandy clay,4,,
+S-D,South,Deciduous,1,7.81,7.76,Sandy clay loam,6,,25cm yellow
+S-D,South,Deciduous,2,7.75,7.83,Silt loam,5,,
+S-D,South,Deciduous,3,7.68,7.98,Silt loam,9,4.5,
+S-D,South,Deciduous,4,7.67,7.77,Silt loam,7,,

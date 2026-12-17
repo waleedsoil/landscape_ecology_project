@@ -6,6 +6,8 @@
 3. Double-click `group4.Rproj` in the cloned folder. RStudio opens in the right place.
 4. In the RStudio console: `source("R/setup.R")`
 
+**Just want the data?** Open `output/master/group4_master.xlsx`; the `about` sheet explains every column. Do not edit it, copy it first.
+
 ## Every session
 1. **GitHub Desktop: Fetch origin, then Pull.**
 2. In RStudio, make your change.
@@ -30,6 +32,7 @@ To push from your own laptop you need to be a collaborator: send your GitHub use
 | `analysis/03_soil.R` | pH, texture, litter and O-horizon | `soil_*.csv` |
 | `analysis/04_compare.R` | plot means, aspect, forest and interaction effects | `plot_means.csv`, `effects.csv`, `data/results.js` |
 | `analysis/05_figures.R` | poster figures (PNG, 300 dpi) | `output/figures/` |
+| `analysis/06_master.R` | **the cleaned data in one file**, with units and checks | `output/master/group4_master.xlsx` + CSV |
 
 Shared settings (time window, colours, plot names) are at the top of `R/functions.R`.
 
