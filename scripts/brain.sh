@@ -1,9 +1,22 @@
 #!/usr/bin/env bash
 set -eu
 cd "$(git rev-parse --show-toplevel)"
-git status --short --branch
+repo=waleedsoil/landscape_ecology_project
+case "$(git remote get-url origin)" in
+  "https://github.com/$repo"|"https://github.com/$repo.git"|"git@github.com:$repo"|"git@github.com:$repo.git"|"ssh://git@github.com/$repo"|"ssh://git@github.com/$repo.git") ;;
+  *) echo "Cannot confirm origin. Expected github.com/$repo via HTTPS or SSH. Check your remote before syncing." >&2; exit 1 ;;
+esac
 git fetch --no-tags origin '+refs/heads/*:refs/remotes/origin/*' --prune --no-prune-tags || { echo 'Refresh failed. Check GitHub before editing.' >&2; exit 1; }
 main=refs/remotes/origin/main
+printf 'Repository: %s\nMain: %s\n' "$repo" "$(git rev-parse --verify "$main")"
+brain_files=(AGENTS.md BRAIN.md TEAM.md scripts/brain.sh)
+if git diff --quiet "$main" -- "${brain_files[@]}"; then
+  echo 'Brain files: MATCH'
+else
+  echo 'Brain files: DIFFERENT or unavailable. Review before syncing.'
+  git --no-pager diff --name-status "$main" -- "${brain_files[@]}"
+fi
+git status --short --branch
 echo 'Local-only and main-only commit counts'
 git rev-list --left-right --count HEAD..."$main"
 echo 'Recent main commits and files'

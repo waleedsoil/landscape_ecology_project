@@ -5,6 +5,7 @@
 2. In GitHub Desktop: sign in, then **File → Clone repository → URL**, `waleedsoil/landscape_ecology_project`.
 3. Double-click `group4.Rproj` in the cloned folder. RStudio opens in the right place.
 4. In the RStudio console: `source("R/setup.R")`
+5. From Git Bash or a compatible shell in the project root, run `git config --local alias.brain '!bash scripts/brain.sh'` once, then `git brain`. Follow [the laptop check](BRAIN.md#check-that-laptops-agree) and [team rules](BRAIN.md#team-rules-for-people-and-assistants).
 
 **Just want the data?** Open `output/master/group4_master.xlsx`; the `about` sheet explains every column. Do not edit it, copy it first.
 
