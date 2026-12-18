@@ -1,5 +1,7 @@
 # Pramodya’s RStudio starting guide
 
+See the [16-stage analysis plan](analysis-plan.md) for the questions, methods and evidence to hand over for the poster presentation. Amatulifa selects the final poster content after review.
+
 Start with the question you want to explore. What pattern would you expect, and what observation would change your mind? Bring any existing plots, scripts or ideas into the conversation. You can ask Codex to critique an idea, explain an R error, compare two approaches or wait while you try a step yourself.
 
 ## Open the project
