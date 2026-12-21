@@ -1,0 +1,66 @@
+"scope","group","texture","count","n","sample_percent"
+"Overall","All samples","Sandy clay loam",7,16,43.75
+"Overall","All samples","Sandy clay",2,16,12.5
+"Overall","All samples","Silty clay",2,16,12.5
+"Overall","All samples","Silty clay loam",2,16,12.5
+"Overall","All samples","Silt loam",3,16,18.75
+"Plot","N-C","Sandy clay loam",4,4,100
+"Plot","N-C","Sandy clay",0,4,0
+"Plot","N-C","Silty clay",0,4,0
+"Plot","N-C","Silty clay loam",0,4,0
+"Plot","N-C","Silt loam",0,4,0
+"Plot","N-D","Sandy clay loam",1,4,25
+"Plot","N-D","Sandy clay",0,4,0
+"Plot","N-D","Silty clay",1,4,25
+"Plot","N-D","Silty clay loam",2,4,50
+"Plot","N-D","Silt loam",0,4,0
+"Plot","S-C","Sandy clay loam",1,4,25
+"Plot","S-C","Sandy clay",2,4,50
+"Plot","S-C","Silty clay",1,4,25
+"Plot","S-C","Silty clay loam",0,4,0
+"Plot","S-C","Silt loam",0,4,0
+"Plot","S-D","Sandy clay loam",1,4,25
+"Plot","S-D","Sandy clay",0,4,0
+"Plot","S-D","Silty clay",0,4,0
+"Plot","S-D","Silty clay loam",0,4,0
+"Plot","S-D","Silt loam",3,4,75
+"Aspect","North","Sandy clay loam",5,8,62.5
+"Aspect","North","Sandy clay",0,8,0
+"Aspect","North","Silty clay",1,8,12.5
+"Aspect","North","Silty clay loam",2,8,25
+"Aspect","North","Silt loam",0,8,0
+"Aspect","South","Sandy clay loam",2,8,25
+"Aspect","South","Sandy clay",2,8,25
+"Aspect","South","Silty clay",1,8,12.5
+"Aspect","South","Silty clay loam",0,8,0
+"Aspect","South","Silt loam",3,8,37.5
+"Forest","Coniferous","Sandy clay loam",5,8,62.5
+"Forest","Coniferous","Sandy clay",2,8,25
+"Forest","Coniferous","Silty clay",1,8,12.5
+"Forest","Coniferous","Silty clay loam",0,8,0
+"Forest","Coniferous","Silt loam",0,8,0
+"Forest","Deciduous","Sandy clay loam",2,8,25
+"Forest","Deciduous","Sandy clay",0,8,0
+"Forest","Deciduous","Silty clay",1,8,12.5
+"Forest","Deciduous","Silty clay loam",2,8,25
+"Forest","Deciduous","Silt loam",3,8,37.5
+"TOMST locations","N-C","Sandy clay loam",3,3,100
+"TOMST locations","N-C","Sandy clay",0,3,0
+"TOMST locations","N-C","Silty clay",0,3,0
+"TOMST locations","N-C","Silty clay loam",0,3,0
+"TOMST locations","N-C","Silt loam",0,3,0
+"TOMST locations","N-D","Sandy clay loam",0,3,0
+"TOMST locations","N-D","Sandy clay",0,3,0
+"TOMST locations","N-D","Silty clay",1,3,33.3333333333333
+"TOMST locations","N-D","Silty clay loam",2,3,66.6666666666667
+"TOMST locations","N-D","Silt loam",0,3,0
+"TOMST locations","S-C","Sandy clay loam",1,3,33.3333333333333
+"TOMST locations","S-C","Sandy clay",1,3,33.3333333333333
+"TOMST locations","S-C","Silty clay",1,3,33.3333333333333
+"TOMST locations","S-C","Silty clay loam",0,3,0
+"TOMST locations","S-C","Silt loam",0,3,0
+"TOMST locations","S-D","Sandy clay loam",1,3,33.3333333333333
+"TOMST locations","S-D","Sandy clay",0,3,0
+"TOMST locations","S-D","Silty clay",0,3,0
+"TOMST locations","S-D","Silty clay loam",0,3,0
+"TOMST locations","S-D","Silt loam",2,3,66.6666666666667

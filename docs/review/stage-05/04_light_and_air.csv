@@ -1,0 +1,1537 @@
+"plot","hour","series","measure","value"
+"N-C",0,"Pendant","Light (lux)",0
+"N-C",0.25,"Pendant","Light (lux)",0
+"N-C",0.5,"Pendant","Light (lux)",0
+"N-C",0.75,"Pendant","Light (lux)",0
+"N-C",1,"Pendant","Light (lux)",0
+"N-C",1.25,"Pendant","Light (lux)",0
+"N-C",1.5,"Pendant","Light (lux)",0
+"N-C",1.75,"Pendant","Light (lux)",0
+"N-C",2,"Pendant","Light (lux)",0
+"N-C",2.25,"Pendant","Light (lux)",0
+"N-C",2.5,"Pendant","Light (lux)",0
+"N-C",2.75,"Pendant","Light (lux)",0
+"N-C",3,"Pendant","Light (lux)",0
+"N-C",3.25,"Pendant","Light (lux)",0
+"N-C",3.5,"Pendant","Light (lux)",0
+"N-C",3.75,"Pendant","Light (lux)",0
+"N-C",4,"Pendant","Light (lux)",0
+"N-C",4.25,"Pendant","Light (lux)",0
+"N-C",4.5,"Pendant","Light (lux)",0
+"N-C",4.75,"Pendant","Light (lux)",0
+"N-C",5,"Pendant","Light (lux)",0
+"N-C",5.25,"Pendant","Light (lux)",0
+"N-C",5.5,"Pendant","Light (lux)",0
+"N-C",5.75,"Pendant","Light (lux)",0
+"N-C",6,"Pendant","Light (lux)",0
+"N-C",6.25,"Pendant","Light (lux)",0
+"N-C",6.5,"Pendant","Light (lux)",0
+"N-C",6.75,"Pendant","Light (lux)",0
+"N-C",7,"Pendant","Light (lux)",0
+"N-C",7.25,"Pendant","Light (lux)",0
+"N-C",7.5,"Pendant","Light (lux)",0
+"N-C",7.75,"Pendant","Light (lux)",0
+"N-C",8,"Pendant","Light (lux)",53.8
+"N-C",8.25,"Pendant","Light (lux)",139.9
+"N-C",8.5,"Pendant","Light (lux)",527.4
+"N-C",8.75,"Pendant","Light (lux)",807.3
+"N-C",9,"Pendant","Light (lux)",1237.9
+"N-C",9.25,"Pendant","Light (lux)",1722.2
+"N-C",9.5,"Pendant","Light (lux)",1808.3
+"N-C",9.75,"Pendant","Light (lux)",2238.9
+"N-C",10,"Pendant","Light (lux)",4305.6
+"N-C",10.25,"Pendant","Light (lux)",2669.5
+"N-C",10.5,"Pendant","Light (lux)",3444.5
+"N-C",10.75,"Pendant","Light (lux)",2238.9
+"N-C",11,"Pendant","Light (lux)",3788.9
+"N-C",11.25,"Pendant","Light (lux)",1722.2
+"N-C",11.5,"Pendant","Light (lux)",1722.2
+"N-C",11.75,"Pendant","Light (lux)",1722.2
+"N-C",12,"Pendant","Light (lux)",1722.2
+"N-C",12.25,"Pendant","Light (lux)",1722.2
+"N-C",12.5,"Pendant","Light (lux)",1722.2
+"N-C",12.75,"Pendant","Light (lux)",1722.2
+"N-C",13,"Pendant","Light (lux)",1722.2
+"N-C",13.25,"Pendant","Light (lux)",1722.2
+"N-C",13.5,"Pendant","Light (lux)",1636.1
+"N-C",13.75,"Pendant","Light (lux)",1636.1
+"N-C",14,"Pendant","Light (lux)",1550
+"N-C",14.25,"Pendant","Light (lux)",1463.9
+"N-C",14.5,"Pendant","Light (lux)",1377.8
+"N-C",14.75,"Pendant","Light (lux)",1324
+"N-C",15,"Pendant","Light (lux)",1173.3
+"N-C",15.25,"Pendant","Light (lux)",1044.1
+"N-C",15.5,"Pendant","Light (lux)",871.9
+"N-C",15.75,"Pendant","Light (lux)",688.9
+"N-C",16,"Pendant","Light (lux)",409
+"N-C",16.25,"Pendant","Light (lux)",172.2
+"N-C",16.5,"Pendant","Light (lux)",43.1
+"N-C",16.75,"Pendant","Light (lux)",0
+"N-C",17,"Pendant","Light (lux)",0
+"N-C",17.25,"Pendant","Light (lux)",0
+"N-C",17.5,"Pendant","Light (lux)",0
+"N-C",17.75,"Pendant","Light (lux)",0
+"N-C",18,"Pendant","Light (lux)",0
+"N-C",18.25,"Pendant","Light (lux)",0
+"N-C",18.5,"Pendant","Light (lux)",0
+"N-C",18.75,"Pendant","Light (lux)",0
+"N-C",19,"Pendant","Light (lux)",0
+"N-C",19.25,"Pendant","Light (lux)",0
+"N-C",19.5,"Pendant","Light (lux)",0
+"N-C",19.75,"Pendant","Light (lux)",0
+"N-C",20,"Pendant","Light (lux)",0
+"N-C",20.25,"Pendant","Light (lux)",0
+"N-C",20.5,"Pendant","Light (lux)",0
+"N-C",20.75,"Pendant","Light (lux)",0
+"N-C",21,"Pendant","Light (lux)",0
+"N-C",21.25,"Pendant","Light (lux)",0
+"N-C",21.5,"Pendant","Light (lux)",0
+"N-C",21.75,"Pendant","Light (lux)",0
+"N-C",22,"Pendant","Light (lux)",0
+"N-C",22.25,"Pendant","Light (lux)",0
+"N-C",22.5,"Pendant","Light (lux)",0
+"N-C",22.75,"Pendant","Light (lux)",0
+"N-C",23,"Pendant","Light (lux)",0
+"N-C",23.25,"Pendant","Light (lux)",0
+"N-C",23.5,"Pendant","Light (lux)",0
+"N-C",23.75,"Pendant","Light (lux)",0
+"N-D",0,"Pendant","Light (lux)",0
+"N-D",0.25,"Pendant","Light (lux)",0
+"N-D",0.5,"Pendant","Light (lux)",0
+"N-D",0.75,"Pendant","Light (lux)",0
+"N-D",1,"Pendant","Light (lux)",0
+"N-D",1.25,"Pendant","Light (lux)",0
+"N-D",1.5,"Pendant","Light (lux)",0
+"N-D",1.75,"Pendant","Light (lux)",0
+"N-D",2,"Pendant","Light (lux)",0
+"N-D",2.25,"Pendant","Light (lux)",0
+"N-D",2.5,"Pendant","Light (lux)",0
+"N-D",2.75,"Pendant","Light (lux)",0
+"N-D",3,"Pendant","Light (lux)",0
+"N-D",3.25,"Pendant","Light (lux)",0
+"N-D",3.5,"Pendant","Light (lux)",0
+"N-D",3.75,"Pendant","Light (lux)",0
+"N-D",4,"Pendant","Light (lux)",0
+"N-D",4.25,"Pendant","Light (lux)",0
+"N-D",4.5,"Pendant","Light (lux)",0
+"N-D",4.75,"Pendant","Light (lux)",0
+"N-D",5,"Pendant","Light (lux)",0
+"N-D",5.25,"Pendant","Light (lux)",0
+"N-D",5.5,"Pendant","Light (lux)",0
+"N-D",5.75,"Pendant","Light (lux)",0
+"N-D",6,"Pendant","Light (lux)",0
+"N-D",6.25,"Pendant","Light (lux)",0
+"N-D",6.5,"Pendant","Light (lux)",0
+"N-D",6.75,"Pendant","Light (lux)",0
+"N-D",7,"Pendant","Light (lux)",0
+"N-D",7.25,"Pendant","Light (lux)",0
+"N-D",7.5,"Pendant","Light (lux)",0
+"N-D",7.75,"Pendant","Light (lux)",10.8
+"N-D",8,"Pendant","Light (lux)",64.6
+"N-D",8.25,"Pendant","Light (lux)",172.2
+"N-D",8.5,"Pendant","Light (lux)",592
+"N-D",8.75,"Pendant","Light (lux)",925.7
+"N-D",9,"Pendant","Light (lux)",1302.4
+"N-D",9.25,"Pendant","Light (lux)",2066.7
+"N-D",9.5,"Pendant","Light (lux)",2066.7
+"N-D",9.75,"Pendant","Light (lux)",2583.4
+"N-D",10,"Pendant","Light (lux)",5338.9
+"N-D",10.25,"Pendant","Light (lux)",4133.4
+"N-D",10.5,"Pendant","Light (lux)",5166.7
+"N-D",10.75,"Pendant","Light (lux)",3788.9
+"N-D",11,"Pendant","Light (lux)",5166.7
+"N-D",11.25,"Pendant","Light (lux)",2497.2
+"N-D",11.5,"Pendant","Light (lux)",7577.8
+"N-D",11.75,"Pendant","Light (lux)",2755.6
+"N-D",12,"Pendant","Light (lux)",2411.1
+"N-D",12.25,"Pendant","Light (lux)",3100
+"N-D",12.5,"Pendant","Light (lux)",2583.4
+"N-D",12.75,"Pendant","Light (lux)",2927.8
+"N-D",13,"Pendant","Light (lux)",2152.8
+"N-D",13.25,"Pendant","Light (lux)",1980.6
+"N-D",13.5,"Pendant","Light (lux)",1894.5
+"N-D",13.75,"Pendant","Light (lux)",1722.2
+"N-D",14,"Pendant","Light (lux)",1636.1
+"N-D",14.25,"Pendant","Light (lux)",1463.9
+"N-D",14.5,"Pendant","Light (lux)",1377.8
+"N-D",14.75,"Pendant","Light (lux)",1270.1
+"N-D",15,"Pendant","Light (lux)",1119.5
+"N-D",15.25,"Pendant","Light (lux)",1001
+"N-D",15.5,"Pendant","Light (lux)",828.8
+"N-D",15.75,"Pendant","Light (lux)",635.1
+"N-D",16,"Pendant","Light (lux)",398.3
+"N-D",16.25,"Pendant","Light (lux)",172.2
+"N-D",16.5,"Pendant","Light (lux)",43.1
+"N-D",16.75,"Pendant","Light (lux)",0
+"N-D",17,"Pendant","Light (lux)",0
+"N-D",17.25,"Pendant","Light (lux)",0
+"N-D",17.5,"Pendant","Light (lux)",0
+"N-D",17.75,"Pendant","Light (lux)",0
+"N-D",18,"Pendant","Light (lux)",0
+"N-D",18.25,"Pendant","Light (lux)",0
+"N-D",18.5,"Pendant","Light (lux)",0
+"N-D",18.75,"Pendant","Light (lux)",0
+"N-D",19,"Pendant","Light (lux)",0
+"N-D",19.25,"Pendant","Light (lux)",0
+"N-D",19.5,"Pendant","Light (lux)",0
+"N-D",19.75,"Pendant","Light (lux)",0
+"N-D",20,"Pendant","Light (lux)",0
+"N-D",20.25,"Pendant","Light (lux)",0
+"N-D",20.5,"Pendant","Light (lux)",0
+"N-D",20.75,"Pendant","Light (lux)",0
+"N-D",21,"Pendant","Light (lux)",0
+"N-D",21.25,"Pendant","Light (lux)",0
+"N-D",21.5,"Pendant","Light (lux)",0
+"N-D",21.75,"Pendant","Light (lux)",0
+"N-D",22,"Pendant","Light (lux)",0
+"N-D",22.25,"Pendant","Light (lux)",0
+"N-D",22.5,"Pendant","Light (lux)",0
+"N-D",22.75,"Pendant","Light (lux)",0
+"N-D",23,"Pendant","Light (lux)",0
+"N-D",23.25,"Pendant","Light (lux)",0
+"N-D",23.5,"Pendant","Light (lux)",0
+"N-D",23.75,"Pendant","Light (lux)",0
+"S-C",0,"Pendant","Light (lux)",0
+"S-C",0.25,"Pendant","Light (lux)",0
+"S-C",0.5,"Pendant","Light (lux)",0
+"S-C",0.75,"Pendant","Light (lux)",0
+"S-C",1,"Pendant","Light (lux)",0
+"S-C",1.25,"Pendant","Light (lux)",0
+"S-C",1.5,"Pendant","Light (lux)",0
+"S-C",1.75,"Pendant","Light (lux)",0
+"S-C",2,"Pendant","Light (lux)",0
+"S-C",2.25,"Pendant","Light (lux)",0
+"S-C",2.5,"Pendant","Light (lux)",0
+"S-C",2.75,"Pendant","Light (lux)",0
+"S-C",3,"Pendant","Light (lux)",0
+"S-C",3.25,"Pendant","Light (lux)",0
+"S-C",3.5,"Pendant","Light (lux)",0
+"S-C",3.75,"Pendant","Light (lux)",0
+"S-C",4,"Pendant","Light (lux)",0
+"S-C",4.25,"Pendant","Light (lux)",0
+"S-C",4.5,"Pendant","Light (lux)",0
+"S-C",4.75,"Pendant","Light (lux)",0
+"S-C",5,"Pendant","Light (lux)",0
+"S-C",5.25,"Pendant","Light (lux)",0
+"S-C",5.5,"Pendant","Light (lux)",0
+"S-C",5.75,"Pendant","Light (lux)",0
+"S-C",6,"Pendant","Light (lux)",0
+"S-C",6.25,"Pendant","Light (lux)",0
+"S-C",6.5,"Pendant","Light (lux)",0
+"S-C",6.75,"Pendant","Light (lux)",0
+"S-C",7,"Pendant","Light (lux)",0
+"S-C",7.25,"Pendant","Light (lux)",0
+"S-C",7.5,"Pendant","Light (lux)",0
+"S-C",7.75,"Pendant","Light (lux)",0
+"S-C",8,"Pendant","Light (lux)",53.8
+"S-C",8.25,"Pendant","Light (lux)",150.7
+"S-C",8.5,"Pendant","Light (lux)",505.9
+"S-C",8.75,"Pendant","Light (lux)",839.6
+"S-C",9,"Pendant","Light (lux)",1205.6
+"S-C",9.25,"Pendant","Light (lux)",2325
+"S-C",9.5,"Pendant","Light (lux)",2497.2
+"S-C",9.75,"Pendant","Light (lux)",3444.5
+"S-C",10,"Pendant","Light (lux)",5511.1
+"S-C",10.25,"Pendant","Light (lux)",22044.6
+"S-C",10.5,"Pendant","Light (lux)",22044.6
+"S-C",10.75,"Pendant","Light (lux)",7233.4
+"S-C",11,"Pendant","Light (lux)",18600.1
+"S-C",11.25,"Pendant","Light (lux)",66133.8
+"S-C",11.5,"Pendant","Light (lux)",49600.3
+"S-C",11.75,"Pendant","Light (lux)",24800.2
+"S-C",12,"Pendant","Light (lux)",11711.2
+"S-C",12.25,"Pendant","Light (lux)",12400.1
+"S-C",12.5,"Pendant","Light (lux)",49600.3
+"S-C",12.75,"Pendant","Light (lux)",9300.1
+"S-C",13,"Pendant","Light (lux)",7233.4
+"S-C",13.25,"Pendant","Light (lux)",10333.4
+"S-C",13.5,"Pendant","Light (lux)",5511.1
+"S-C",13.75,"Pendant","Light (lux)",5166.7
+"S-C",14,"Pendant","Light (lux)",4994.5
+"S-C",14.25,"Pendant","Light (lux)",4477.8
+"S-C",14.5,"Pendant","Light (lux)",3788.9
+"S-C",14.75,"Pendant","Light (lux)",3272.2
+"S-C",15,"Pendant","Light (lux)",3616.7
+"S-C",15.25,"Pendant","Light (lux)",2066.7
+"S-C",15.5,"Pendant","Light (lux)",1550
+"S-C",15.75,"Pendant","Light (lux)",1022.6
+"S-C",16,"Pendant","Light (lux)",516.7
+"S-C",16.25,"Pendant","Light (lux)",193.8
+"S-C",16.5,"Pendant","Light (lux)",53.8
+"S-C",16.75,"Pendant","Light (lux)",0
+"S-C",17,"Pendant","Light (lux)",0
+"S-C",17.25,"Pendant","Light (lux)",0
+"S-C",17.5,"Pendant","Light (lux)",0
+"S-C",17.75,"Pendant","Light (lux)",0
+"S-C",18,"Pendant","Light (lux)",0
+"S-C",18.25,"Pendant","Light (lux)",0
+"S-C",18.5,"Pendant","Light (lux)",0
+"S-C",18.75,"Pendant","Light (lux)",0
+"S-C",19,"Pendant","Light (lux)",0
+"S-C",19.25,"Pendant","Light (lux)",0
+"S-C",19.5,"Pendant","Light (lux)",0
+"S-C",19.75,"Pendant","Light (lux)",0
+"S-C",20,"Pendant","Light (lux)",0
+"S-C",20.25,"Pendant","Light (lux)",0
+"S-C",20.5,"Pendant","Light (lux)",0
+"S-C",20.75,"Pendant","Light (lux)",0
+"S-C",21,"Pendant","Light (lux)",0
+"S-C",21.25,"Pendant","Light (lux)",0
+"S-C",21.5,"Pendant","Light (lux)",0
+"S-C",21.75,"Pendant","Light (lux)",0
+"S-C",22,"Pendant","Light (lux)",0
+"S-C",22.25,"Pendant","Light (lux)",0
+"S-C",22.5,"Pendant","Light (lux)",0
+"S-C",22.75,"Pendant","Light (lux)",0
+"S-C",23,"Pendant","Light (lux)",0
+"S-C",23.25,"Pendant","Light (lux)",0
+"S-C",23.5,"Pendant","Light (lux)",0
+"S-C",23.75,"Pendant","Light (lux)",0
+"S-D",0,"Pendant","Light (lux)",0
+"S-D",0.25,"Pendant","Light (lux)",0
+"S-D",0.5,"Pendant","Light (lux)",0
+"S-D",0.75,"Pendant","Light (lux)",0
+"S-D",1,"Pendant","Light (lux)",0
+"S-D",1.25,"Pendant","Light (lux)",0
+"S-D",1.5,"Pendant","Light (lux)",0
+"S-D",1.75,"Pendant","Light (lux)",0
+"S-D",2,"Pendant","Light (lux)",0
+"S-D",2.25,"Pendant","Light (lux)",0
+"S-D",2.5,"Pendant","Light (lux)",0
+"S-D",2.75,"Pendant","Light (lux)",0
+"S-D",3,"Pendant","Light (lux)",0
+"S-D",3.25,"Pendant","Light (lux)",0
+"S-D",3.5,"Pendant","Light (lux)",0
+"S-D",3.75,"Pendant","Light (lux)",0
+"S-D",4,"Pendant","Light (lux)",0
+"S-D",4.25,"Pendant","Light (lux)",0
+"S-D",4.5,"Pendant","Light (lux)",0
+"S-D",4.75,"Pendant","Light (lux)",0
+"S-D",5,"Pendant","Light (lux)",0
+"S-D",5.25,"Pendant","Light (lux)",0
+"S-D",5.5,"Pendant","Light (lux)",0
+"S-D",5.75,"Pendant","Light (lux)",0
+"S-D",6,"Pendant","Light (lux)",0
+"S-D",6.25,"Pendant","Light (lux)",0
+"S-D",6.5,"Pendant","Light (lux)",0
+"S-D",6.75,"Pendant","Light (lux)",0
+"S-D",7,"Pendant","Light (lux)",0
+"S-D",7.25,"Pendant","Light (lux)",0
+"S-D",7.5,"Pendant","Light (lux)",0
+"S-D",7.75,"Pendant","Light (lux)",10.8
+"S-D",8,"Pendant","Light (lux)",75.3
+"S-D",8.25,"Pendant","Light (lux)",204.5
+"S-D",8.5,"Pendant","Light (lux)",645.8
+"S-D",8.75,"Pendant","Light (lux)",1033.3
+"S-D",9,"Pendant","Light (lux)",1463.9
+"S-D",9.25,"Pendant","Light (lux)",2755.6
+"S-D",9.5,"Pendant","Light (lux)",2927.8
+"S-D",9.75,"Pendant","Light (lux)",3444.5
+"S-D",10,"Pendant","Light (lux)",6200
+"S-D",10.25,"Pendant","Light (lux)",9644.5
+"S-D",10.5,"Pendant","Light (lux)",11022.3
+"S-D",10.75,"Pendant","Light (lux)",7233.4
+"S-D",11,"Pendant","Light (lux)",16533.4
+"S-D",11.25,"Pendant","Light (lux)",7577.8
+"S-D",11.5,"Pendant","Light (lux)",13089
+"S-D",11.75,"Pendant","Light (lux)",13777.9
+"S-D",12,"Pendant","Light (lux)",13089
+"S-D",12.25,"Pendant","Light (lux)",9300.1
+"S-D",12.5,"Pendant","Light (lux)",13089
+"S-D",12.75,"Pendant","Light (lux)",12400.1
+"S-D",13,"Pendant","Light (lux)",22044.6
+"S-D",13.25,"Pendant","Light (lux)",8611.2
+"S-D",13.5,"Pendant","Light (lux)",5511.1
+"S-D",13.75,"Pendant","Light (lux)",5511.1
+"S-D",14,"Pendant","Light (lux)",5166.7
+"S-D",14.25,"Pendant","Light (lux)",4994.5
+"S-D",14.5,"Pendant","Light (lux)",4994.5
+"S-D",14.75,"Pendant","Light (lux)",10677.8
+"S-D",15,"Pendant","Light (lux)",4650
+"S-D",15.25,"Pendant","Light (lux)",2927.8
+"S-D",15.5,"Pendant","Light (lux)",2583.4
+"S-D",15.75,"Pendant","Light (lux)",1248.6
+"S-D",16,"Pendant","Light (lux)",570.5
+"S-D",16.25,"Pendant","Light (lux)",215.3
+"S-D",16.5,"Pendant","Light (lux)",53.8
+"S-D",16.75,"Pendant","Light (lux)",0
+"S-D",17,"Pendant","Light (lux)",0
+"S-D",17.25,"Pendant","Light (lux)",0
+"S-D",17.5,"Pendant","Light (lux)",0
+"S-D",17.75,"Pendant","Light (lux)",0
+"S-D",18,"Pendant","Light (lux)",0
+"S-D",18.25,"Pendant","Light (lux)",0
+"S-D",18.5,"Pendant","Light (lux)",0
+"S-D",18.75,"Pendant","Light (lux)",0
+"S-D",19,"Pendant","Light (lux)",0
+"S-D",19.25,"Pendant","Light (lux)",0
+"S-D",19.5,"Pendant","Light (lux)",0
+"S-D",19.75,"Pendant","Light (lux)",0
+"S-D",20,"Pendant","Light (lux)",0
+"S-D",20.25,"Pendant","Light (lux)",0
+"S-D",20.5,"Pendant","Light (lux)",0
+"S-D",20.75,"Pendant","Light (lux)",0
+"S-D",21,"Pendant","Light (lux)",0
+"S-D",21.25,"Pendant","Light (lux)",0
+"S-D",21.5,"Pendant","Light (lux)",0
+"S-D",21.75,"Pendant","Light (lux)",0
+"S-D",22,"Pendant","Light (lux)",0
+"S-D",22.25,"Pendant","Light (lux)",0
+"S-D",22.5,"Pendant","Light (lux)",0
+"S-D",22.75,"Pendant","Light (lux)",0
+"S-D",23,"Pendant","Light (lux)",0
+"S-D",23.25,"Pendant","Light (lux)",0
+"S-D",23.5,"Pendant","Light (lux)",0
+"S-D",23.75,"Pendant","Light (lux)",0
+"N-C",0,"Rep 1","Air +15 cm (deg C)",1.25
+"N-C",0.25,"Rep 1","Air +15 cm (deg C)",1.25
+"N-C",0.5,"Rep 1","Air +15 cm (deg C)",1.188
+"N-C",0.75,"Rep 1","Air +15 cm (deg C)",1.063
+"N-C",1,"Rep 1","Air +15 cm (deg C)",0.875
+"N-C",1.25,"Rep 1","Air +15 cm (deg C)",0.875
+"N-C",1.5,"Rep 1","Air +15 cm (deg C)",0.813
+"N-C",1.75,"Rep 1","Air +15 cm (deg C)",0.75
+"N-C",2,"Rep 1","Air +15 cm (deg C)",0.75
+"N-C",2.25,"Rep 1","Air +15 cm (deg C)",0.688
+"N-C",2.5,"Rep 1","Air +15 cm (deg C)",0.5
+"N-C",2.75,"Rep 1","Air +15 cm (deg C)",0.5
+"N-C",3,"Rep 1","Air +15 cm (deg C)",0.375
+"N-C",3.25,"Rep 1","Air +15 cm (deg C)",0.25
+"N-C",3.5,"Rep 1","Air +15 cm (deg C)",0.125
+"N-C",3.75,"Rep 1","Air +15 cm (deg C)",0
+"N-C",4,"Rep 1","Air +15 cm (deg C)",0
+"N-C",4.25,"Rep 1","Air +15 cm (deg C)",0
+"N-C",4.5,"Rep 1","Air +15 cm (deg C)",0
+"N-C",4.75,"Rep 1","Air +15 cm (deg C)",-0.125
+"N-C",5,"Rep 1","Air +15 cm (deg C)",-0.188
+"N-C",5.25,"Rep 1","Air +15 cm (deg C)",-0.25
+"N-C",5.5,"Rep 1","Air +15 cm (deg C)",-0.375
+"N-C",5.75,"Rep 1","Air +15 cm (deg C)",-0.375
+"N-C",6,"Rep 1","Air +15 cm (deg C)",-0.5
+"N-C",6.25,"Rep 1","Air +15 cm (deg C)",-0.5
+"N-C",6.5,"Rep 1","Air +15 cm (deg C)",-0.5
+"N-C",6.75,"Rep 1","Air +15 cm (deg C)",-0.5
+"N-C",7,"Rep 1","Air +15 cm (deg C)",-0.5
+"N-C",7.25,"Rep 1","Air +15 cm (deg C)",-0.625
+"N-C",7.5,"Rep 1","Air +15 cm (deg C)",-0.688
+"N-C",7.75,"Rep 1","Air +15 cm (deg C)",-0.75
+"N-C",8,"Rep 1","Air +15 cm (deg C)",-0.75
+"N-C",8.25,"Rep 1","Air +15 cm (deg C)",-0.875
+"N-C",8.5,"Rep 1","Air +15 cm (deg C)",-0.875
+"N-C",8.75,"Rep 1","Air +15 cm (deg C)",-0.875
+"N-C",9,"Rep 1","Air +15 cm (deg C)",-0.938
+"N-C",9.25,"Rep 1","Air +15 cm (deg C)",-0.938
+"N-C",9.5,"Rep 1","Air +15 cm (deg C)",-0.875
+"N-C",9.75,"Rep 1","Air +15 cm (deg C)",-0.688
+"N-C",10,"Rep 1","Air +15 cm (deg C)",-0.625
+"N-C",10.25,"Rep 1","Air +15 cm (deg C)",-0.688
+"N-C",10.5,"Rep 1","Air +15 cm (deg C)",-0.625
+"N-C",10.75,"Rep 1","Air +15 cm (deg C)",-0.75
+"N-C",11,"Rep 1","Air +15 cm (deg C)",-0.75
+"N-C",11.25,"Rep 1","Air +15 cm (deg C)",-0.75
+"N-C",11.5,"Rep 1","Air +15 cm (deg C)",-0.875
+"N-C",11.75,"Rep 1","Air +15 cm (deg C)",-0.813
+"N-C",12,"Rep 1","Air +15 cm (deg C)",-0.688
+"N-C",12.25,"Rep 1","Air +15 cm (deg C)",-0.563
+"N-C",12.5,"Rep 1","Air +15 cm (deg C)",-0.25
+"N-C",12.75,"Rep 1","Air +15 cm (deg C)",-0.063
+"N-C",13,"Rep 1","Air +15 cm (deg C)",0.125
+"N-C",13.25,"Rep 1","Air +15 cm (deg C)",0.313
+"N-C",13.5,"Rep 1","Air +15 cm (deg C)",0.5
+"N-C",13.75,"Rep 1","Air +15 cm (deg C)",0.625
+"N-C",14,"Rep 1","Air +15 cm (deg C)",0.625
+"N-C",14.25,"Rep 1","Air +15 cm (deg C)",0.813
+"N-C",14.5,"Rep 1","Air +15 cm (deg C)",0.875
+"N-C",14.75,"Rep 1","Air +15 cm (deg C)",0.875
+"N-C",15,"Rep 1","Air +15 cm (deg C)",0.875
+"N-C",15.25,"Rep 1","Air +15 cm (deg C)",1
+"N-C",15.5,"Rep 1","Air +15 cm (deg C)",0.875
+"N-C",15.75,"Rep 1","Air +15 cm (deg C)",0.75
+"N-C",16,"Rep 1","Air +15 cm (deg C)",0.5
+"N-C",16.25,"Rep 1","Air +15 cm (deg C)",0.125
+"N-C",16.5,"Rep 1","Air +15 cm (deg C)",-0.188
+"N-C",16.75,"Rep 1","Air +15 cm (deg C)",-0.25
+"N-C",17,"Rep 1","Air +15 cm (deg C)",-0.625
+"N-C",17.25,"Rep 1","Air +15 cm (deg C)",-0.813
+"N-C",17.5,"Rep 1","Air +15 cm (deg C)",-0.875
+"N-C",17.75,"Rep 1","Air +15 cm (deg C)",-1
+"N-C",18,"Rep 1","Air +15 cm (deg C)",-1.125
+"N-C",18.25,"Rep 1","Air +15 cm (deg C)",-1.375
+"N-C",18.5,"Rep 1","Air +15 cm (deg C)",-1.375
+"N-C",18.75,"Rep 1","Air +15 cm (deg C)",-1.375
+"N-C",19,"Rep 1","Air +15 cm (deg C)",-1.438
+"N-C",19.25,"Rep 1","Air +15 cm (deg C)",-1.438
+"N-C",19.5,"Rep 1","Air +15 cm (deg C)",-1.5
+"N-C",19.75,"Rep 1","Air +15 cm (deg C)",-1.625
+"N-C",20,"Rep 1","Air +15 cm (deg C)",-1.75
+"N-C",20.25,"Rep 1","Air +15 cm (deg C)",-1.875
+"N-C",20.5,"Rep 1","Air +15 cm (deg C)",-2
+"N-C",20.75,"Rep 1","Air +15 cm (deg C)",-2.188
+"N-C",21,"Rep 1","Air +15 cm (deg C)",-2.25
+"N-C",21.25,"Rep 1","Air +15 cm (deg C)",-2.25
+"N-C",21.5,"Rep 1","Air +15 cm (deg C)",-2.375
+"N-C",21.75,"Rep 1","Air +15 cm (deg C)",-2.438
+"N-C",22,"Rep 1","Air +15 cm (deg C)",-2.5
+"N-C",22.25,"Rep 1","Air +15 cm (deg C)",-2.75
+"N-C",22.5,"Rep 1","Air +15 cm (deg C)",-2.813
+"N-C",22.75,"Rep 1","Air +15 cm (deg C)",-2.875
+"N-C",23,"Rep 1","Air +15 cm (deg C)",-2.875
+"N-C",23.25,"Rep 1","Air +15 cm (deg C)",-2.938
+"N-C",23.5,"Rep 1","Air +15 cm (deg C)",-3
+"N-C",23.75,"Rep 1","Air +15 cm (deg C)",-3.125
+"N-C",0,"Rep 2","Air +15 cm (deg C)",1.313
+"N-C",0.25,"Rep 2","Air +15 cm (deg C)",1.25
+"N-C",0.5,"Rep 2","Air +15 cm (deg C)",1.188
+"N-C",0.75,"Rep 2","Air +15 cm (deg C)",1.063
+"N-C",1,"Rep 2","Air +15 cm (deg C)",0.938
+"N-C",1.25,"Rep 2","Air +15 cm (deg C)",0.875
+"N-C",1.5,"Rep 2","Air +15 cm (deg C)",0.875
+"N-C",1.75,"Rep 2","Air +15 cm (deg C)",0.75
+"N-C",2,"Rep 2","Air +15 cm (deg C)",0.75
+"N-C",2.25,"Rep 2","Air +15 cm (deg C)",0.75
+"N-C",2.5,"Rep 2","Air +15 cm (deg C)",0.563
+"N-C",2.75,"Rep 2","Air +15 cm (deg C)",0.5
+"N-C",3,"Rep 2","Air +15 cm (deg C)",0.375
+"N-C",3.25,"Rep 2","Air +15 cm (deg C)",0.25
+"N-C",3.5,"Rep 2","Air +15 cm (deg C)",0.063
+"N-C",3.75,"Rep 2","Air +15 cm (deg C)",0
+"N-C",4,"Rep 2","Air +15 cm (deg C)",0
+"N-C",4.25,"Rep 2","Air +15 cm (deg C)",0
+"N-C",4.5,"Rep 2","Air +15 cm (deg C)",0
+"N-C",4.75,"Rep 2","Air +15 cm (deg C)",-0.125
+"N-C",5,"Rep 2","Air +15 cm (deg C)",-0.188
+"N-C",5.25,"Rep 2","Air +15 cm (deg C)",-0.25
+"N-C",5.5,"Rep 2","Air +15 cm (deg C)",-0.375
+"N-C",5.75,"Rep 2","Air +15 cm (deg C)",-0.375
+"N-C",6,"Rep 2","Air +15 cm (deg C)",-0.438
+"N-C",6.25,"Rep 2","Air +15 cm (deg C)",-0.5
+"N-C",6.5,"Rep 2","Air +15 cm (deg C)",-0.438
+"N-C",6.75,"Rep 2","Air +15 cm (deg C)",-0.5
+"N-C",7,"Rep 2","Air +15 cm (deg C)",-0.563
+"N-C",7.25,"Rep 2","Air +15 cm (deg C)",-0.625
+"N-C",7.5,"Rep 2","Air +15 cm (deg C)",-0.75
+"N-C",7.75,"Rep 2","Air +15 cm (deg C)",-0.75
+"N-C",8,"Rep 2","Air +15 cm (deg C)",-0.75
+"N-C",8.25,"Rep 2","Air +15 cm (deg C)",-0.813
+"N-C",8.5,"Rep 2","Air +15 cm (deg C)",-0.875
+"N-C",8.75,"Rep 2","Air +15 cm (deg C)",-0.875
+"N-C",9,"Rep 2","Air +15 cm (deg C)",-1
+"N-C",9.25,"Rep 2","Air +15 cm (deg C)",-0.938
+"N-C",9.5,"Rep 2","Air +15 cm (deg C)",-0.875
+"N-C",9.75,"Rep 2","Air +15 cm (deg C)",-0.75
+"N-C",10,"Rep 2","Air +15 cm (deg C)",-0.625
+"N-C",10.25,"Rep 2","Air +15 cm (deg C)",-0.688
+"N-C",10.5,"Rep 2","Air +15 cm (deg C)",-0.625
+"N-C",10.75,"Rep 2","Air +15 cm (deg C)",-0.688
+"N-C",11,"Rep 2","Air +15 cm (deg C)",-0.688
+"N-C",11.25,"Rep 2","Air +15 cm (deg C)",-0.688
+"N-C",11.5,"Rep 2","Air +15 cm (deg C)",-0.75
+"N-C",11.75,"Rep 2","Air +15 cm (deg C)",-0.625
+"N-C",12,"Rep 2","Air +15 cm (deg C)",-0.563
+"N-C",12.25,"Rep 2","Air +15 cm (deg C)",-0.375
+"N-C",12.5,"Rep 2","Air +15 cm (deg C)",-0.188
+"N-C",12.75,"Rep 2","Air +15 cm (deg C)",0.063
+"N-C",13,"Rep 2","Air +15 cm (deg C)",0.25
+"N-C",13.25,"Rep 2","Air +15 cm (deg C)",0.375
+"N-C",13.5,"Rep 2","Air +15 cm (deg C)",0.563
+"N-C",13.75,"Rep 2","Air +15 cm (deg C)",0.688
+"N-C",14,"Rep 2","Air +15 cm (deg C)",0.75
+"N-C",14.25,"Rep 2","Air +15 cm (deg C)",0.938
+"N-C",14.5,"Rep 2","Air +15 cm (deg C)",1
+"N-C",14.75,"Rep 2","Air +15 cm (deg C)",1
+"N-C",15,"Rep 2","Air +15 cm (deg C)",1
+"N-C",15.25,"Rep 2","Air +15 cm (deg C)",1.063
+"N-C",15.5,"Rep 2","Air +15 cm (deg C)",1
+"N-C",15.75,"Rep 2","Air +15 cm (deg C)",0.875
+"N-C",16,"Rep 2","Air +15 cm (deg C)",0.625
+"N-C",16.25,"Rep 2","Air +15 cm (deg C)",0.25
+"N-C",16.5,"Rep 2","Air +15 cm (deg C)",-0.125
+"N-C",16.75,"Rep 2","Air +15 cm (deg C)",-0.25
+"N-C",17,"Rep 2","Air +15 cm (deg C)",-0.563
+"N-C",17.25,"Rep 2","Air +15 cm (deg C)",-0.75
+"N-C",17.5,"Rep 2","Air +15 cm (deg C)",-0.813
+"N-C",17.75,"Rep 2","Air +15 cm (deg C)",-0.875
+"N-C",18,"Rep 2","Air +15 cm (deg C)",-1
+"N-C",18.25,"Rep 2","Air +15 cm (deg C)",-1.25
+"N-C",18.5,"Rep 2","Air +15 cm (deg C)",-1.313
+"N-C",18.75,"Rep 2","Air +15 cm (deg C)",-1.313
+"N-C",19,"Rep 2","Air +15 cm (deg C)",-1.375
+"N-C",19.25,"Rep 2","Air +15 cm (deg C)",-1.375
+"N-C",19.5,"Rep 2","Air +15 cm (deg C)",-1.5
+"N-C",19.75,"Rep 2","Air +15 cm (deg C)",-1.625
+"N-C",20,"Rep 2","Air +15 cm (deg C)",-1.75
+"N-C",20.25,"Rep 2","Air +15 cm (deg C)",-1.875
+"N-C",20.5,"Rep 2","Air +15 cm (deg C)",-2
+"N-C",20.75,"Rep 2","Air +15 cm (deg C)",-2.125
+"N-C",21,"Rep 2","Air +15 cm (deg C)",-2.25
+"N-C",21.25,"Rep 2","Air +15 cm (deg C)",-2.25
+"N-C",21.5,"Rep 2","Air +15 cm (deg C)",-2.313
+"N-C",21.75,"Rep 2","Air +15 cm (deg C)",-2.375
+"N-C",22,"Rep 2","Air +15 cm (deg C)",-2.5
+"N-C",22.25,"Rep 2","Air +15 cm (deg C)",-2.625
+"N-C",22.5,"Rep 2","Air +15 cm (deg C)",-2.813
+"N-C",22.75,"Rep 2","Air +15 cm (deg C)",-2.875
+"N-C",23,"Rep 2","Air +15 cm (deg C)",-2.875
+"N-C",23.25,"Rep 2","Air +15 cm (deg C)",-2.938
+"N-C",23.5,"Rep 2","Air +15 cm (deg C)",-3
+"N-C",23.75,"Rep 2","Air +15 cm (deg C)",-3.125
+"N-C",0,"Rep 3","Air +15 cm (deg C)",1.313
+"N-C",0.25,"Rep 3","Air +15 cm (deg C)",1.25
+"N-C",0.5,"Rep 3","Air +15 cm (deg C)",1.188
+"N-C",0.75,"Rep 3","Air +15 cm (deg C)",1.063
+"N-C",1,"Rep 3","Air +15 cm (deg C)",0.938
+"N-C",1.25,"Rep 3","Air +15 cm (deg C)",0.875
+"N-C",1.5,"Rep 3","Air +15 cm (deg C)",0.875
+"N-C",1.75,"Rep 3","Air +15 cm (deg C)",0.75
+"N-C",2,"Rep 3","Air +15 cm (deg C)",0.75
+"N-C",2.25,"Rep 3","Air +15 cm (deg C)",0.75
+"N-C",2.5,"Rep 3","Air +15 cm (deg C)",0.625
+"N-C",2.75,"Rep 3","Air +15 cm (deg C)",0.563
+"N-C",3,"Rep 3","Air +15 cm (deg C)",0.5
+"N-C",3.25,"Rep 3","Air +15 cm (deg C)",0.25
+"N-C",3.5,"Rep 3","Air +15 cm (deg C)",0.125
+"N-C",3.75,"Rep 3","Air +15 cm (deg C)",0
+"N-C",4,"Rep 3","Air +15 cm (deg C)",0
+"N-C",4.25,"Rep 3","Air +15 cm (deg C)",0
+"N-C",4.5,"Rep 3","Air +15 cm (deg C)",0
+"N-C",4.75,"Rep 3","Air +15 cm (deg C)",-0.125
+"N-C",5,"Rep 3","Air +15 cm (deg C)",-0.125
+"N-C",5.25,"Rep 3","Air +15 cm (deg C)",-0.25
+"N-C",5.5,"Rep 3","Air +15 cm (deg C)",-0.25
+"N-C",5.75,"Rep 3","Air +15 cm (deg C)",-0.375
+"N-C",6,"Rep 3","Air +15 cm (deg C)",-0.375
+"N-C",6.25,"Rep 3","Air +15 cm (deg C)",-0.375
+"N-C",6.5,"Rep 3","Air +15 cm (deg C)",-0.375
+"N-C",6.75,"Rep 3","Air +15 cm (deg C)",-0.5
+"N-C",7,"Rep 3","Air +15 cm (deg C)",-0.5
+"N-C",7.25,"Rep 3","Air +15 cm (deg C)",-0.563
+"N-C",7.5,"Rep 3","Air +15 cm (deg C)",-0.688
+"N-C",7.75,"Rep 3","Air +15 cm (deg C)",-0.75
+"N-C",8,"Rep 3","Air +15 cm (deg C)",-0.75
+"N-C",8.25,"Rep 3","Air +15 cm (deg C)",-0.75
+"N-C",8.5,"Rep 3","Air +15 cm (deg C)",-0.875
+"N-C",8.75,"Rep 3","Air +15 cm (deg C)",-0.813
+"N-C",9,"Rep 3","Air +15 cm (deg C)",-0.875
+"N-C",9.25,"Rep 3","Air +15 cm (deg C)",-0.938
+"N-C",9.5,"Rep 3","Air +15 cm (deg C)",-0.875
+"N-C",9.75,"Rep 3","Air +15 cm (deg C)",-0.75
+"N-C",10,"Rep 3","Air +15 cm (deg C)",-0.625
+"N-C",10.25,"Rep 3","Air +15 cm (deg C)",-0.688
+"N-C",10.5,"Rep 3","Air +15 cm (deg C)",-0.625
+"N-C",10.75,"Rep 3","Air +15 cm (deg C)",-0.75
+"N-C",11,"Rep 3","Air +15 cm (deg C)",-0.75
+"N-C",11.25,"Rep 3","Air +15 cm (deg C)",-0.75
+"N-C",11.5,"Rep 3","Air +15 cm (deg C)",-0.875
+"N-C",11.75,"Rep 3","Air +15 cm (deg C)",-0.813
+"N-C",12,"Rep 3","Air +15 cm (deg C)",-0.688
+"N-C",12.25,"Rep 3","Air +15 cm (deg C)",-0.5
+"N-C",12.5,"Rep 3","Air +15 cm (deg C)",-0.313
+"N-C",12.75,"Rep 3","Air +15 cm (deg C)",-0.125
+"N-C",13,"Rep 3","Air +15 cm (deg C)",0
+"N-C",13.25,"Rep 3","Air +15 cm (deg C)",0.25
+"N-C",13.5,"Rep 3","Air +15 cm (deg C)",0.375
+"N-C",13.75,"Rep 3","Air +15 cm (deg C)",0.5
+"N-C",14,"Rep 3","Air +15 cm (deg C)",0.5
+"N-C",14.25,"Rep 3","Air +15 cm (deg C)",0.688
+"N-C",14.5,"Rep 3","Air +15 cm (deg C)",0.688
+"N-C",14.75,"Rep 3","Air +15 cm (deg C)",0.75
+"N-C",15,"Rep 3","Air +15 cm (deg C)",0.75
+"N-C",15.25,"Rep 3","Air +15 cm (deg C)",0.688
+"N-C",15.5,"Rep 3","Air +15 cm (deg C)",0.625
+"N-C",15.75,"Rep 3","Air +15 cm (deg C)",0.625
+"N-C",16,"Rep 3","Air +15 cm (deg C)",0.375
+"N-C",16.25,"Rep 3","Air +15 cm (deg C)",0
+"N-C",16.5,"Rep 3","Air +15 cm (deg C)",-0.375
+"N-C",16.75,"Rep 3","Air +15 cm (deg C)",-0.5
+"N-C",17,"Rep 3","Air +15 cm (deg C)",-0.625
+"N-C",17.25,"Rep 3","Air +15 cm (deg C)",-0.875
+"N-C",17.5,"Rep 3","Air +15 cm (deg C)",-0.938
+"N-C",17.75,"Rep 3","Air +15 cm (deg C)",-1.063
+"N-C",18,"Rep 3","Air +15 cm (deg C)",-1.125
+"N-C",18.25,"Rep 3","Air +15 cm (deg C)",-1.375
+"N-C",18.5,"Rep 3","Air +15 cm (deg C)",-1.438
+"N-C",18.75,"Rep 3","Air +15 cm (deg C)",-1.375
+"N-C",19,"Rep 3","Air +15 cm (deg C)",-1.438
+"N-C",19.25,"Rep 3","Air +15 cm (deg C)",-1.5
+"N-C",19.5,"Rep 3","Air +15 cm (deg C)",-1.563
+"N-C",19.75,"Rep 3","Air +15 cm (deg C)",-1.688
+"N-C",20,"Rep 3","Air +15 cm (deg C)",-1.813
+"N-C",20.25,"Rep 3","Air +15 cm (deg C)",-1.875
+"N-C",20.5,"Rep 3","Air +15 cm (deg C)",-2.063
+"N-C",20.75,"Rep 3","Air +15 cm (deg C)",-2.25
+"N-C",21,"Rep 3","Air +15 cm (deg C)",-2.375
+"N-C",21.25,"Rep 3","Air +15 cm (deg C)",-2.313
+"N-C",21.5,"Rep 3","Air +15 cm (deg C)",-2.375
+"N-C",21.75,"Rep 3","Air +15 cm (deg C)",-2.5
+"N-C",22,"Rep 3","Air +15 cm (deg C)",-2.625
+"N-C",22.25,"Rep 3","Air +15 cm (deg C)",-2.813
+"N-C",22.5,"Rep 3","Air +15 cm (deg C)",-2.875
+"N-C",22.75,"Rep 3","Air +15 cm (deg C)",-3
+"N-C",23,"Rep 3","Air +15 cm (deg C)",-3
+"N-C",23.25,"Rep 3","Air +15 cm (deg C)",-3.063
+"N-C",23.5,"Rep 3","Air +15 cm (deg C)",-3.125
+"N-C",23.75,"Rep 3","Air +15 cm (deg C)",-3.25
+"N-D",0,"Rep 1","Air +15 cm (deg C)",1
+"N-D",0.25,"Rep 1","Air +15 cm (deg C)",0.875
+"N-D",0.5,"Rep 1","Air +15 cm (deg C)",0.875
+"N-D",0.75,"Rep 1","Air +15 cm (deg C)",0.75
+"N-D",1,"Rep 1","Air +15 cm (deg C)",0.625
+"N-D",1.25,"Rep 1","Air +15 cm (deg C)",0.563
+"N-D",1.5,"Rep 1","Air +15 cm (deg C)",0.5
+"N-D",1.75,"Rep 1","Air +15 cm (deg C)",0.438
+"N-D",2,"Rep 1","Air +15 cm (deg C)",0.5
+"N-D",2.25,"Rep 1","Air +15 cm (deg C)",0.375
+"N-D",2.5,"Rep 1","Air +15 cm (deg C)",0.25
+"N-D",2.75,"Rep 1","Air +15 cm (deg C)",0.188
+"N-D",3,"Rep 1","Air +15 cm (deg C)",0.125
+"N-D",3.25,"Rep 1","Air +15 cm (deg C)",-0.188
+"N-D",3.5,"Rep 1","Air +15 cm (deg C)",-0.25
+"N-D",3.75,"Rep 1","Air +15 cm (deg C)",-0.313
+"N-D",4,"Rep 1","Air +15 cm (deg C)",-0.313
+"N-D",4.25,"Rep 1","Air +15 cm (deg C)",-0.313
+"N-D",4.5,"Rep 1","Air +15 cm (deg C)",-0.375
+"N-D",4.75,"Rep 1","Air +15 cm (deg C)",-0.438
+"N-D",5,"Rep 1","Air +15 cm (deg C)",-0.5
+"N-D",5.25,"Rep 1","Air +15 cm (deg C)",-0.625
+"N-D",5.5,"Rep 1","Air +15 cm (deg C)",-0.75
+"N-D",5.75,"Rep 1","Air +15 cm (deg C)",-0.75
+"N-D",6,"Rep 1","Air +15 cm (deg C)",-0.813
+"N-D",6.25,"Rep 1","Air +15 cm (deg C)",-0.813
+"N-D",6.5,"Rep 1","Air +15 cm (deg C)",-0.75
+"N-D",6.75,"Rep 1","Air +15 cm (deg C)",-0.813
+"N-D",7,"Rep 1","Air +15 cm (deg C)",-0.875
+"N-D",7.25,"Rep 1","Air +15 cm (deg C)",-0.938
+"N-D",7.5,"Rep 1","Air +15 cm (deg C)",-1.063
+"N-D",7.75,"Rep 1","Air +15 cm (deg C)",-1
+"N-D",8,"Rep 1","Air +15 cm (deg C)",-1.125
+"N-D",8.25,"Rep 1","Air +15 cm (deg C)",-1.125
+"N-D",8.5,"Rep 1","Air +15 cm (deg C)",-1.125
+"N-D",8.75,"Rep 1","Air +15 cm (deg C)",-1.25
+"N-D",9,"Rep 1","Air +15 cm (deg C)",-1.25
+"N-D",9.25,"Rep 1","Air +15 cm (deg C)",-1.25
+"N-D",9.5,"Rep 1","Air +15 cm (deg C)",-1.188
+"N-D",9.75,"Rep 1","Air +15 cm (deg C)",-1
+"N-D",10,"Rep 1","Air +15 cm (deg C)",-0.875
+"N-D",10.25,"Rep 1","Air +15 cm (deg C)",-0.938
+"N-D",10.5,"Rep 1","Air +15 cm (deg C)",-0.813
+"N-D",10.75,"Rep 1","Air +15 cm (deg C)",-0.875
+"N-D",11,"Rep 1","Air +15 cm (deg C)",-0.875
+"N-D",11.25,"Rep 1","Air +15 cm (deg C)",-0.875
+"N-D",11.5,"Rep 1","Air +15 cm (deg C)",-1
+"N-D",11.75,"Rep 1","Air +15 cm (deg C)",-1
+"N-D",12,"Rep 1","Air +15 cm (deg C)",-0.875
+"N-D",12.25,"Rep 1","Air +15 cm (deg C)",-0.75
+"N-D",12.5,"Rep 1","Air +15 cm (deg C)",-0.625
+"N-D",12.75,"Rep 1","Air +15 cm (deg C)",-0.313
+"N-D",13,"Rep 1","Air +15 cm (deg C)",-0.25
+"N-D",13.25,"Rep 1","Air +15 cm (deg C)",-0.125
+"N-D",13.5,"Rep 1","Air +15 cm (deg C)",0
+"N-D",13.75,"Rep 1","Air +15 cm (deg C)",0.188
+"N-D",14,"Rep 1","Air +15 cm (deg C)",0.188
+"N-D",14.25,"Rep 1","Air +15 cm (deg C)",0.25
+"N-D",14.5,"Rep 1","Air +15 cm (deg C)",0.438
+"N-D",14.75,"Rep 1","Air +15 cm (deg C)",0.375
+"N-D",15,"Rep 1","Air +15 cm (deg C)",0.375
+"N-D",15.25,"Rep 1","Air +15 cm (deg C)",0.25
+"N-D",15.5,"Rep 1","Air +15 cm (deg C)",0.25
+"N-D",15.75,"Rep 1","Air +15 cm (deg C)",0.125
+"N-D",16,"Rep 1","Air +15 cm (deg C)",0.125
+"N-D",16.25,"Rep 1","Air +15 cm (deg C)",-0.125
+"N-D",16.5,"Rep 1","Air +15 cm (deg C)",-0.563
+"N-D",16.75,"Rep 1","Air +15 cm (deg C)",-0.688
+"N-D",17,"Rep 1","Air +15 cm (deg C)",-1.063
+"N-D",17.25,"Rep 1","Air +15 cm (deg C)",-1.125
+"N-D",17.5,"Rep 1","Air +15 cm (deg C)",-1.25
+"N-D",17.75,"Rep 1","Air +15 cm (deg C)",-1.375
+"N-D",18,"Rep 1","Air +15 cm (deg C)",-1.5
+"N-D",18.25,"Rep 1","Air +15 cm (deg C)",-1.625
+"N-D",18.5,"Rep 1","Air +15 cm (deg C)",-1.813
+"N-D",18.75,"Rep 1","Air +15 cm (deg C)",-1.813
+"N-D",19,"Rep 1","Air +15 cm (deg C)",-1.938
+"N-D",19.25,"Rep 1","Air +15 cm (deg C)",-1.938
+"N-D",19.5,"Rep 1","Air +15 cm (deg C)",-2.063
+"N-D",19.75,"Rep 1","Air +15 cm (deg C)",-2.25
+"N-D",20,"Rep 1","Air +15 cm (deg C)",-2.313
+"N-D",20.25,"Rep 1","Air +15 cm (deg C)",-2.5
+"N-D",20.5,"Rep 1","Air +15 cm (deg C)",-2.5
+"N-D",20.75,"Rep 1","Air +15 cm (deg C)",-2.75
+"N-D",21,"Rep 1","Air +15 cm (deg C)",-3
+"N-D",21.25,"Rep 1","Air +15 cm (deg C)",-2.938
+"N-D",21.5,"Rep 1","Air +15 cm (deg C)",-3
+"N-D",21.75,"Rep 1","Air +15 cm (deg C)",-3
+"N-D",22,"Rep 1","Air +15 cm (deg C)",-3.125
+"N-D",22.25,"Rep 1","Air +15 cm (deg C)",-3.313
+"N-D",22.5,"Rep 1","Air +15 cm (deg C)",-3.375
+"N-D",22.75,"Rep 1","Air +15 cm (deg C)",-3.563
+"N-D",23,"Rep 1","Air +15 cm (deg C)",-3.625
+"N-D",23.25,"Rep 1","Air +15 cm (deg C)",-3.625
+"N-D",23.5,"Rep 1","Air +15 cm (deg C)",-3.625
+"N-D",23.75,"Rep 1","Air +15 cm (deg C)",-3.875
+"N-D",0,"Rep 2","Air +15 cm (deg C)",1.125
+"N-D",0.25,"Rep 2","Air +15 cm (deg C)",1.063
+"N-D",0.5,"Rep 2","Air +15 cm (deg C)",1.063
+"N-D",0.75,"Rep 2","Air +15 cm (deg C)",0.875
+"N-D",1,"Rep 2","Air +15 cm (deg C)",0.75
+"N-D",1.25,"Rep 2","Air +15 cm (deg C)",0.688
+"N-D",1.5,"Rep 2","Air +15 cm (deg C)",0.625
+"N-D",1.75,"Rep 2","Air +15 cm (deg C)",0.625
+"N-D",2,"Rep 2","Air +15 cm (deg C)",0.625
+"N-D",2.25,"Rep 2","Air +15 cm (deg C)",0.563
+"N-D",2.5,"Rep 2","Air +15 cm (deg C)",0.375
+"N-D",2.75,"Rep 2","Air +15 cm (deg C)",0.375
+"N-D",3,"Rep 2","Air +15 cm (deg C)",0.25
+"N-D",3.25,"Rep 2","Air +15 cm (deg C)",0
+"N-D",3.5,"Rep 2","Air +15 cm (deg C)",-0.125
+"N-D",3.75,"Rep 2","Air +15 cm (deg C)",-0.125
+"N-D",4,"Rep 2","Air +15 cm (deg C)",-0.125
+"N-D",4.25,"Rep 2","Air +15 cm (deg C)",-0.125
+"N-D",4.5,"Rep 2","Air +15 cm (deg C)",-0.188
+"N-D",4.75,"Rep 2","Air +15 cm (deg C)",-0.25
+"N-D",5,"Rep 2","Air +15 cm (deg C)",-0.375
+"N-D",5.25,"Rep 2","Air +15 cm (deg C)",-0.438
+"N-D",5.5,"Rep 2","Air +15 cm (deg C)",-0.5
+"N-D",5.75,"Rep 2","Air +15 cm (deg C)",-0.563
+"N-D",6,"Rep 2","Air +15 cm (deg C)",-0.625
+"N-D",6.25,"Rep 2","Air +15 cm (deg C)",-0.625
+"N-D",6.5,"Rep 2","Air +15 cm (deg C)",-0.625
+"N-D",6.75,"Rep 2","Air +15 cm (deg C)",-0.625
+"N-D",7,"Rep 2","Air +15 cm (deg C)",-0.75
+"N-D",7.25,"Rep 2","Air +15 cm (deg C)",-0.75
+"N-D",7.5,"Rep 2","Air +15 cm (deg C)",-0.875
+"N-D",7.75,"Rep 2","Air +15 cm (deg C)",-0.875
+"N-D",8,"Rep 2","Air +15 cm (deg C)",-0.875
+"N-D",8.25,"Rep 2","Air +15 cm (deg C)",-1
+"N-D",8.5,"Rep 2","Air +15 cm (deg C)",-1
+"N-D",8.75,"Rep 2","Air +15 cm (deg C)",-1
+"N-D",9,"Rep 2","Air +15 cm (deg C)",-1.125
+"N-D",9.25,"Rep 2","Air +15 cm (deg C)",-1.063
+"N-D",9.5,"Rep 2","Air +15 cm (deg C)",-1
+"N-D",9.75,"Rep 2","Air +15 cm (deg C)",-0.813
+"N-D",10,"Rep 2","Air +15 cm (deg C)",-0.625
+"N-D",10.25,"Rep 2","Air +15 cm (deg C)",-0.75
+"N-D",10.5,"Rep 2","Air +15 cm (deg C)",-0.625
+"N-D",10.75,"Rep 2","Air +15 cm (deg C)",-0.625
+"N-D",11,"Rep 2","Air +15 cm (deg C)",-0.625
+"N-D",11.25,"Rep 2","Air +15 cm (deg C)",-0.625
+"N-D",11.5,"Rep 2","Air +15 cm (deg C)",-0.75
+"N-D",11.75,"Rep 2","Air +15 cm (deg C)",-0.813
+"N-D",12,"Rep 2","Air +15 cm (deg C)",-0.75
+"N-D",12.25,"Rep 2","Air +15 cm (deg C)",-0.5
+"N-D",12.5,"Rep 2","Air +15 cm (deg C)",-0.375
+"N-D",12.75,"Rep 2","Air +15 cm (deg C)",-0.125
+"N-D",13,"Rep 2","Air +15 cm (deg C)",-0.125
+"N-D",13.25,"Rep 2","Air +15 cm (deg C)",0
+"N-D",13.5,"Rep 2","Air +15 cm (deg C)",0.125
+"N-D",13.75,"Rep 2","Air +15 cm (deg C)",0.25
+"N-D",14,"Rep 2","Air +15 cm (deg C)",0.25
+"N-D",14.25,"Rep 2","Air +15 cm (deg C)",0.375
+"N-D",14.5,"Rep 2","Air +15 cm (deg C)",0.375
+"N-D",14.75,"Rep 2","Air +15 cm (deg C)",0.375
+"N-D",15,"Rep 2","Air +15 cm (deg C)",0.313
+"N-D",15.25,"Rep 2","Air +15 cm (deg C)",0.25
+"N-D",15.5,"Rep 2","Air +15 cm (deg C)",0.125
+"N-D",15.75,"Rep 2","Air +15 cm (deg C)",0.063
+"N-D",16,"Rep 2","Air +15 cm (deg C)",0.063
+"N-D",16.25,"Rep 2","Air +15 cm (deg C)",-0.375
+"N-D",16.5,"Rep 2","Air +15 cm (deg C)",-0.75
+"N-D",16.75,"Rep 2","Air +15 cm (deg C)",-0.625
+"N-D",17,"Rep 2","Air +15 cm (deg C)",-1
+"N-D",17.25,"Rep 2","Air +15 cm (deg C)",-1.063
+"N-D",17.5,"Rep 2","Air +15 cm (deg C)",-1.25
+"N-D",17.75,"Rep 2","Air +15 cm (deg C)",-1.375
+"N-D",18,"Rep 2","Air +15 cm (deg C)",-1.5
+"N-D",18.25,"Rep 2","Air +15 cm (deg C)",-1.75
+"N-D",18.5,"Rep 2","Air +15 cm (deg C)",-1.875
+"N-D",18.75,"Rep 2","Air +15 cm (deg C)",-1.875
+"N-D",19,"Rep 2","Air +15 cm (deg C)",-2
+"N-D",19.25,"Rep 2","Air +15 cm (deg C)",-1.938
+"N-D",19.5,"Rep 2","Air +15 cm (deg C)",-2
+"N-D",19.75,"Rep 2","Air +15 cm (deg C)",-2.25
+"N-D",20,"Rep 2","Air +15 cm (deg C)",-2.375
+"N-D",20.25,"Rep 2","Air +15 cm (deg C)",-2.5
+"N-D",20.5,"Rep 2","Air +15 cm (deg C)",-2.5
+"N-D",20.75,"Rep 2","Air +15 cm (deg C)",-2.75
+"N-D",21,"Rep 2","Air +15 cm (deg C)",-2.875
+"N-D",21.25,"Rep 2","Air +15 cm (deg C)",-2.938
+"N-D",21.5,"Rep 2","Air +15 cm (deg C)",-2.875
+"N-D",21.75,"Rep 2","Air +15 cm (deg C)",-3
+"N-D",22,"Rep 2","Air +15 cm (deg C)",-3.125
+"N-D",22.25,"Rep 2","Air +15 cm (deg C)",-3.25
+"N-D",22.5,"Rep 2","Air +15 cm (deg C)",-3.375
+"N-D",22.75,"Rep 2","Air +15 cm (deg C)",-3.5
+"N-D",23,"Rep 2","Air +15 cm (deg C)",-3.563
+"N-D",23.25,"Rep 2","Air +15 cm (deg C)",-3.625
+"N-D",23.5,"Rep 2","Air +15 cm (deg C)",-3.625
+"N-D",23.75,"Rep 2","Air +15 cm (deg C)",-3.813
+"N-D",0,"Rep 3","Air +15 cm (deg C)",1
+"N-D",0.25,"Rep 3","Air +15 cm (deg C)",0.938
+"N-D",0.5,"Rep 3","Air +15 cm (deg C)",0.875
+"N-D",0.75,"Rep 3","Air +15 cm (deg C)",0.75
+"N-D",1,"Rep 3","Air +15 cm (deg C)",0.625
+"N-D",1.25,"Rep 3","Air +15 cm (deg C)",0.625
+"N-D",1.5,"Rep 3","Air +15 cm (deg C)",0.5
+"N-D",1.75,"Rep 3","Air +15 cm (deg C)",0.438
+"N-D",2,"Rep 3","Air +15 cm (deg C)",0.5
+"N-D",2.25,"Rep 3","Air +15 cm (deg C)",0.375
+"N-D",2.5,"Rep 3","Air +15 cm (deg C)",0.25
+"N-D",2.75,"Rep 3","Air +15 cm (deg C)",0.188
+"N-D",3,"Rep 3","Air +15 cm (deg C)",0.125
+"N-D",3.25,"Rep 3","Air +15 cm (deg C)",-0.125
+"N-D",3.5,"Rep 3","Air +15 cm (deg C)",-0.25
+"N-D",3.75,"Rep 3","Air +15 cm (deg C)",-0.313
+"N-D",4,"Rep 3","Air +15 cm (deg C)",-0.313
+"N-D",4.25,"Rep 3","Air +15 cm (deg C)",-0.313
+"N-D",4.5,"Rep 3","Air +15 cm (deg C)",-0.375
+"N-D",4.75,"Rep 3","Air +15 cm (deg C)",-0.375
+"N-D",5,"Rep 3","Air +15 cm (deg C)",-0.5
+"N-D",5.25,"Rep 3","Air +15 cm (deg C)",-0.625
+"N-D",5.5,"Rep 3","Air +15 cm (deg C)",-0.688
+"N-D",5.75,"Rep 3","Air +15 cm (deg C)",-0.75
+"N-D",6,"Rep 3","Air +15 cm (deg C)",-0.75
+"N-D",6.25,"Rep 3","Air +15 cm (deg C)",-0.813
+"N-D",6.5,"Rep 3","Air +15 cm (deg C)",-0.75
+"N-D",6.75,"Rep 3","Air +15 cm (deg C)",-0.813
+"N-D",7,"Rep 3","Air +15 cm (deg C)",-0.875
+"N-D",7.25,"Rep 3","Air +15 cm (deg C)",-0.938
+"N-D",7.5,"Rep 3","Air +15 cm (deg C)",-1.063
+"N-D",7.75,"Rep 3","Air +15 cm (deg C)",-1
+"N-D",8,"Rep 3","Air +15 cm (deg C)",-1.125
+"N-D",8.25,"Rep 3","Air +15 cm (deg C)",-1.125
+"N-D",8.5,"Rep 3","Air +15 cm (deg C)",-1.125
+"N-D",8.75,"Rep 3","Air +15 cm (deg C)",-1.188
+"N-D",9,"Rep 3","Air +15 cm (deg C)",-1.25
+"N-D",9.25,"Rep 3","Air +15 cm (deg C)",-1.188
+"N-D",9.5,"Rep 3","Air +15 cm (deg C)",-1.188
+"N-D",9.75,"Rep 3","Air +15 cm (deg C)",-1
+"N-D",10,"Rep 3","Air +15 cm (deg C)",-0.813
+"N-D",10.25,"Rep 3","Air +15 cm (deg C)",-0.875
+"N-D",10.5,"Rep 3","Air +15 cm (deg C)",-0.75
+"N-D",10.75,"Rep 3","Air +15 cm (deg C)",-0.75
+"N-D",11,"Rep 3","Air +15 cm (deg C)",-0.813
+"N-D",11.25,"Rep 3","Air +15 cm (deg C)",-0.875
+"N-D",11.5,"Rep 3","Air +15 cm (deg C)",-1
+"N-D",11.75,"Rep 3","Air +15 cm (deg C)",-1
+"N-D",12,"Rep 3","Air +15 cm (deg C)",-0.875
+"N-D",12.25,"Rep 3","Air +15 cm (deg C)",-0.75
+"N-D",12.5,"Rep 3","Air +15 cm (deg C)",-0.625
+"N-D",12.75,"Rep 3","Air +15 cm (deg C)",-0.25
+"N-D",13,"Rep 3","Air +15 cm (deg C)",-0.25
+"N-D",13.25,"Rep 3","Air +15 cm (deg C)",-0.125
+"N-D",13.5,"Rep 3","Air +15 cm (deg C)",0
+"N-D",13.75,"Rep 3","Air +15 cm (deg C)",0.125
+"N-D",14,"Rep 3","Air +15 cm (deg C)",0.125
+"N-D",14.25,"Rep 3","Air +15 cm (deg C)",0.25
+"N-D",14.5,"Rep 3","Air +15 cm (deg C)",0.375
+"N-D",14.75,"Rep 3","Air +15 cm (deg C)",0.313
+"N-D",15,"Rep 3","Air +15 cm (deg C)",0.25
+"N-D",15.25,"Rep 3","Air +15 cm (deg C)",0.188
+"N-D",15.5,"Rep 3","Air +15 cm (deg C)",0
+"N-D",15.75,"Rep 3","Air +15 cm (deg C)",-0.063
+"N-D",16,"Rep 3","Air +15 cm (deg C)",-0.125
+"N-D",16.25,"Rep 3","Air +15 cm (deg C)",-0.5
+"N-D",16.5,"Rep 3","Air +15 cm (deg C)",-0.875
+"N-D",16.75,"Rep 3","Air +15 cm (deg C)",-0.875
+"N-D",17,"Rep 3","Air +15 cm (deg C)",-1
+"N-D",17.25,"Rep 3","Air +15 cm (deg C)",-1.063
+"N-D",17.5,"Rep 3","Air +15 cm (deg C)",-1.25
+"N-D",17.75,"Rep 3","Air +15 cm (deg C)",-1.375
+"N-D",18,"Rep 3","Air +15 cm (deg C)",-1.625
+"N-D",18.25,"Rep 3","Air +15 cm (deg C)",-1.75
+"N-D",18.5,"Rep 3","Air +15 cm (deg C)",-1.875
+"N-D",18.75,"Rep 3","Air +15 cm (deg C)",-1.938
+"N-D",19,"Rep 3","Air +15 cm (deg C)",-2
+"N-D",19.25,"Rep 3","Air +15 cm (deg C)",-2
+"N-D",19.5,"Rep 3","Air +15 cm (deg C)",-2.125
+"N-D",19.75,"Rep 3","Air +15 cm (deg C)",-2.375
+"N-D",20,"Rep 3","Air +15 cm (deg C)",-2.375
+"N-D",20.25,"Rep 3","Air +15 cm (deg C)",-2.5
+"N-D",20.5,"Rep 3","Air +15 cm (deg C)",-2.625
+"N-D",20.75,"Rep 3","Air +15 cm (deg C)",-2.813
+"N-D",21,"Rep 3","Air +15 cm (deg C)",-3
+"N-D",21.25,"Rep 3","Air +15 cm (deg C)",-3.063
+"N-D",21.5,"Rep 3","Air +15 cm (deg C)",-3
+"N-D",21.75,"Rep 3","Air +15 cm (deg C)",-3.063
+"N-D",22,"Rep 3","Air +15 cm (deg C)",-3.25
+"N-D",22.25,"Rep 3","Air +15 cm (deg C)",-3.375
+"N-D",22.5,"Rep 3","Air +15 cm (deg C)",-3.438
+"N-D",22.75,"Rep 3","Air +15 cm (deg C)",-3.625
+"N-D",23,"Rep 3","Air +15 cm (deg C)",-3.625
+"N-D",23.25,"Rep 3","Air +15 cm (deg C)",-3.625
+"N-D",23.5,"Rep 3","Air +15 cm (deg C)",-3.688
+"N-D",23.75,"Rep 3","Air +15 cm (deg C)",-3.875
+"S-C",0,"Rep 1","Air +15 cm (deg C)",1.25
+"S-C",0.25,"Rep 1","Air +15 cm (deg C)",1.125
+"S-C",0.5,"Rep 1","Air +15 cm (deg C)",1.125
+"S-C",0.75,"Rep 1","Air +15 cm (deg C)",1
+"S-C",1,"Rep 1","Air +15 cm (deg C)",0.875
+"S-C",1.25,"Rep 1","Air +15 cm (deg C)",0.875
+"S-C",1.5,"Rep 1","Air +15 cm (deg C)",0.875
+"S-C",1.75,"Rep 1","Air +15 cm (deg C)",0.75
+"S-C",2,"Rep 1","Air +15 cm (deg C)",0.75
+"S-C",2.25,"Rep 1","Air +15 cm (deg C)",0.625
+"S-C",2.5,"Rep 1","Air +15 cm (deg C)",0.5
+"S-C",2.75,"Rep 1","Air +15 cm (deg C)",0.438
+"S-C",3,"Rep 1","Air +15 cm (deg C)",0.375
+"S-C",3.25,"Rep 1","Air +15 cm (deg C)",0.125
+"S-C",3.5,"Rep 1","Air +15 cm (deg C)",0
+"S-C",3.75,"Rep 1","Air +15 cm (deg C)",-0.063
+"S-C",4,"Rep 1","Air +15 cm (deg C)",-0.063
+"S-C",4.25,"Rep 1","Air +15 cm (deg C)",-0.063
+"S-C",4.5,"Rep 1","Air +15 cm (deg C)",-0.125
+"S-C",4.75,"Rep 1","Air +15 cm (deg C)",-0.125
+"S-C",5,"Rep 1","Air +15 cm (deg C)",-0.25
+"S-C",5.25,"Rep 1","Air +15 cm (deg C)",-0.375
+"S-C",5.5,"Rep 1","Air +15 cm (deg C)",-0.375
+"S-C",5.75,"Rep 1","Air +15 cm (deg C)",-0.438
+"S-C",6,"Rep 1","Air +15 cm (deg C)",-0.5
+"S-C",6.25,"Rep 1","Air +15 cm (deg C)",-0.5
+"S-C",6.5,"Rep 1","Air +15 cm (deg C)",-0.438
+"S-C",6.75,"Rep 1","Air +15 cm (deg C)",-0.625
+"S-C",7,"Rep 1","Air +15 cm (deg C)",-0.625
+"S-C",7.25,"Rep 1","Air +15 cm (deg C)",-0.625
+"S-C",7.5,"Rep 1","Air +15 cm (deg C)",-0.75
+"S-C",7.75,"Rep 1","Air +15 cm (deg C)",-0.75
+"S-C",8,"Rep 1","Air +15 cm (deg C)",-0.75
+"S-C",8.25,"Rep 1","Air +15 cm (deg C)",-0.813
+"S-C",8.5,"Rep 1","Air +15 cm (deg C)",-0.813
+"S-C",8.75,"Rep 1","Air +15 cm (deg C)",-0.875
+"S-C",9,"Rep 1","Air +15 cm (deg C)",-0.938
+"S-C",9.25,"Rep 1","Air +15 cm (deg C)",-1
+"S-C",9.5,"Rep 1","Air +15 cm (deg C)",-0.875
+"S-C",9.75,"Rep 1","Air +15 cm (deg C)",-0.625
+"S-C",10,"Rep 1","Air +15 cm (deg C)",-0.188
+"S-C",10.25,"Rep 1","Air +15 cm (deg C)",0.125
+"S-C",10.5,"Rep 1","Air +15 cm (deg C)",1.5
+"S-C",10.75,"Rep 1","Air +15 cm (deg C)",2.063
+"S-C",11,"Rep 1","Air +15 cm (deg C)",4.938
+"S-C",11.25,"Rep 1","Air +15 cm (deg C)",6.25
+"S-C",11.5,"Rep 1","Air +15 cm (deg C)",6.688
+"S-C",11.75,"Rep 1","Air +15 cm (deg C)",5.375
+"S-C",12,"Rep 1","Air +15 cm (deg C)",6.25
+"S-C",12.25,"Rep 1","Air +15 cm (deg C)",4.313
+"S-C",12.5,"Rep 1","Air +15 cm (deg C)",6.438
+"S-C",12.75,"Rep 1","Air +15 cm (deg C)",7.125
+"S-C",13,"Rep 1","Air +15 cm (deg C)",6.688
+"S-C",13.25,"Rep 1","Air +15 cm (deg C)",6.875
+"S-C",13.5,"Rep 1","Air +15 cm (deg C)",5.188
+"S-C",13.75,"Rep 1","Air +15 cm (deg C)",3.875
+"S-C",14,"Rep 1","Air +15 cm (deg C)",3.5
+"S-C",14.25,"Rep 1","Air +15 cm (deg C)",3.25
+"S-C",14.5,"Rep 1","Air +15 cm (deg C)",3.125
+"S-C",14.75,"Rep 1","Air +15 cm (deg C)",2.938
+"S-C",15,"Rep 1","Air +15 cm (deg C)",2.875
+"S-C",15.25,"Rep 1","Air +15 cm (deg C)",2.5
+"S-C",15.5,"Rep 1","Air +15 cm (deg C)",2.188
+"S-C",15.75,"Rep 1","Air +15 cm (deg C)",1.5
+"S-C",16,"Rep 1","Air +15 cm (deg C)",1.125
+"S-C",16.25,"Rep 1","Air +15 cm (deg C)",0.688
+"S-C",16.5,"Rep 1","Air +15 cm (deg C)",0.25
+"S-C",16.75,"Rep 1","Air +15 cm (deg C)",0.125
+"S-C",17,"Rep 1","Air +15 cm (deg C)",-0.125
+"S-C",17.25,"Rep 1","Air +15 cm (deg C)",-0.5
+"S-C",17.5,"Rep 1","Air +15 cm (deg C)",-0.75
+"S-C",17.75,"Rep 1","Air +15 cm (deg C)",-0.875
+"S-C",18,"Rep 1","Air +15 cm (deg C)",-1.125
+"S-C",18.25,"Rep 1","Air +15 cm (deg C)",-1.375
+"S-C",18.5,"Rep 1","Air +15 cm (deg C)",-1.5
+"S-C",18.75,"Rep 1","Air +15 cm (deg C)",-1.5
+"S-C",19,"Rep 1","Air +15 cm (deg C)",-1.625
+"S-C",19.25,"Rep 1","Air +15 cm (deg C)",-1.625
+"S-C",19.5,"Rep 1","Air +15 cm (deg C)",-1.813
+"S-C",19.75,"Rep 1","Air +15 cm (deg C)",-1.875
+"S-C",20,"Rep 1","Air +15 cm (deg C)",-2
+"S-C",20.25,"Rep 1","Air +15 cm (deg C)",-2.125
+"S-C",20.5,"Rep 1","Air +15 cm (deg C)",-2.188
+"S-C",20.75,"Rep 1","Air +15 cm (deg C)",-2.438
+"S-C",21,"Rep 1","Air +15 cm (deg C)",-2.375
+"S-C",21.25,"Rep 1","Air +15 cm (deg C)",-2.25
+"S-C",21.5,"Rep 1","Air +15 cm (deg C)",-2.5
+"S-C",21.75,"Rep 1","Air +15 cm (deg C)",-2.625
+"S-C",22,"Rep 1","Air +15 cm (deg C)",-2.813
+"S-C",22.25,"Rep 1","Air +15 cm (deg C)",-2.875
+"S-C",22.5,"Rep 1","Air +15 cm (deg C)",-3
+"S-C",22.75,"Rep 1","Air +15 cm (deg C)",-3
+"S-C",23,"Rep 1","Air +15 cm (deg C)",-2.875
+"S-C",23.25,"Rep 1","Air +15 cm (deg C)",-3.125
+"S-C",23.5,"Rep 1","Air +15 cm (deg C)",-3.375
+"S-C",23.75,"Rep 1","Air +15 cm (deg C)",-3.375
+"S-C",0,"Rep 2","Air +15 cm (deg C)",1.125
+"S-C",0.25,"Rep 2","Air +15 cm (deg C)",1.125
+"S-C",0.5,"Rep 2","Air +15 cm (deg C)",1.125
+"S-C",0.75,"Rep 2","Air +15 cm (deg C)",1
+"S-C",1,"Rep 2","Air +15 cm (deg C)",0.875
+"S-C",1.25,"Rep 2","Air +15 cm (deg C)",0.813
+"S-C",1.5,"Rep 2","Air +15 cm (deg C)",0.75
+"S-C",1.75,"Rep 2","Air +15 cm (deg C)",0.625
+"S-C",2,"Rep 2","Air +15 cm (deg C)",0.688
+"S-C",2.25,"Rep 2","Air +15 cm (deg C)",0.563
+"S-C",2.5,"Rep 2","Air +15 cm (deg C)",0.5
+"S-C",2.75,"Rep 2","Air +15 cm (deg C)",0.438
+"S-C",3,"Rep 2","Air +15 cm (deg C)",0.375
+"S-C",3.25,"Rep 2","Air +15 cm (deg C)",0.063
+"S-C",3.5,"Rep 2","Air +15 cm (deg C)",-0.125
+"S-C",3.75,"Rep 2","Air +15 cm (deg C)",-0.125
+"S-C",4,"Rep 2","Air +15 cm (deg C)",-0.125
+"S-C",4.25,"Rep 2","Air +15 cm (deg C)",-0.125
+"S-C",4.5,"Rep 2","Air +15 cm (deg C)",-0.125
+"S-C",4.75,"Rep 2","Air +15 cm (deg C)",-0.25
+"S-C",5,"Rep 2","Air +15 cm (deg C)",-0.25
+"S-C",5.25,"Rep 2","Air +15 cm (deg C)",-0.375
+"S-C",5.5,"Rep 2","Air +15 cm (deg C)",-0.438
+"S-C",5.75,"Rep 2","Air +15 cm (deg C)",-0.5
+"S-C",6,"Rep 2","Air +15 cm (deg C)",-0.563
+"S-C",6.25,"Rep 2","Air +15 cm (deg C)",-0.5
+"S-C",6.5,"Rep 2","Air +15 cm (deg C)",-0.5
+"S-C",6.75,"Rep 2","Air +15 cm (deg C)",-0.625
+"S-C",7,"Rep 2","Air +15 cm (deg C)",-0.625
+"S-C",7.25,"Rep 2","Air +15 cm (deg C)",-0.75
+"S-C",7.5,"Rep 2","Air +15 cm (deg C)",-0.75
+"S-C",7.75,"Rep 2","Air +15 cm (deg C)",-0.75
+"S-C",8,"Rep 2","Air +15 cm (deg C)",-0.75
+"S-C",8.25,"Rep 2","Air +15 cm (deg C)",-0.875
+"S-C",8.5,"Rep 2","Air +15 cm (deg C)",-0.875
+"S-C",8.75,"Rep 2","Air +15 cm (deg C)",-0.938
+"S-C",9,"Rep 2","Air +15 cm (deg C)",-1
+"S-C",9.25,"Rep 2","Air +15 cm (deg C)",-1
+"S-C",9.5,"Rep 2","Air +15 cm (deg C)",-0.938
+"S-C",9.75,"Rep 2","Air +15 cm (deg C)",-0.75
+"S-C",10,"Rep 2","Air +15 cm (deg C)",-0.375
+"S-C",10.25,"Rep 2","Air +15 cm (deg C)",-0.25
+"S-C",10.5,"Rep 2","Air +15 cm (deg C)",0.688
+"S-C",10.75,"Rep 2","Air +15 cm (deg C)",1.5
+"S-C",11,"Rep 2","Air +15 cm (deg C)",1.5
+"S-C",11.25,"Rep 2","Air +15 cm (deg C)",1.75
+"S-C",11.5,"Rep 2","Air +15 cm (deg C)",2
+"S-C",11.75,"Rep 2","Air +15 cm (deg C)",2.25
+"S-C",12,"Rep 2","Air +15 cm (deg C)",2.625
+"S-C",12.25,"Rep 2","Air +15 cm (deg C)",2.75
+"S-C",12.5,"Rep 2","Air +15 cm (deg C)",4.625
+"S-C",12.75,"Rep 2","Air +15 cm (deg C)",4.5
+"S-C",13,"Rep 2","Air +15 cm (deg C)",4.125
+"S-C",13.25,"Rep 2","Air +15 cm (deg C)",3.375
+"S-C",13.5,"Rep 2","Air +15 cm (deg C)",3.875
+"S-C",13.75,"Rep 2","Air +15 cm (deg C)",3.375
+"S-C",14,"Rep 2","Air +15 cm (deg C)",3.125
+"S-C",14.25,"Rep 2","Air +15 cm (deg C)",2.875
+"S-C",14.5,"Rep 2","Air +15 cm (deg C)",2.75
+"S-C",14.75,"Rep 2","Air +15 cm (deg C)",2.625
+"S-C",15,"Rep 2","Air +15 cm (deg C)",2.75
+"S-C",15.25,"Rep 2","Air +15 cm (deg C)",2.313
+"S-C",15.5,"Rep 2","Air +15 cm (deg C)",1.875
+"S-C",15.75,"Rep 2","Air +15 cm (deg C)",1.25
+"S-C",16,"Rep 2","Air +15 cm (deg C)",0.938
+"S-C",16.25,"Rep 2","Air +15 cm (deg C)",0.5
+"S-C",16.5,"Rep 2","Air +15 cm (deg C)",0.125
+"S-C",16.75,"Rep 2","Air +15 cm (deg C)",-0.063
+"S-C",17,"Rep 2","Air +15 cm (deg C)",-0.25
+"S-C",17.25,"Rep 2","Air +15 cm (deg C)",-0.625
+"S-C",17.5,"Rep 2","Air +15 cm (deg C)",-0.813
+"S-C",17.75,"Rep 2","Air +15 cm (deg C)",-1
+"S-C",18,"Rep 2","Air +15 cm (deg C)",-1.25
+"S-C",18.25,"Rep 2","Air +15 cm (deg C)",-1.5
+"S-C",18.5,"Rep 2","Air +15 cm (deg C)",-1.625
+"S-C",18.75,"Rep 2","Air +15 cm (deg C)",-1.625
+"S-C",19,"Rep 2","Air +15 cm (deg C)",-1.688
+"S-C",19.25,"Rep 2","Air +15 cm (deg C)",-1.688
+"S-C",19.5,"Rep 2","Air +15 cm (deg C)",-1.875
+"S-C",19.75,"Rep 2","Air +15 cm (deg C)",-1.938
+"S-C",20,"Rep 2","Air +15 cm (deg C)",-2
+"S-C",20.25,"Rep 2","Air +15 cm (deg C)",-2.063
+"S-C",20.5,"Rep 2","Air +15 cm (deg C)",-2.125
+"S-C",20.75,"Rep 2","Air +15 cm (deg C)",-2.375
+"S-C",21,"Rep 2","Air +15 cm (deg C)",-2.375
+"S-C",21.25,"Rep 2","Air +15 cm (deg C)",-2.375
+"S-C",21.5,"Rep 2","Air +15 cm (deg C)",-2.563
+"S-C",21.75,"Rep 2","Air +15 cm (deg C)",-2.625
+"S-C",22,"Rep 2","Air +15 cm (deg C)",-2.75
+"S-C",22.25,"Rep 2","Air +15 cm (deg C)",-2.875
+"S-C",22.5,"Rep 2","Air +15 cm (deg C)",-3
+"S-C",22.75,"Rep 2","Air +15 cm (deg C)",-3.063
+"S-C",23,"Rep 2","Air +15 cm (deg C)",-3
+"S-C",23.25,"Rep 2","Air +15 cm (deg C)",-3.188
+"S-C",23.5,"Rep 2","Air +15 cm (deg C)",-3.375
+"S-C",23.75,"Rep 2","Air +15 cm (deg C)",-3.438
+"S-C",0,"Rep 3","Air +15 cm (deg C)",0.875
+"S-C",0.25,"Rep 3","Air +15 cm (deg C)",0.813
+"S-C",0.5,"Rep 3","Air +15 cm (deg C)",0.75
+"S-C",0.75,"Rep 3","Air +15 cm (deg C)",0.625
+"S-C",1,"Rep 3","Air +15 cm (deg C)",0.5
+"S-C",1.25,"Rep 3","Air +15 cm (deg C)",0.5
+"S-C",1.5,"Rep 3","Air +15 cm (deg C)",0.5
+"S-C",1.75,"Rep 3","Air +15 cm (deg C)",0.375
+"S-C",2,"Rep 3","Air +15 cm (deg C)",0.375
+"S-C",2.25,"Rep 3","Air +15 cm (deg C)",0.25
+"S-C",2.5,"Rep 3","Air +15 cm (deg C)",0.125
+"S-C",2.75,"Rep 3","Air +15 cm (deg C)",0.063
+"S-C",3,"Rep 3","Air +15 cm (deg C)",0
+"S-C",3.25,"Rep 3","Air +15 cm (deg C)",-0.313
+"S-C",3.5,"Rep 3","Air +15 cm (deg C)",-0.438
+"S-C",3.75,"Rep 3","Air +15 cm (deg C)",-0.438
+"S-C",4,"Rep 3","Air +15 cm (deg C)",-0.5
+"S-C",4.25,"Rep 3","Air +15 cm (deg C)",-0.438
+"S-C",4.5,"Rep 3","Air +15 cm (deg C)",-0.5
+"S-C",4.75,"Rep 3","Air +15 cm (deg C)",-0.5
+"S-C",5,"Rep 3","Air +15 cm (deg C)",-0.625
+"S-C",5.25,"Rep 3","Air +15 cm (deg C)",-0.75
+"S-C",5.5,"Rep 3","Air +15 cm (deg C)",-0.813
+"S-C",5.75,"Rep 3","Air +15 cm (deg C)",-0.875
+"S-C",6,"Rep 3","Air +15 cm (deg C)",-0.938
+"S-C",6.25,"Rep 3","Air +15 cm (deg C)",-0.875
+"S-C",6.5,"Rep 3","Air +15 cm (deg C)",-0.813
+"S-C",6.75,"Rep 3","Air +15 cm (deg C)",-1
+"S-C",7,"Rep 3","Air +15 cm (deg C)",-1
+"S-C",7.25,"Rep 3","Air +15 cm (deg C)",-1.125
+"S-C",7.5,"Rep 3","Air +15 cm (deg C)",-1.125
+"S-C",7.75,"Rep 3","Air +15 cm (deg C)",-1.125
+"S-C",8,"Rep 3","Air +15 cm (deg C)",-1.125
+"S-C",8.25,"Rep 3","Air +15 cm (deg C)",-1.25
+"S-C",8.5,"Rep 3","Air +15 cm (deg C)",-1.25
+"S-C",8.75,"Rep 3","Air +15 cm (deg C)",-1.313
+"S-C",9,"Rep 3","Air +15 cm (deg C)",-1.375
+"S-C",9.25,"Rep 3","Air +15 cm (deg C)",-1.375
+"S-C",9.5,"Rep 3","Air +15 cm (deg C)",-1.25
+"S-C",9.75,"Rep 3","Air +15 cm (deg C)",-1.125
+"S-C",10,"Rep 3","Air +15 cm (deg C)",-0.75
+"S-C",10.25,"Rep 3","Air +15 cm (deg C)",-0.625
+"S-C",10.5,"Rep 3","Air +15 cm (deg C)",0.125
+"S-C",10.75,"Rep 3","Air +15 cm (deg C)",0.563
+"S-C",11,"Rep 3","Air +15 cm (deg C)",1.75
+"S-C",11.25,"Rep 3","Air +15 cm (deg C)",1.438
+"S-C",11.5,"Rep 3","Air +15 cm (deg C)",1.375
+"S-C",11.75,"Rep 3","Air +15 cm (deg C)",1.313
+"S-C",12,"Rep 3","Air +15 cm (deg C)",1.375
+"S-C",12.25,"Rep 3","Air +15 cm (deg C)",1.625
+"S-C",12.5,"Rep 3","Air +15 cm (deg C)",2.188
+"S-C",12.75,"Rep 3","Air +15 cm (deg C)",2.25
+"S-C",13,"Rep 3","Air +15 cm (deg C)",2.75
+"S-C",13.25,"Rep 3","Air +15 cm (deg C)",2.5
+"S-C",13.5,"Rep 3","Air +15 cm (deg C)",2.625
+"S-C",13.75,"Rep 3","Air +15 cm (deg C)",2.5
+"S-C",14,"Rep 3","Air +15 cm (deg C)",2.5
+"S-C",14.25,"Rep 3","Air +15 cm (deg C)",2.5
+"S-C",14.5,"Rep 3","Air +15 cm (deg C)",3.375
+"S-C",14.75,"Rep 3","Air +15 cm (deg C)",3.063
+"S-C",15,"Rep 3","Air +15 cm (deg C)",2.5
+"S-C",15.25,"Rep 3","Air +15 cm (deg C)",2.188
+"S-C",15.5,"Rep 3","Air +15 cm (deg C)",1.75
+"S-C",15.75,"Rep 3","Air +15 cm (deg C)",1.125
+"S-C",16,"Rep 3","Air +15 cm (deg C)",0.75
+"S-C",16.25,"Rep 3","Air +15 cm (deg C)",0.313
+"S-C",16.5,"Rep 3","Air +15 cm (deg C)",0
+"S-C",16.75,"Rep 3","Air +15 cm (deg C)",-0.25
+"S-C",17,"Rep 3","Air +15 cm (deg C)",-0.5
+"S-C",17.25,"Rep 3","Air +15 cm (deg C)",-0.938
+"S-C",17.5,"Rep 3","Air +15 cm (deg C)",-1.125
+"S-C",17.75,"Rep 3","Air +15 cm (deg C)",-1.375
+"S-C",18,"Rep 3","Air +15 cm (deg C)",-1.5
+"S-C",18.25,"Rep 3","Air +15 cm (deg C)",-1.75
+"S-C",18.5,"Rep 3","Air +15 cm (deg C)",-1.875
+"S-C",18.75,"Rep 3","Air +15 cm (deg C)",-1.75
+"S-C",19,"Rep 3","Air +15 cm (deg C)",-1.938
+"S-C",19.25,"Rep 3","Air +15 cm (deg C)",-2
+"S-C",19.5,"Rep 3","Air +15 cm (deg C)",-2.125
+"S-C",19.75,"Rep 3","Air +15 cm (deg C)",-2.188
+"S-C",20,"Rep 3","Air +15 cm (deg C)",-2.313
+"S-C",20.25,"Rep 3","Air +15 cm (deg C)",-2.375
+"S-C",20.5,"Rep 3","Air +15 cm (deg C)",-2.5
+"S-C",20.75,"Rep 3","Air +15 cm (deg C)",-2.75
+"S-C",21,"Rep 3","Air +15 cm (deg C)",-2.625
+"S-C",21.25,"Rep 3","Air +15 cm (deg C)",-2.5
+"S-C",21.5,"Rep 3","Air +15 cm (deg C)",-2.875
+"S-C",21.75,"Rep 3","Air +15 cm (deg C)",-2.875
+"S-C",22,"Rep 3","Air +15 cm (deg C)",-3.063
+"S-C",22.25,"Rep 3","Air +15 cm (deg C)",-3.25
+"S-C",22.5,"Rep 3","Air +15 cm (deg C)",-3.313
+"S-C",22.75,"Rep 3","Air +15 cm (deg C)",-3.25
+"S-C",23,"Rep 3","Air +15 cm (deg C)",-3.25
+"S-C",23.25,"Rep 3","Air +15 cm (deg C)",-3.5
+"S-C",23.5,"Rep 3","Air +15 cm (deg C)",-3.625
+"S-C",23.75,"Rep 3","Air +15 cm (deg C)",-3.75
+"S-D",0,"Rep 1","Air +15 cm (deg C)",1.125
+"S-D",0.25,"Rep 1","Air +15 cm (deg C)",1.063
+"S-D",0.5,"Rep 1","Air +15 cm (deg C)",1
+"S-D",0.75,"Rep 1","Air +15 cm (deg C)",0.875
+"S-D",1,"Rep 1","Air +15 cm (deg C)",0.75
+"S-D",1.25,"Rep 1","Air +15 cm (deg C)",0.75
+"S-D",1.5,"Rep 1","Air +15 cm (deg C)",0.688
+"S-D",1.75,"Rep 1","Air +15 cm (deg C)",0.625
+"S-D",2,"Rep 1","Air +15 cm (deg C)",0.625
+"S-D",2.25,"Rep 1","Air +15 cm (deg C)",0.563
+"S-D",2.5,"Rep 1","Air +15 cm (deg C)",0.375
+"S-D",2.75,"Rep 1","Air +15 cm (deg C)",0.375
+"S-D",3,"Rep 1","Air +15 cm (deg C)",0.313
+"S-D",3.25,"Rep 1","Air +15 cm (deg C)",0
+"S-D",3.5,"Rep 1","Air +15 cm (deg C)",-0.125
+"S-D",3.75,"Rep 1","Air +15 cm (deg C)",-0.125
+"S-D",4,"Rep 1","Air +15 cm (deg C)",-0.125
+"S-D",4.25,"Rep 1","Air +15 cm (deg C)",-0.125
+"S-D",4.5,"Rep 1","Air +15 cm (deg C)",-0.188
+"S-D",4.75,"Rep 1","Air +15 cm (deg C)",-0.25
+"S-D",5,"Rep 1","Air +15 cm (deg C)",-0.375
+"S-D",5.25,"Rep 1","Air +15 cm (deg C)",-0.375
+"S-D",5.5,"Rep 1","Air +15 cm (deg C)",-0.5
+"S-D",5.75,"Rep 1","Air +15 cm (deg C)",-0.5
+"S-D",6,"Rep 1","Air +15 cm (deg C)",-0.625
+"S-D",6.25,"Rep 1","Air +15 cm (deg C)",-0.625
+"S-D",6.5,"Rep 1","Air +15 cm (deg C)",-0.625
+"S-D",6.75,"Rep 1","Air +15 cm (deg C)",-0.625
+"S-D",7,"Rep 1","Air +15 cm (deg C)",-0.688
+"S-D",7.25,"Rep 1","Air +15 cm (deg C)",-0.813
+"S-D",7.5,"Rep 1","Air +15 cm (deg C)",-0.875
+"S-D",7.75,"Rep 1","Air +15 cm (deg C)",-0.875
+"S-D",8,"Rep 1","Air +15 cm (deg C)",-0.938
+"S-D",8.25,"Rep 1","Air +15 cm (deg C)",-1
+"S-D",8.5,"Rep 1","Air +15 cm (deg C)",-1
+"S-D",8.75,"Rep 1","Air +15 cm (deg C)",-1
+"S-D",9,"Rep 1","Air +15 cm (deg C)",-1.063
+"S-D",9.25,"Rep 1","Air +15 cm (deg C)",-1
+"S-D",9.5,"Rep 1","Air +15 cm (deg C)",-1
+"S-D",9.75,"Rep 1","Air +15 cm (deg C)",-0.75
+"S-D",10,"Rep 1","Air +15 cm (deg C)",-0.375
+"S-D",10.25,"Rep 1","Air +15 cm (deg C)",-0.375
+"S-D",10.5,"Rep 1","Air +15 cm (deg C)",0.25
+"S-D",10.75,"Rep 1","Air +15 cm (deg C)",0.5
+"S-D",11,"Rep 1","Air +15 cm (deg C)",1.75
+"S-D",11.25,"Rep 1","Air +15 cm (deg C)",2.625
+"S-D",11.5,"Rep 1","Air +15 cm (deg C)",3
+"S-D",11.75,"Rep 1","Air +15 cm (deg C)",2.188
+"S-D",12,"Rep 1","Air +15 cm (deg C)",2.813
+"S-D",12.25,"Rep 1","Air +15 cm (deg C)",3.125
+"S-D",12.5,"Rep 1","Air +15 cm (deg C)",3.813
+"S-D",12.75,"Rep 1","Air +15 cm (deg C)",3.813
+"S-D",13,"Rep 1","Air +15 cm (deg C)",3.5
+"S-D",13.25,"Rep 1","Air +15 cm (deg C)",3.563
+"S-D",13.5,"Rep 1","Air +15 cm (deg C)",4.375
+"S-D",13.75,"Rep 1","Air +15 cm (deg C)",3.563
+"S-D",14,"Rep 1","Air +15 cm (deg C)",3.125
+"S-D",14.25,"Rep 1","Air +15 cm (deg C)",3.625
+"S-D",14.5,"Rep 1","Air +15 cm (deg C)",4.813
+"S-D",14.75,"Rep 1","Air +15 cm (deg C)",6
+"S-D",15,"Rep 1","Air +15 cm (deg C)",4
+"S-D",15.25,"Rep 1","Air +15 cm (deg C)",3.188
+"S-D",15.5,"Rep 1","Air +15 cm (deg C)",2.25
+"S-D",15.75,"Rep 1","Air +15 cm (deg C)",1.125
+"S-D",16,"Rep 1","Air +15 cm (deg C)",0.438
+"S-D",16.25,"Rep 1","Air +15 cm (deg C)",-0.125
+"S-D",16.5,"Rep 1","Air +15 cm (deg C)",-0.688
+"S-D",16.75,"Rep 1","Air +15 cm (deg C)",-0.875
+"S-D",17,"Rep 1","Air +15 cm (deg C)",-1.125
+"S-D",17.25,"Rep 1","Air +15 cm (deg C)",-1.375
+"S-D",17.5,"Rep 1","Air +15 cm (deg C)",-1.563
+"S-D",17.75,"Rep 1","Air +15 cm (deg C)",-1.75
+"S-D",18,"Rep 1","Air +15 cm (deg C)",-1.875
+"S-D",18.25,"Rep 1","Air +15 cm (deg C)",-2.125
+"S-D",18.5,"Rep 1","Air +15 cm (deg C)",-2.125
+"S-D",18.75,"Rep 1","Air +15 cm (deg C)",-2.125
+"S-D",19,"Rep 1","Air +15 cm (deg C)",-2.125
+"S-D",19.25,"Rep 1","Air +15 cm (deg C)",-2.125
+"S-D",19.5,"Rep 1","Air +15 cm (deg C)",-2.25
+"S-D",19.75,"Rep 1","Air +15 cm (deg C)",-2.375
+"S-D",20,"Rep 1","Air +15 cm (deg C)",-2.563
+"S-D",20.25,"Rep 1","Air +15 cm (deg C)",-2.563
+"S-D",20.5,"Rep 1","Air +15 cm (deg C)",-2.625
+"S-D",20.75,"Rep 1","Air +15 cm (deg C)",-2.875
+"S-D",21,"Rep 1","Air +15 cm (deg C)",-2.875
+"S-D",21.25,"Rep 1","Air +15 cm (deg C)",-2.875
+"S-D",21.5,"Rep 1","Air +15 cm (deg C)",-3
+"S-D",21.75,"Rep 1","Air +15 cm (deg C)",-3.125
+"S-D",22,"Rep 1","Air +15 cm (deg C)",-3.25
+"S-D",22.25,"Rep 1","Air +15 cm (deg C)",-3.375
+"S-D",22.5,"Rep 1","Air +15 cm (deg C)",-3.438
+"S-D",22.75,"Rep 1","Air +15 cm (deg C)",-3.5
+"S-D",23,"Rep 1","Air +15 cm (deg C)",-3.5
+"S-D",23.25,"Rep 1","Air +15 cm (deg C)",-3.625
+"S-D",23.5,"Rep 1","Air +15 cm (deg C)",-3.75
+"S-D",23.75,"Rep 1","Air +15 cm (deg C)",-3.875
+"S-D",0,"Rep 2","Air +15 cm (deg C)",1.125
+"S-D",0.25,"Rep 2","Air +15 cm (deg C)",1.063
+"S-D",0.5,"Rep 2","Air +15 cm (deg C)",1
+"S-D",0.75,"Rep 2","Air +15 cm (deg C)",0.875
+"S-D",1,"Rep 2","Air +15 cm (deg C)",0.688
+"S-D",1.25,"Rep 2","Air +15 cm (deg C)",0.688
+"S-D",1.5,"Rep 2","Air +15 cm (deg C)",0.625
+"S-D",1.75,"Rep 2","Air +15 cm (deg C)",0.625
+"S-D",2,"Rep 2","Air +15 cm (deg C)",0.625
+"S-D",2.25,"Rep 2","Air +15 cm (deg C)",0.5
+"S-D",2.5,"Rep 2","Air +15 cm (deg C)",0.375
+"S-D",2.75,"Rep 2","Air +15 cm (deg C)",0.375
+"S-D",3,"Rep 2","Air +15 cm (deg C)",0.25
+"S-D",3.25,"Rep 2","Air +15 cm (deg C)",0
+"S-D",3.5,"Rep 2","Air +15 cm (deg C)",-0.125
+"S-D",3.75,"Rep 2","Air +15 cm (deg C)",-0.125
+"S-D",4,"Rep 2","Air +15 cm (deg C)",-0.125
+"S-D",4.25,"Rep 2","Air +15 cm (deg C)",-0.125
+"S-D",4.5,"Rep 2","Air +15 cm (deg C)",-0.188
+"S-D",4.75,"Rep 2","Air +15 cm (deg C)",-0.25
+"S-D",5,"Rep 2","Air +15 cm (deg C)",-0.375
+"S-D",5.25,"Rep 2","Air +15 cm (deg C)",-0.375
+"S-D",5.5,"Rep 2","Air +15 cm (deg C)",-0.563
+"S-D",5.75,"Rep 2","Air +15 cm (deg C)",-0.625
+"S-D",6,"Rep 2","Air +15 cm (deg C)",-0.625
+"S-D",6.25,"Rep 2","Air +15 cm (deg C)",-0.625
+"S-D",6.5,"Rep 2","Air +15 cm (deg C)",-0.625
+"S-D",6.75,"Rep 2","Air +15 cm (deg C)",-0.625
+"S-D",7,"Rep 2","Air +15 cm (deg C)",-0.688
+"S-D",7.25,"Rep 2","Air +15 cm (deg C)",-0.75
+"S-D",7.5,"Rep 2","Air +15 cm (deg C)",-0.875
+"S-D",7.75,"Rep 2","Air +15 cm (deg C)",-0.875
+"S-D",8,"Rep 2","Air +15 cm (deg C)",-0.938
+"S-D",8.25,"Rep 2","Air +15 cm (deg C)",-1
+"S-D",8.5,"Rep 2","Air +15 cm (deg C)",-1
+"S-D",8.75,"Rep 2","Air +15 cm (deg C)",-1
+"S-D",9,"Rep 2","Air +15 cm (deg C)",-1.063
+"S-D",9.25,"Rep 2","Air +15 cm (deg C)",-1
+"S-D",9.5,"Rep 2","Air +15 cm (deg C)",-0.938
+"S-D",9.75,"Rep 2","Air +15 cm (deg C)",-0.688
+"S-D",10,"Rep 2","Air +15 cm (deg C)",-0.25
+"S-D",10.25,"Rep 2","Air +15 cm (deg C)",-0.25
+"S-D",10.5,"Rep 2","Air +15 cm (deg C)",0.813
+"S-D",10.75,"Rep 2","Air +15 cm (deg C)",1.063
+"S-D",11,"Rep 2","Air +15 cm (deg C)",1.875
+"S-D",11.25,"Rep 2","Air +15 cm (deg C)",1.813
+"S-D",11.5,"Rep 2","Air +15 cm (deg C)",1.438
+"S-D",11.75,"Rep 2","Air +15 cm (deg C)",1.625
+"S-D",12,"Rep 2","Air +15 cm (deg C)",1.875
+"S-D",12.25,"Rep 2","Air +15 cm (deg C)",1.688
+"S-D",12.5,"Rep 2","Air +15 cm (deg C)",2.375
+"S-D",12.75,"Rep 2","Air +15 cm (deg C)",3
+"S-D",13,"Rep 2","Air +15 cm (deg C)",3.25
+"S-D",13.25,"Rep 2","Air +15 cm (deg C)",3.813
+"S-D",13.5,"Rep 2","Air +15 cm (deg C)",3.625
+"S-D",13.75,"Rep 2","Air +15 cm (deg C)",3.188
+"S-D",14,"Rep 2","Air +15 cm (deg C)",2.813
+"S-D",14.25,"Rep 2","Air +15 cm (deg C)",2.938
+"S-D",14.5,"Rep 2","Air +15 cm (deg C)",2.875
+"S-D",14.75,"Rep 2","Air +15 cm (deg C)",2.813
+"S-D",15,"Rep 2","Air +15 cm (deg C)",2.375
+"S-D",15.25,"Rep 2","Air +15 cm (deg C)",2
+"S-D",15.5,"Rep 2","Air +15 cm (deg C)",1.375
+"S-D",15.75,"Rep 2","Air +15 cm (deg C)",0.813
+"S-D",16,"Rep 2","Air +15 cm (deg C)",0.188
+"S-D",16.25,"Rep 2","Air +15 cm (deg C)",-0.5
+"S-D",16.5,"Rep 2","Air +15 cm (deg C)",-1
+"S-D",16.75,"Rep 2","Air +15 cm (deg C)",-1.188
+"S-D",17,"Rep 2","Air +15 cm (deg C)",-1.25
+"S-D",17.25,"Rep 2","Air +15 cm (deg C)",-1.5
+"S-D",17.5,"Rep 2","Air +15 cm (deg C)",-1.625
+"S-D",17.75,"Rep 2","Air +15 cm (deg C)",-1.813
+"S-D",18,"Rep 2","Air +15 cm (deg C)",-2
+"S-D",18.25,"Rep 2","Air +15 cm (deg C)",-2.188
+"S-D",18.5,"Rep 2","Air +15 cm (deg C)",-2.125
+"S-D",18.75,"Rep 2","Air +15 cm (deg C)",-2.125
+"S-D",19,"Rep 2","Air +15 cm (deg C)",-2.25
+"S-D",19.25,"Rep 2","Air +15 cm (deg C)",-2.25
+"S-D",19.5,"Rep 2","Air +15 cm (deg C)",-2.438
+"S-D",19.75,"Rep 2","Air +15 cm (deg C)",-2.5
+"S-D",20,"Rep 2","Air +15 cm (deg C)",-2.625
+"S-D",20.25,"Rep 2","Air +15 cm (deg C)",-2.688
+"S-D",20.5,"Rep 2","Air +15 cm (deg C)",-2.875
+"S-D",20.75,"Rep 2","Air +15 cm (deg C)",-3.125
+"S-D",21,"Rep 2","Air +15 cm (deg C)",-3
+"S-D",21.25,"Rep 2","Air +15 cm (deg C)",-2.938
+"S-D",21.5,"Rep 2","Air +15 cm (deg C)",-3.25
+"S-D",21.75,"Rep 2","Air +15 cm (deg C)",-3.375
+"S-D",22,"Rep 2","Air +15 cm (deg C)",-3.5
+"S-D",22.25,"Rep 2","Air +15 cm (deg C)",-3.625
+"S-D",22.5,"Rep 2","Air +15 cm (deg C)",-3.625
+"S-D",22.75,"Rep 2","Air +15 cm (deg C)",-3.625
+"S-D",23,"Rep 2","Air +15 cm (deg C)",-3.625
+"S-D",23.25,"Rep 2","Air +15 cm (deg C)",-3.813
+"S-D",23.5,"Rep 2","Air +15 cm (deg C)",-3.938
+"S-D",23.75,"Rep 2","Air +15 cm (deg C)",-4.125
+"S-D",0,"Rep 3","Air +15 cm (deg C)",1.125
+"S-D",0.25,"Rep 3","Air +15 cm (deg C)",1.125
+"S-D",0.5,"Rep 3","Air +15 cm (deg C)",1
+"S-D",0.75,"Rep 3","Air +15 cm (deg C)",0.875
+"S-D",1,"Rep 3","Air +15 cm (deg C)",0.75
+"S-D",1.25,"Rep 3","Air +15 cm (deg C)",0.75
+"S-D",1.5,"Rep 3","Air +15 cm (deg C)",0.688
+"S-D",1.75,"Rep 3","Air +15 cm (deg C)",0.625
+"S-D",2,"Rep 3","Air +15 cm (deg C)",0.625
+"S-D",2.25,"Rep 3","Air +15 cm (deg C)",0.563
+"S-D",2.5,"Rep 3","Air +15 cm (deg C)",0.375
+"S-D",2.75,"Rep 3","Air +15 cm (deg C)",0.375
+"S-D",3,"Rep 3","Air +15 cm (deg C)",0.313
+"S-D",3.25,"Rep 3","Air +15 cm (deg C)",0.063
+"S-D",3.5,"Rep 3","Air +15 cm (deg C)",-0.063
+"S-D",3.75,"Rep 3","Air +15 cm (deg C)",-0.125
+"S-D",4,"Rep 3","Air +15 cm (deg C)",-0.063
+"S-D",4.25,"Rep 3","Air +15 cm (deg C)",-0.125
+"S-D",4.5,"Rep 3","Air +15 cm (deg C)",-0.125
+"S-D",4.75,"Rep 3","Air +15 cm (deg C)",-0.25
+"S-D",5,"Rep 3","Air +15 cm (deg C)",-0.375
+"S-D",5.25,"Rep 3","Air +15 cm (deg C)",-0.375
+"S-D",5.5,"Rep 3","Air +15 cm (deg C)",-0.5
+"S-D",5.75,"Rep 3","Air +15 cm (deg C)",-0.5
+"S-D",6,"Rep 3","Air +15 cm (deg C)",-0.563
+"S-D",6.25,"Rep 3","Air +15 cm (deg C)",-0.625
+"S-D",6.5,"Rep 3","Air +15 cm (deg C)",-0.563
+"S-D",6.75,"Rep 3","Air +15 cm (deg C)",-0.625
+"S-D",7,"Rep 3","Air +15 cm (deg C)",-0.688
+"S-D",7.25,"Rep 3","Air +15 cm (deg C)",-0.75
+"S-D",7.5,"Rep 3","Air +15 cm (deg C)",-0.813
+"S-D",7.75,"Rep 3","Air +15 cm (deg C)",-0.875
+"S-D",8,"Rep 3","Air +15 cm (deg C)",-0.875
+"S-D",8.25,"Rep 3","Air +15 cm (deg C)",-1
+"S-D",8.5,"Rep 3","Air +15 cm (deg C)",-0.938
+"S-D",8.75,"Rep 3","Air +15 cm (deg C)",-1
+"S-D",9,"Rep 3","Air +15 cm (deg C)",-1
+"S-D",9.25,"Rep 3","Air +15 cm (deg C)",-1
+"S-D",9.5,"Rep 3","Air +15 cm (deg C)",-0.938
+"S-D",9.75,"Rep 3","Air +15 cm (deg C)",-0.625
+"S-D",10,"Rep 3","Air +15 cm (deg C)",-0.375
+"S-D",10.25,"Rep 3","Air +15 cm (deg C)",-0.375
+"S-D",10.5,"Rep 3","Air +15 cm (deg C)",0.063
+"S-D",10.75,"Rep 3","Air +15 cm (deg C)",0.375
+"S-D",11,"Rep 3","Air +15 cm (deg C)",0.688
+"S-D",11.25,"Rep 3","Air +15 cm (deg C)",1.125
+"S-D",11.5,"Rep 3","Air +15 cm (deg C)",1.25
+"S-D",11.75,"Rep 3","Air +15 cm (deg C)",1.625
+"S-D",12,"Rep 3","Air +15 cm (deg C)",2.25
+"S-D",12.25,"Rep 3","Air +15 cm (deg C)",2.625
+"S-D",12.5,"Rep 3","Air +15 cm (deg C)",3.438
+"S-D",12.75,"Rep 3","Air +15 cm (deg C)",4.75
+"S-D",13,"Rep 3","Air +15 cm (deg C)",3.688
+"S-D",13.25,"Rep 3","Air +15 cm (deg C)",3.25
+"S-D",13.5,"Rep 3","Air +15 cm (deg C)",4
+"S-D",13.75,"Rep 3","Air +15 cm (deg C)",4.25
+"S-D",14,"Rep 3","Air +15 cm (deg C)",4
+"S-D",14.25,"Rep 3","Air +15 cm (deg C)",4.313
+"S-D",14.5,"Rep 3","Air +15 cm (deg C)",6.125
+"S-D",14.75,"Rep 3","Air +15 cm (deg C)",5.188
+"S-D",15,"Rep 3","Air +15 cm (deg C)",4.438
+"S-D",15.25,"Rep 3","Air +15 cm (deg C)",4.688
+"S-D",15.5,"Rep 3","Air +15 cm (deg C)",2.563
+"S-D",15.75,"Rep 3","Air +15 cm (deg C)",1
+"S-D",16,"Rep 3","Air +15 cm (deg C)",0.25
+"S-D",16.25,"Rep 3","Air +15 cm (deg C)",-0.313
+"S-D",16.5,"Rep 3","Air +15 cm (deg C)",-0.875
+"S-D",16.75,"Rep 3","Air +15 cm (deg C)",-1.125
+"S-D",17,"Rep 3","Air +15 cm (deg C)",-1.25
+"S-D",17.25,"Rep 3","Air +15 cm (deg C)",-1.5
+"S-D",17.5,"Rep 3","Air +15 cm (deg C)",-1.625
+"S-D",17.75,"Rep 3","Air +15 cm (deg C)",-1.875
+"S-D",18,"Rep 3","Air +15 cm (deg C)",-2
+"S-D",18.25,"Rep 3","Air +15 cm (deg C)",-2.25
+"S-D",18.5,"Rep 3","Air +15 cm (deg C)",-2.25
+"S-D",18.75,"Rep 3","Air +15 cm (deg C)",-2.125
+"S-D",19,"Rep 3","Air +15 cm (deg C)",-2.313
+"S-D",19.25,"Rep 3","Air +15 cm (deg C)",-2.25
+"S-D",19.5,"Rep 3","Air +15 cm (deg C)",-2.438
+"S-D",19.75,"Rep 3","Air +15 cm (deg C)",-2.5
+"S-D",20,"Rep 3","Air +15 cm (deg C)",-2.75
+"S-D",20.25,"Rep 3","Air +15 cm (deg C)",-2.688
+"S-D",20.5,"Rep 3","Air +15 cm (deg C)",-2.813
+"S-D",20.75,"Rep 3","Air +15 cm (deg C)",-3.063
+"S-D",21,"Rep 3","Air +15 cm (deg C)",-3.063
+"S-D",21.25,"Rep 3","Air +15 cm (deg C)",-3
+"S-D",21.5,"Rep 3","Air +15 cm (deg C)",-3.25
+"S-D",21.75,"Rep 3","Air +15 cm (deg C)",-3.375
+"S-D",22,"Rep 3","Air +15 cm (deg C)",-3.5
+"S-D",22.25,"Rep 3","Air +15 cm (deg C)",-3.5
+"S-D",22.5,"Rep 3","Air +15 cm (deg C)",-3.563
+"S-D",22.75,"Rep 3","Air +15 cm (deg C)",-3.625
+"S-D",23,"Rep 3","Air +15 cm (deg C)",-3.625
+"S-D",23.25,"Rep 3","Air +15 cm (deg C)",-3.875
+"S-D",23.5,"Rep 3","Air +15 cm (deg C)",-3.938
+"S-D",23.75,"Rep 3","Air +15 cm (deg C)",-4.125

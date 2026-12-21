@@ -1,0 +1,13 @@
+"sample_id","plot","replicate","aspect","forest","texture","TOMST_serial","matched"
+"NC1","N-C",1,"North","Coniferous","Sandy clay loam","95137649",TRUE
+"NC2","N-C",2,"North","Coniferous","Sandy clay loam","95137607",TRUE
+"NC3","N-C",3,"North","Coniferous","Sandy clay loam","95137611",TRUE
+"ND1","N-D",1,"North","Deciduous","Silty clay","95328198",TRUE
+"ND2","N-D",2,"North","Deciduous","Silty clay loam","95137615",TRUE
+"ND3","N-D",3,"North","Deciduous","Silty clay loam","95141872",TRUE
+"SC1","S-C",1,"South","Coniferous","Silty clay","95137609",TRUE
+"SC2","S-C",2,"South","Coniferous","Sandy clay loam","94210316",TRUE
+"SC3","S-C",3,"South","Coniferous","Sandy clay","94210354",TRUE
+"SD1","S-D",1,"South","Deciduous","Sandy clay loam","95137628",TRUE
+"SD2","S-D",2,"South","Deciduous","Silt loam","95137621",TRUE
+"SD3","S-D",3,"South","Deciduous","Silt loam","94210380",TRUE

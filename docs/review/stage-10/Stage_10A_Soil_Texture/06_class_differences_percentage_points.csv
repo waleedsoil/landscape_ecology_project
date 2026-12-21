@@ -1,0 +1,7 @@
+"contrast","Sandy clay loam","Sandy clay","Silty clay","Silty clay loam","Silt loam"
+"S-C minus N-C",-75,50,25,0,0
+"S-D minus N-D",0,0,-25,-50,75
+"N-C minus N-D",75,0,-25,-50,0
+"S-C minus S-D",0,50,25,0,-75
+"South minus North",-37.5,25,0,-25,37.5
+"Conifer minus deciduous",37.5,25,0,-25,-37.5

@@ -1,0 +1,7 @@
+"contrast","N-C","N-D","S-C","S-D"
+"S_N_conifer",-1,0,1,0
+"S_N_deciduous",0,-1,0,1
+"South_North",-0.5,-0.5,0.5,0.5
+"C_D_north",1,-1,0,0
+"C_D_south",0,0,1,-1
+"Conifer_Deciduous",0.5,-0.5,0.5,-0.5

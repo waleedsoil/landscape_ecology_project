@@ -1,0 +1,3 @@
+*.csv -text
+*.R text eol=lf
+*.md text eol=lf

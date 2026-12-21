@@ -1,0 +1,97 @@
+"metric","NC_n","ND_n","SC_n","SD_n","contrast","estimate"
+"canopy_openness_pct",1,1,1,1,"S_N_conifer",10.42
+"canopy_openness_pct",1,1,1,1,"S_N_deciduous",7.83
+"canopy_openness_pct",1,1,1,1,"South_North",9.125
+"canopy_openness_pct",1,1,1,1,"C_D_north",-13.4
+"canopy_openness_pct",1,1,1,1,"C_D_south",-10.81
+"canopy_openness_pct",1,1,1,1,"Conifer_Deciduous",-12.105
+"litter_cm",4,4,2,4,"S_N_conifer",-1.75
+"litter_cm",4,4,2,4,"S_N_deciduous",-1.25
+"litter_cm",4,4,2,4,"South_North",-1.5
+"litter_cm",4,4,2,4,"C_D_north",-3.25
+"litter_cm",4,4,2,4,"C_D_south",-3.75
+"litter_cm",4,4,2,4,"Conifer_Deciduous",-3.5
+"o_horizon_cm",4,2,1,1,"S_N_conifer",-0.5
+"o_horizon_cm",4,2,1,1,"S_N_deciduous",-3.5
+"o_horizon_cm",4,2,1,1,"South_North",-2
+"o_horizon_cm",4,2,1,1,"C_D_north",-1.5
+"o_horizon_cm",4,2,1,1,"C_D_south",1.5
+"o_horizon_cm",4,2,1,1,"Conifer_Deciduous",0
+"pH_lower_minus_upper",4,4,4,4,"S_N_conifer",0.3025
+"pH_lower_minus_upper",4,4,4,4,"S_N_deciduous",-0.2025
+"pH_lower_minus_upper",4,4,4,4,"South_North",0.05
+"pH_lower_minus_upper",4,4,4,4,"C_D_north",-0.255000000000001
+"pH_lower_minus_upper",4,4,4,4,"C_D_south",0.25
+"pH_lower_minus_upper",4,4,4,4,"Conifer_Deciduous",-0.00250000000000039
+"paired_sum_cm",4,2,0,1,"S_N_conifer",
+"paired_sum_cm",4,2,0,1,"S_N_deciduous",-3.5
+"paired_sum_cm",4,2,0,1,"South_North",
+"paired_sum_cm",4,2,0,1,"C_D_north",-5.75
+"paired_sum_cm",4,2,0,1,"C_D_south",
+"paired_sum_cm",4,2,0,1,"Conifer_Deciduous",
+"ph_water_0_5cm",4,4,4,4,"S_N_conifer",-0.36
+"ph_water_0_5cm",4,4,4,4,"S_N_deciduous",0.0700000000000003
+"ph_water_0_5cm",4,4,4,4,"South_North",-0.145
+"ph_water_0_5cm",4,4,4,4,"C_D_north",0.2125
+"ph_water_0_5cm",4,4,4,4,"C_D_south",-0.2175
+"ph_water_0_5cm",4,4,4,4,"Conifer_Deciduous",-0.00249999999999995
+"ph_water_5_15cm",4,4,4,4,"S_N_conifer",-0.0575000000000001
+"ph_water_5_15cm",4,4,4,4,"S_N_deciduous",-0.1325
+"ph_water_5_15cm",4,4,4,4,"South_North",-0.0950000000000002
+"ph_water_5_15cm",4,4,4,4,"C_D_north",-0.0425000000000004
+"ph_water_5_15cm",4,4,4,4,"C_D_south",0.0324999999999998
+"ph_water_5_15cm",4,4,4,4,"Conifer_Deciduous",-0.00500000000000034
+"sample_share_pct_Sandy clay",4,4,4,4,"S_N_conifer",50
+"sample_share_pct_Sandy clay",4,4,4,4,"S_N_deciduous",0
+"sample_share_pct_Sandy clay",4,4,4,4,"South_North",25
+"sample_share_pct_Sandy clay",4,4,4,4,"C_D_north",0
+"sample_share_pct_Sandy clay",4,4,4,4,"C_D_south",50
+"sample_share_pct_Sandy clay",4,4,4,4,"Conifer_Deciduous",25
+"sample_share_pct_Sandy clay loam",4,4,4,4,"S_N_conifer",-75
+"sample_share_pct_Sandy clay loam",4,4,4,4,"S_N_deciduous",0
+"sample_share_pct_Sandy clay loam",4,4,4,4,"South_North",-37.5
+"sample_share_pct_Sandy clay loam",4,4,4,4,"C_D_north",75
+"sample_share_pct_Sandy clay loam",4,4,4,4,"C_D_south",0
+"sample_share_pct_Sandy clay loam",4,4,4,4,"Conifer_Deciduous",37.5
+"sample_share_pct_Silt loam",4,4,4,4,"S_N_conifer",0
+"sample_share_pct_Silt loam",4,4,4,4,"S_N_deciduous",75
+"sample_share_pct_Silt loam",4,4,4,4,"South_North",37.5
+"sample_share_pct_Silt loam",4,4,4,4,"C_D_north",0
+"sample_share_pct_Silt loam",4,4,4,4,"C_D_south",-75
+"sample_share_pct_Silt loam",4,4,4,4,"Conifer_Deciduous",-37.5
+"sample_share_pct_Silty clay",4,4,4,4,"S_N_conifer",25
+"sample_share_pct_Silty clay",4,4,4,4,"S_N_deciduous",-25
+"sample_share_pct_Silty clay",4,4,4,4,"South_North",0
+"sample_share_pct_Silty clay",4,4,4,4,"C_D_north",-25
+"sample_share_pct_Silty clay",4,4,4,4,"C_D_south",25
+"sample_share_pct_Silty clay",4,4,4,4,"Conifer_Deciduous",0
+"sample_share_pct_Silty clay loam",4,4,4,4,"S_N_conifer",0
+"sample_share_pct_Silty clay loam",4,4,4,4,"S_N_deciduous",-50
+"sample_share_pct_Silty clay loam",4,4,4,4,"South_North",-25
+"sample_share_pct_Silty clay loam",4,4,4,4,"C_D_north",-50
+"sample_share_pct_Silty clay loam",4,4,4,4,"C_D_south",0
+"sample_share_pct_Silty clay loam",4,4,4,4,"Conifer_Deciduous",-25
+"sky_pct",1,1,1,1,"S_N_conifer",7.7
+"sky_pct",1,1,1,1,"S_N_deciduous",-1.2
+"sky_pct",1,1,1,1,"South_North",3.25
+"sky_pct",1,1,1,1,"C_D_north",-16.1
+"sky_pct",1,1,1,1,"C_D_south",-7.2
+"sky_pct",1,1,1,1,"Conifer_Deciduous",-11.65
+"sky_pct_t100",1,1,1,1,"S_N_conifer",7.8
+"sky_pct_t100",1,1,1,1,"S_N_deciduous",-1.9
+"sky_pct_t100",1,1,1,1,"South_North",2.95
+"sky_pct_t100",1,1,1,1,"C_D_north",-15.8
+"sky_pct_t100",1,1,1,1,"C_D_south",-6.1
+"sky_pct_t100",1,1,1,1,"Conifer_Deciduous",-10.95
+"sky_pct_t140",1,1,1,1,"S_N_conifer",8.3
+"sky_pct_t140",1,1,1,1,"S_N_deciduous",-1.5
+"sky_pct_t140",1,1,1,1,"South_North",3.4
+"sky_pct_t140",1,1,1,1,"C_D_north",-16.4
+"sky_pct_t140",1,1,1,1,"C_D_south",-6.6
+"sky_pct_t140",1,1,1,1,"Conifer_Deciduous",-11.5
+"sky_pct_t180",1,1,1,1,"S_N_conifer",8.6
+"sky_pct_t180",1,1,1,1,"S_N_deciduous",-0.399999999999999
+"sky_pct_t180",1,1,1,1,"South_North",4.1
+"sky_pct_t180",1,1,1,1,"C_D_north",-15.5
+"sky_pct_t180",1,1,1,1,"C_D_south",-6.5
+"sky_pct_t180",1,1,1,1,"Conifer_Deciduous",-11

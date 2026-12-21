@@ -1,0 +1,9 @@
+"layer","plots","n","equal_plot_mean","pooled_sample_mean"
+"litter_cm","N-C + N-D",8,6.375,6.375
+"litter_cm","S-C + S-D",6,4.875,5.5
+"litter_cm","N-C + S-C",6,3.875,4.16666666666667
+"litter_cm","N-D + S-D",8,7.375,7.375
+"O_cm","N-C + N-D",6,7.25,7
+"O_cm","S-C + S-D",2,5.25,5.25
+"O_cm","N-C + S-C",5,6.25,6.4
+"O_cm","N-D + S-D",3,6.25,6.83333333333333

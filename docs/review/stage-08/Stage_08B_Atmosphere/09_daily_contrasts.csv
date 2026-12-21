@@ -1,0 +1,1366 @@
+"period","variable","date","contrast","value"
+"Full","temp_C","2026-11-27","S-C minus N-C",0.0756076388888887
+"Full","temp_C","2026-11-28","S-C minus N-C",0.0454097222222223
+"Full","temp_C","2026-11-29","S-C minus N-C",0.321704861111111
+"Full","temp_C","2026-11-30","S-C minus N-C",-0.0639340277777778
+"Full","temp_C","2026-12-01","S-C minus N-C",-0.138625
+"Full","temp_C","2026-12-02","S-C minus N-C",0.111871527777778
+"Full","temp_C","2026-12-03","S-C minus N-C",0.176604166666667
+"Full","temp_C","2026-12-04","S-C minus N-C",0.00301041666666624
+"Full","temp_C","2026-12-05","S-C minus N-C",0.594493055555556
+"Full","temp_C","2026-12-06","S-C minus N-C",0.200184027777778
+"Full","temp_C","2026-12-07","S-C minus N-C",0.05178125
+"Full","temp_C","2026-12-08","S-C minus N-C",-0.07690625
+"Full","temp_C","2026-12-09","S-C minus N-C",-0.0863611111111111
+"Full","temp_C","2026-11-27","S-D minus N-D",0.0241701388888889
+"Full","temp_C","2026-11-28","S-D minus N-D",0.0212951388888889
+"Full","temp_C","2026-11-29","S-D minus N-D",0.204951388888889
+"Full","temp_C","2026-11-30","S-D minus N-D",0.193298611111111
+"Full","temp_C","2026-12-01","S-D minus N-D",0.0541041666666666
+"Full","temp_C","2026-12-02","S-D minus N-D",0.264496527777778
+"Full","temp_C","2026-12-03","S-D minus N-D",0.323805555555555
+"Full","temp_C","2026-12-04","S-D minus N-D",0.0384791666666668
+"Full","temp_C","2026-12-05","S-D minus N-D",0.354791666666667
+"Full","temp_C","2026-12-06","S-D minus N-D",-0.16059375
+"Full","temp_C","2026-12-07","S-D minus N-D",-0.0298784722222222
+"Full","temp_C","2026-12-08","S-D minus N-D",0.158690972222222
+"Full","temp_C","2026-12-09","S-D minus N-D",0.0570381944444445
+"Full","temp_C","2026-11-27","N-C minus N-D",0.0341041666666668
+"Full","temp_C","2026-11-28","N-C minus N-D",-0.00142013888888903
+"Full","temp_C","2026-11-29","N-C minus N-D",0.0128715277777778
+"Full","temp_C","2026-11-30","N-C minus N-D",0.164732638888889
+"Full","temp_C","2026-12-01","N-C minus N-D",0.136579861111111
+"Full","temp_C","2026-12-02","N-C minus N-D",0.100354166666667
+"Full","temp_C","2026-12-03","N-C minus N-D",0.0887986111111108
+"Full","temp_C","2026-12-04","N-C minus N-D",0.0360208333333336
+"Full","temp_C","2026-12-05","N-C minus N-D",0.0843819444444445
+"Full","temp_C","2026-12-06","N-C minus N-D",-0.120993055555556
+"Full","temp_C","2026-12-07","N-C minus N-D",-0.0157465277777777
+"Full","temp_C","2026-12-08","N-C minus N-D",0.163256944444444
+"Full","temp_C","2026-12-09","N-C minus N-D",0.120895833333333
+"Full","temp_C","2026-11-27","S-C minus S-D",0.0855416666666666
+"Full","temp_C","2026-11-28","S-C minus S-D",0.0226944444444444
+"Full","temp_C","2026-11-29","S-C minus S-D",0.129625
+"Full","temp_C","2026-11-30","S-C minus S-D",-0.0925
+"Full","temp_C","2026-12-01","S-C minus S-D",-0.0561493055555555
+"Full","temp_C","2026-12-02","S-C minus S-D",-0.052270833333333
+"Full","temp_C","2026-12-03","S-C minus S-D",-0.0584027777777778
+"Full","temp_C","2026-12-04","S-C minus S-D",0.000552083333333009
+"Full","temp_C","2026-12-05","S-C minus S-D",0.324083333333333
+"Full","temp_C","2026-12-06","S-C minus S-D",0.239784722222222
+"Full","temp_C","2026-12-07","S-C minus S-D",0.0659131944444444
+"Full","temp_C","2026-12-08","S-C minus S-D",-0.0723402777777777
+"Full","temp_C","2026-12-09","S-C minus S-D",-0.0225034722222222
+"Full","temp_C","2026-11-27","South minus North",0.0498888888888888
+"Full","temp_C","2026-11-28","South minus North",0.0333524305555557
+"Full","temp_C","2026-11-29","South minus North",0.263328125
+"Full","temp_C","2026-11-30","South minus North",0.0646822916666666
+"Full","temp_C","2026-12-01","South minus North",-0.0422604166666667
+"Full","temp_C","2026-12-02","South minus North",0.188184027777778
+"Full","temp_C","2026-12-03","South minus North",0.250204861111111
+"Full","temp_C","2026-12-04","South minus North",0.0207447916666665
+"Full","temp_C","2026-12-05","South minus North",0.474642361111111
+"Full","temp_C","2026-12-06","South minus North",0.0197951388888893
+"Full","temp_C","2026-12-07","South minus North",0.0109513888888889
+"Full","temp_C","2026-12-08","South minus North",0.0408923611111112
+"Full","temp_C","2026-12-09","South minus North",-0.0146614583333335
+"Full","temp_C","2026-11-27","Conifer minus deciduous",0.0598229166666667
+"Full","temp_C","2026-11-28","Conifer minus deciduous",0.0106371527777777
+"Full","temp_C","2026-11-29","Conifer minus deciduous",0.0712482638888889
+"Full","temp_C","2026-11-30","Conifer minus deciduous",0.0361163194444444
+"Full","temp_C","2026-12-01","Conifer minus deciduous",0.0402152777777778
+"Full","temp_C","2026-12-02","Conifer minus deciduous",0.024041666666667
+"Full","temp_C","2026-12-03","Conifer minus deciduous",0.0151979166666665
+"Full","temp_C","2026-12-04","Conifer minus deciduous",0.0182864583333333
+"Full","temp_C","2026-12-05","Conifer minus deciduous",0.204232638888889
+"Full","temp_C","2026-12-06","Conifer minus deciduous",0.0593958333333333
+"Full","temp_C","2026-12-07","Conifer minus deciduous",0.0250833333333333
+"Full","temp_C","2026-12-08","Conifer minus deciduous",0.0454583333333334
+"Full","temp_C","2026-12-09","Conifer minus deciduous",0.0491961805555556
+"Full","temp_C","2026-11-27","Interaction (D - C)",-0.0514374999999998
+"Full","temp_C","2026-11-28","Interaction (D - C)",-0.0241145833333334
+"Full","temp_C","2026-11-29","Interaction (D - C)",-0.116753472222222
+"Full","temp_C","2026-11-30","Interaction (D - C)",0.257232638888889
+"Full","temp_C","2026-12-01","Interaction (D - C)",0.192729166666667
+"Full","temp_C","2026-12-02","Interaction (D - C)",0.152625
+"Full","temp_C","2026-12-03","Interaction (D - C)",0.147201388888889
+"Full","temp_C","2026-12-04","Interaction (D - C)",0.0354687500000006
+"Full","temp_C","2026-12-05","Interaction (D - C)",-0.239701388888889
+"Full","temp_C","2026-12-06","Interaction (D - C)",-0.360777777777778
+"Full","temp_C","2026-12-07","Interaction (D - C)",-0.0816597222222222
+"Full","temp_C","2026-12-08","Interaction (D - C)",0.235597222222222
+"Full","temp_C","2026-12-09","Interaction (D - C)",0.143399305555556
+"Full","RH_pct","2026-11-27","S-C minus N-C",-0.872826388888896
+"Full","RH_pct","2026-11-28","S-C minus N-C",-1.52689583333333
+"Full","RH_pct","2026-11-29","S-C minus N-C",-3.098625
+"Full","RH_pct","2026-11-30","S-C minus N-C",-0.416340277777778
+"Full","RH_pct","2026-12-01","S-C minus N-C",-0.568972222222214
+"Full","RH_pct","2026-12-02","S-C minus N-C",-3.48482638888889
+"Full","RH_pct","2026-12-03","S-C minus N-C",-2.35373263888889
+"Full","RH_pct","2026-12-04","S-C minus N-C",-1.04144791666666
+"Full","RH_pct","2026-12-05","S-C minus N-C",-3.55453819444445
+"Full","RH_pct","2026-12-06","S-C minus N-C",-1.59172916666667
+"Full","RH_pct","2026-12-07","S-C minus N-C",-0.653263888888887
+"Full","RH_pct","2026-12-08","S-C minus N-C",-0.130184027777773
+"Full","RH_pct","2026-12-09","S-C minus N-C",-0.0887048611111112
+"Full","RH_pct","2026-11-27","S-D minus N-D",1.45854166666666
+"Full","RH_pct","2026-11-28","S-D minus N-D",1.05368402777778
+"Full","RH_pct","2026-11-29","S-D minus N-D",-0.931694444444446
+"Full","RH_pct","2026-11-30","S-D minus N-D",-0.256277777777768
+"Full","RH_pct","2026-12-01","S-D minus N-D",-0.460753472222223
+"Full","RH_pct","2026-12-02","S-D minus N-D",-2.43678819444443
+"Full","RH_pct","2026-12-03","S-D minus N-D",-2.75122222222222
+"Full","RH_pct","2026-12-04","S-D minus N-D",-0.134170138888891
+"Full","RH_pct","2026-12-05","S-D minus N-D",-2.12445138888889
+"Full","RH_pct","2026-12-06","S-D minus N-D",0.0752187500000048
+"Full","RH_pct","2026-12-07","S-D minus N-D",0.223638888888885
+"Full","RH_pct","2026-12-08","S-D minus N-D",-0.359340277777775
+"Full","RH_pct","2026-12-09","S-D minus N-D",-0.351697916666666
+"Full","RH_pct","2026-11-27","N-C minus N-D",0.39906944444445
+"Full","RH_pct","2026-11-28","N-C minus N-D",0.56583333333333
+"Full","RH_pct","2026-11-29","N-C minus N-D",0.341499999999996
+"Full","RH_pct","2026-11-30","N-C minus N-D",-0.278496527777776
+"Full","RH_pct","2026-12-01","N-C minus N-D",-0.0202847222222289
+"Full","RH_pct","2026-12-02","N-C minus N-D",1.17093055555556
+"Full","RH_pct","2026-12-03","N-C minus N-D",-0.397767361111121
+"Full","RH_pct","2026-12-04","N-C minus N-D",0.0102465277777668
+"Full","RH_pct","2026-12-05","N-C minus N-D",-0.157791666666668
+"Full","RH_pct","2026-12-06","N-C minus N-D",0.51836805555557
+"Full","RH_pct","2026-12-07","N-C minus N-D",0.0287395833333335
+"Full","RH_pct","2026-12-08","N-C minus N-D",-0.34862152777778
+"Full","RH_pct","2026-12-09","N-C minus N-D",-0.190486111111113
+"Full","RH_pct","2026-11-27","S-C minus S-D",-1.93229861111111
+"Full","RH_pct","2026-11-28","S-C minus S-D",-2.01474652777777
+"Full","RH_pct","2026-11-29","S-C minus S-D",-1.82543055555556
+"Full","RH_pct","2026-11-30","S-C minus S-D",-0.438559027777785
+"Full","RH_pct","2026-12-01","S-C minus S-D",-0.128503472222221
+"Full","RH_pct","2026-12-02","S-C minus S-D",0.122892361111099
+"Full","RH_pct","2026-12-03","S-C minus S-D",-0.000277777777782262
+"Full","RH_pct","2026-12-04","S-C minus S-D",-0.897031249999998
+"Full","RH_pct","2026-12-05","S-C minus S-D",-1.58787847222223
+"Full","RH_pct","2026-12-06","S-C minus S-D",-1.1485798611111
+"Full","RH_pct","2026-12-07","S-C minus S-D",-0.848163194444439
+"Full","RH_pct","2026-12-08","S-C minus S-D",-0.119465277777778
+"Full","RH_pct","2026-12-09","S-C minus S-D",0.0725069444444415
+"Full","RH_pct","2026-11-27","South minus North",0.292857638888883
+"Full","RH_pct","2026-11-28","South minus North",-0.236605902777775
+"Full","RH_pct","2026-11-29","South minus North",-2.01515972222222
+"Full","RH_pct","2026-11-30","South minus North",-0.336309027777773
+"Full","RH_pct","2026-12-01","South minus North",-0.514862847222226
+"Full","RH_pct","2026-12-02","South minus North",-2.96080729166667
+"Full","RH_pct","2026-12-03","South minus North",-2.55247743055555
+"Full","RH_pct","2026-12-04","South minus North",-0.587809027777766
+"Full","RH_pct","2026-12-05","South minus North",-2.83949479166667
+"Full","RH_pct","2026-12-06","South minus North",-0.758255208333324
+"Full","RH_pct","2026-12-07","South minus North",-0.214812500000001
+"Full","RH_pct","2026-12-08","South minus North",-0.244762152777781
+"Full","RH_pct","2026-12-09","South minus North",-0.220201388888889
+"Full","RH_pct","2026-11-27","Conifer minus deciduous",-0.766614583333329
+"Full","RH_pct","2026-11-28","Conifer minus deciduous",-0.724456597222222
+"Full","RH_pct","2026-11-29","Conifer minus deciduous",-0.74196527777778
+"Full","RH_pct","2026-11-30","Conifer minus deciduous",-0.35852777777778
+"Full","RH_pct","2026-12-01","Conifer minus deciduous",-0.0743940972222248
+"Full","RH_pct","2026-12-02","Conifer minus deciduous",0.646911458333328
+"Full","RH_pct","2026-12-03","Conifer minus deciduous",-0.199022569444452
+"Full","RH_pct","2026-12-04","Conifer minus deciduous",-0.443392361111115
+"Full","RH_pct","2026-12-05","Conifer minus deciduous",-0.872835069444449
+"Full","RH_pct","2026-12-06","Conifer minus deciduous",-0.315105902777766
+"Full","RH_pct","2026-12-07","Conifer minus deciduous",-0.409711805555553
+"Full","RH_pct","2026-12-08","Conifer minus deciduous",-0.234043402777779
+"Full","RH_pct","2026-12-09","Conifer minus deciduous",-0.0589895833333358
+"Full","RH_pct","2026-11-27","Interaction (D - C)",2.33136805555556
+"Full","RH_pct","2026-11-28","Interaction (D - C)",2.5805798611111
+"Full","RH_pct","2026-11-29","Interaction (D - C)",2.16693055555555
+"Full","RH_pct","2026-11-30","Interaction (D - C)",0.160062500000009
+"Full","RH_pct","2026-12-01","Interaction (D - C)",0.108218749999992
+"Full","RH_pct","2026-12-02","Interaction (D - C)",1.04803819444446
+"Full","RH_pct","2026-12-03","Interaction (D - C)",-0.397489583333339
+"Full","RH_pct","2026-12-04","Interaction (D - C)",0.907277777777765
+"Full","RH_pct","2026-12-05","Interaction (D - C)",1.43008680555556
+"Full","RH_pct","2026-12-06","Interaction (D - C)",1.66694791666667
+"Full","RH_pct","2026-12-07","Interaction (D - C)",0.876902777777772
+"Full","RH_pct","2026-12-08","Interaction (D - C)",-0.229156250000003
+"Full","RH_pct","2026-12-09","Interaction (D - C)",-0.262993055555555
+"Full","es_kPa","2026-11-27","S-C minus N-C",0.00310965491027837
+"Full","es_kPa","2026-11-28","S-C minus N-C",0.00195594461717119
+"Full","es_kPa","2026-11-29","S-C minus N-C",0.0147651991806014
+"Full","es_kPa","2026-11-30","S-C minus N-C",-0.00314212967290362
+"Full","es_kPa","2026-12-01","S-C minus N-C",-0.0064114866500572
+"Full","es_kPa","2026-12-02","S-C minus N-C",0.00560584856575286
+"Full","es_kPa","2026-12-03","S-C minus N-C",0.0096527537790464
+"Full","es_kPa","2026-12-04","S-C minus N-C",0.000136458139760265
+"Full","es_kPa","2026-12-05","S-C minus N-C",0.0281403378447088
+"Full","es_kPa","2026-12-06","S-C minus N-C",0.00729869754182305
+"Full","es_kPa","2026-12-07","S-C minus N-C",0.00199634004406624
+"Full","es_kPa","2026-12-08","S-C minus N-C",-0.00401818696267775
+"Full","es_kPa","2026-12-09","S-C minus N-C",-0.00536575570328157
+"Full","es_kPa","2026-11-27","S-D minus N-D",0.00117866918660769
+"Full","es_kPa","2026-11-28","S-D minus N-D",0.000964093582663805
+"Full","es_kPa","2026-11-29","S-D minus N-D",0.0100226780937729
+"Full","es_kPa","2026-11-30","S-D minus N-D",0.00945861147663474
+"Full","es_kPa","2026-12-01","S-D minus N-D",0.00269983854394718
+"Full","es_kPa","2026-12-02","S-D minus N-D",0.0137236458294625
+"Full","es_kPa","2026-12-03","S-D minus N-D",0.0179871306853195
+"Full","es_kPa","2026-12-04","S-D minus N-D",0.00254037346683778
+"Full","es_kPa","2026-12-05","S-D minus N-D",0.0182814910583179
+"Full","es_kPa","2026-12-06","S-D minus N-D",-0.00562824863625777
+"Full","es_kPa","2026-12-07","S-D minus N-D",-0.000791058389223664
+"Full","es_kPa","2026-12-08","S-D minus N-D",0.00780093334177068
+"Full","es_kPa","2026-12-09","S-D minus N-D",0.00213972181560396
+"Full","es_kPa","2026-11-27","N-C minus N-D",0.0014560719819191
+"Full","es_kPa","2026-11-28","N-C minus N-D",-8.61678786016062e-05
+"Full","es_kPa","2026-11-29","N-C minus N-D",0.00074635945980317
+"Full","es_kPa","2026-11-30","N-C minus N-D",0.00800116640112691
+"Full","es_kPa","2026-12-01","N-C minus N-D",0.00640548751130543
+"Full","es_kPa","2026-12-02","N-C minus N-D",0.00531232852047125
+"Full","es_kPa","2026-12-03","N-C minus N-D",0.0048349722977471
+"Full","es_kPa","2026-12-04","N-C minus N-D",0.00203068716134869
+"Full","es_kPa","2026-12-05","N-C minus N-D",0.00367416530314091
+"Full","es_kPa","2026-12-06","N-C minus N-D",-0.00440677431623632
+"Full","es_kPa","2026-12-07","N-C minus N-D",-0.000536665240831291
+"Full","es_kPa","2026-12-08","N-C minus N-D",0.00817788661058538
+"Full","es_kPa","2026-12-09","N-C minus N-D",0.00646965219969176
+"Full","es_kPa","2026-11-27","S-C minus S-D",0.00338705770558978
+"Full","es_kPa","2026-11-28","S-C minus S-D",0.000905683155905779
+"Full","es_kPa","2026-11-29","S-C minus S-D",0.00548888054663166
+"Full","es_kPa","2026-11-30","S-C minus S-D",-0.00459957474841144
+"Full","es_kPa","2026-12-01","S-C minus S-D",-0.00270583768269894
+"Full","es_kPa","2026-12-02","S-C minus S-D",-0.00280546874323839
+"Full","es_kPa","2026-12-03","S-C minus S-D",-0.00349940460852605
+"Full","es_kPa","2026-12-04","S-C minus S-D",-0.000373228165728823
+"Full","es_kPa","2026-12-05","S-C minus S-D",0.0135330120895318
+"Full","es_kPa","2026-12-06","S-C minus S-D",0.00852017186184451
+"Full","es_kPa","2026-12-07","S-C minus S-D",0.00225073319245861
+"Full","es_kPa","2026-12-08","S-C minus S-D",-0.00364123369386304
+"Full","es_kPa","2026-12-09","S-C minus S-D",-0.00103582531919377
+"Full","es_kPa","2026-11-27","South minus North",0.00214416204844298
+"Full","es_kPa","2026-11-28","South minus North",0.00146001909991755
+"Full","es_kPa","2026-11-29","South minus North",0.0123939386371871
+"Full","es_kPa","2026-11-30","South minus North",0.00315824090186562
+"Full","es_kPa","2026-12-01","South minus North",-0.00185582405305496
+"Full","es_kPa","2026-12-02","South minus North",0.00966474719760768
+"Full","es_kPa","2026-12-03","South minus North",0.013819942232183
+"Full","es_kPa","2026-12-04","South minus North",0.00133841580329902
+"Full","es_kPa","2026-12-05","South minus North",0.0232109144515134
+"Full","es_kPa","2026-12-06","South minus North",0.000835224452782612
+"Full","es_kPa","2026-12-07","South minus North",0.000602640827421341
+"Full","es_kPa","2026-12-08","South minus North",0.00189137318954641
+"Full","es_kPa","2026-12-09","South minus North",-0.00161301694383875
+"Full","es_kPa","2026-11-27","Conifer minus deciduous",0.00242156484375444
+"Full","es_kPa","2026-11-28","Conifer minus deciduous",0.000409757638652086
+"Full","es_kPa","2026-11-29","Conifer minus deciduous",0.00311762000321741
+"Full","es_kPa","2026-11-30","Conifer minus deciduous",0.00170079582635774
+"Full","es_kPa","2026-12-01","Conifer minus deciduous",0.00184982491430324
+"Full","es_kPa","2026-12-02","Conifer minus deciduous",0.00125342988861643
+"Full","es_kPa","2026-12-03","Conifer minus deciduous",0.000667783844610526
+"Full","es_kPa","2026-12-04","Conifer minus deciduous",0.000828729497809932
+"Full","es_kPa","2026-12-05","Conifer minus deciduous",0.00860358869633637
+"Full","es_kPa","2026-12-06","Conifer minus deciduous",0.00205669877280409
+"Full","es_kPa","2026-12-07","Conifer minus deciduous",0.000857033975813659
+"Full","es_kPa","2026-12-08","Conifer minus deciduous",0.00226832645836117
+"Full","es_kPa","2026-12-09","Conifer minus deciduous",0.00271691344024899
+"Full","es_kPa","2026-11-27","Interaction (D - C)",-0.00193098572367068
+"Full","es_kPa","2026-11-28","Interaction (D - C)",-0.000991851034507385
+"Full","es_kPa","2026-11-29","Interaction (D - C)",-0.00474252108682849
+"Full","es_kPa","2026-11-30","Interaction (D - C)",0.0126007411495384
+"Full","es_kPa","2026-12-01","Interaction (D - C)",0.00911132519400437
+"Full","es_kPa","2026-12-02","Interaction (D - C)",0.00811779726370965
+"Full","es_kPa","2026-12-03","Interaction (D - C)",0.00833437690627314
+"Full","es_kPa","2026-12-04","Interaction (D - C)",0.00240391532707751
+"Full","es_kPa","2026-12-05","Interaction (D - C)",-0.00985884678639093
+"Full","es_kPa","2026-12-06","Interaction (D - C)",-0.0129269461780808
+"Full","es_kPa","2026-12-07","Interaction (D - C)",-0.0027873984332899
+"Full","es_kPa","2026-12-08","Interaction (D - C)",0.0118191203044484
+"Full","es_kPa","2026-12-09","Interaction (D - C)",0.00750547751888553
+"Full","ea_kPa","2026-11-27","S-C minus N-C",-0.00264257718110622
+"Full","ea_kPa","2026-11-28","S-C minus N-C",-0.00698025356397869
+"Full","ea_kPa","2026-11-29","S-C minus N-C",-0.00735146918820218
+"Full","ea_kPa","2026-11-30","S-C minus N-C",-0.00570799754852847
+"Full","ea_kPa","2026-12-01","S-C minus N-C",-0.0099791968145323
+"Full","ea_kPa","2026-12-02","S-C minus N-C",-0.0206417049021164
+"Full","ea_kPa","2026-12-03","S-C minus N-C",-0.00943801452170556
+"Full","ea_kPa","2026-12-04","S-C minus N-C",-0.0081395197029609
+"Full","ea_kPa","2026-12-05","S-C minus N-C",0.000922132707827816
+"Full","ea_kPa","2026-12-06","S-C minus N-C",-0.000773276095611453
+"Full","ea_kPa","2026-12-07","S-C minus N-C",-0.00170355868684469
+"Full","ea_kPa","2026-12-08","S-C minus N-C",-0.00484365613787763
+"Full","ea_kPa","2026-12-09","S-C minus N-C",-0.0059070791714364
+"Full","ea_kPa","2026-11-27","S-D minus N-D",0.00893721177394391
+"Full","ea_kPa","2026-11-28","S-D minus N-D",0.00664913409311524
+"Full","ea_kPa","2026-11-29","S-D minus N-D",0.00160504409066531
+"Full","ea_kPa","2026-11-30","S-D minus N-D",0.00739674617797481
+"Full","ea_kPa","2026-12-01","S-D minus N-D",-0.000516861738728003
+"Full","ea_kPa","2026-12-02","S-D minus N-D",-0.00546783954313956
+"Full","ea_kPa","2026-12-03","S-D minus N-D",-0.00505808694763688
+"Full","ea_kPa","2026-12-04","S-D minus N-D",0.00111237124527308
+"Full","ea_kPa","2026-12-05","S-D minus N-D",0.000541756275522998
+"Full","ea_kPa","2026-12-06","S-D minus N-D",-0.00501544398870696
+"Full","ea_kPa","2026-12-07","S-D minus N-D",0.000461097486533668
+"Full","ea_kPa","2026-12-08","S-D minus N-D",0.0052658519152341
+"Full","ea_kPa","2026-12-09","S-D minus N-D",-0.000337674918863606
+"Full","ea_kPa","2026-11-27","N-C minus N-D",0.00337370678884252
+"Full","ea_kPa","2026-11-28","N-C minus N-D",0.00309043238617868
+"Full","ea_kPa","2026-11-29","N-C minus N-D",0.00264067810353918
+"Full","ea_kPa","2026-11-30","N-C minus N-D",0.00588018474512531
+"Full","ea_kPa","2026-12-01","N-C minus N-D",0.00611147318709326
+"Full","ea_kPa","2026-12-02","N-C minus N-D",0.0136241950310406
+"Full","ea_kPa","2026-12-03","N-C minus N-D",0.00135437442939523
+"Full","ea_kPa","2026-12-04","N-C minus N-D",0.00189019526619094
+"Full","ea_kPa","2026-12-05","N-C minus N-D",0.00234994212475215
+"Full","ea_kPa","2026-12-06","N-C minus N-D",-0.00170716392151582
+"Full","ea_kPa","2026-12-07","N-C minus N-D",-0.000472876200227512
+"Full","ea_kPa","2026-12-08","N-C minus N-D",0.00571334570698434
+"Full","ea_kPa","2026-12-09","N-C minus N-D",0.00498637058778451
+"Full","ea_kPa","2026-11-27","S-C minus S-D",-0.00820608216620761
+"Full","ea_kPa","2026-11-28","S-C minus S-D",-0.0105389552709153
+"Full","ea_kPa","2026-11-29","S-C minus S-D",-0.0063158351753283
+"Full","ea_kPa","2026-11-30","S-C minus S-D",-0.00722455898137797
+"Full","ea_kPa","2026-12-01","S-C minus S-D",-0.00335086188871103
+"Full","ea_kPa","2026-12-02","S-C minus S-D",-0.00154967032793618
+"Full","ea_kPa","2026-12-03","S-C minus S-D",-0.00302555314467345
+"Full","ea_kPa","2026-12-04","S-C minus S-D",-0.00736169568204303
+"Full","ea_kPa","2026-12-05","S-C minus S-D",0.00273031855705697
+"Full","ea_kPa","2026-12-06","S-C minus S-D",0.00253500397157969
+"Full","ea_kPa","2026-12-07","S-C minus S-D",-0.00263753237360587
+"Full","ea_kPa","2026-12-08","S-C minus S-D",-0.00439616234612739
+"Full","ea_kPa","2026-12-09","S-C minus S-D",-0.000583033664788291
+"Full","ea_kPa","2026-11-27","South minus North",0.00314731729641884
+"Full","ea_kPa","2026-11-28","South minus North",-0.000165559735431725
+"Full","ea_kPa","2026-11-29","South minus North",-0.00287321254876838
+"Full","ea_kPa","2026-11-30","South minus North",0.000844374314723173
+"Full","ea_kPa","2026-12-01","South minus North",-0.00524802927663015
+"Full","ea_kPa","2026-12-02","South minus North",-0.013054772222628
+"Full","ea_kPa","2026-12-03","South minus North",-0.00724805073467127
+"Full","ea_kPa","2026-12-04","South minus North",-0.00351357422884391
+"Full","ea_kPa","2026-12-05","South minus North",0.000731944491675407
+"Full","ea_kPa","2026-12-06","South minus North",-0.00289436004215921
+"Full","ea_kPa","2026-12-07","South minus North",-0.000621230600155509
+"Full","ea_kPa","2026-12-08","South minus North",0.000211097888678291
+"Full","ea_kPa","2026-12-09","South minus North",-0.00312237704514995
+"Full","ea_kPa","2026-11-27","Conifer minus deciduous",-0.00241618768868254
+"Full","ea_kPa","2026-11-28","Conifer minus deciduous",-0.00372426144236829
+"Full","ea_kPa","2026-11-29","Conifer minus deciduous",-0.00183757853589456
+"Full","ea_kPa","2026-11-30","Conifer minus deciduous",-0.000672187118126333
+"Full","ea_kPa","2026-12-01","Conifer minus deciduous",0.00138030564919112
+"Full","ea_kPa","2026-12-02","Conifer minus deciduous",0.00603726235155222
+"Full","ea_kPa","2026-12-03","Conifer minus deciduous",-0.00083558935763911
+"Full","ea_kPa","2026-12-04","Conifer minus deciduous",-0.00273575020792605
+"Full","ea_kPa","2026-12-05","Conifer minus deciduous",0.00254013034090456
+"Full","ea_kPa","2026-12-06","Conifer minus deciduous",0.000413920025031933
+"Full","ea_kPa","2026-12-07","Conifer minus deciduous",-0.00155520428691669
+"Full","ea_kPa","2026-12-08","Conifer minus deciduous",0.000658591680428477
+"Full","ea_kPa","2026-12-09","Conifer minus deciduous",0.00220166846149811
+"Full","ea_kPa","2026-11-27","Interaction (D - C)",0.0115797889550501
+"Full","ea_kPa","2026-11-28","Interaction (D - C)",0.0136293876570939
+"Full","ea_kPa","2026-11-29","Interaction (D - C)",0.00895651327886748
+"Full","ea_kPa","2026-11-30","Interaction (D - C)",0.0131047437265033
+"Full","ea_kPa","2026-12-01","Interaction (D - C)",0.0094623350758043
+"Full","ea_kPa","2026-12-02","Interaction (D - C)",0.0151738653589768
+"Full","ea_kPa","2026-12-03","Interaction (D - C)",0.00437992757406869
+"Full","ea_kPa","2026-12-04","Interaction (D - C)",0.00925189094823398
+"Full","ea_kPa","2026-12-05","Interaction (D - C)",-0.000380376432304819
+"Full","ea_kPa","2026-12-06","Interaction (D - C)",-0.00424216789309551
+"Full","ea_kPa","2026-12-07","Interaction (D - C)",0.00216465617337835
+"Full","ea_kPa","2026-12-08","Interaction (D - C)",0.0101095080531117
+"Full","ea_kPa","2026-12-09","Interaction (D - C)",0.0055694042525728
+"Full","VPD_kPa","2026-11-27","S-C minus N-C",0.00575223209138462
+"Full","VPD_kPa","2026-11-28","S-C minus N-C",0.00893619818114993
+"Full","VPD_kPa","2026-11-29","S-C minus N-C",0.0221166683688035
+"Full","VPD_kPa","2026-11-30","S-C minus N-C",0.00256586787562482
+"Full","VPD_kPa","2026-12-01","S-C minus N-C",0.00356771016447504
+"Full","VPD_kPa","2026-12-02","S-C minus N-C",0.0262475534678692
+"Full","VPD_kPa","2026-12-03","S-C minus N-C",0.019090768300752
+"Full","VPD_kPa","2026-12-04","S-C minus N-C",0.00827597784272126
+"Full","VPD_kPa","2026-12-05","S-C minus N-C",0.0272182051368809
+"Full","VPD_kPa","2026-12-06","S-C minus N-C",0.00807197363743446
+"Full","VPD_kPa","2026-12-07","S-C minus N-C",0.00369989873091103
+"Full","VPD_kPa","2026-12-08","S-C minus N-C",0.000825469175199938
+"Full","VPD_kPa","2026-12-09","S-C minus N-C",0.000541323468154909
+"Full","VPD_kPa","2026-11-27","S-D minus N-D",-0.00775854258733626
+"Full","VPD_kPa","2026-11-28","S-D minus N-D",-0.00568504051045145
+"Full","VPD_kPa","2026-11-29","S-D minus N-D",0.00841763400310759
+"Full","VPD_kPa","2026-11-30","S-D minus N-D",0.00206186529865998
+"Full","VPD_kPa","2026-12-01","S-D minus N-D",0.00321670028267517
+"Full","VPD_kPa","2026-12-02","S-D minus N-D",0.0191914853726021
+"Full","VPD_kPa","2026-12-03","S-D minus N-D",0.0230452176329565
+"Full","VPD_kPa","2026-12-04","S-D minus N-D",0.00142800222156474
+"Full","VPD_kPa","2026-12-05","S-D minus N-D",0.0177397347827948
+"Full","VPD_kPa","2026-12-06","S-D minus N-D",-0.000612804647550841
+"Full","VPD_kPa","2026-12-07","S-D minus N-D",-0.0012521558757574
+"Full","VPD_kPa","2026-12-08","S-D minus N-D",0.00253508142653646
+"Full","VPD_kPa","2026-12-09","S-D minus N-D",0.00247739673446754
+"Full","VPD_kPa","2026-11-27","N-C minus N-D",-0.0019176348069235
+"Full","VPD_kPa","2026-11-28","N-C minus N-D",-0.00317660026478028
+"Full","VPD_kPa","2026-11-29","N-C minus N-D",-0.00189431864373606
+"Full","VPD_kPa","2026-11-30","N-C minus N-D",0.00212098165600166
+"Full","VPD_kPa","2026-12-01","N-C minus N-D",0.000294014324212142
+"Full","VPD_kPa","2026-12-02","N-C minus N-D",-0.00831186651056934
+"Full","VPD_kPa","2026-12-03","N-C minus N-D",0.00348059786835182
+"Full","VPD_kPa","2026-12-04","N-C minus N-D",0.000140491895157718
+"Full","VPD_kPa","2026-12-05","N-C minus N-D",0.00132422317838875
+"Full","VPD_kPa","2026-12-06","N-C minus N-D",-0.0026996103947205
+"Full","VPD_kPa","2026-12-07","N-C minus N-D",-6.37890406038309e-05
+"Full","VPD_kPa","2026-12-08","N-C minus N-D",0.00246454090360095
+"Full","VPD_kPa","2026-12-09","N-C minus N-D",0.00148328161190728
+"Full","VPD_kPa","2026-11-27","S-C minus S-D",0.0115931398717974
+"Full","VPD_kPa","2026-11-28","S-C minus S-D",0.0114446384268211
+"Full","VPD_kPa","2026-11-29","S-C minus S-D",0.0118047157219599
+"Full","VPD_kPa","2026-11-30","S-C minus S-D",0.0026249842329665
+"Full","VPD_kPa","2026-12-01","S-C minus S-D",0.000645024206012011
+"Full","VPD_kPa","2026-12-02","S-C minus S-D",-0.00125579841530228
+"Full","VPD_kPa","2026-12-03","S-C minus S-D",-0.000473851463852704
+"Full","VPD_kPa","2026-12-04","S-C minus S-D",0.00698846751631424
+"Full","VPD_kPa","2026-12-05","S-C minus S-D",0.0108026935324748
+"Full","VPD_kPa","2026-12-06","S-C minus S-D",0.0059851678902648
+"Full","VPD_kPa","2026-12-07","S-C minus S-D",0.0048882655660646
+"Full","VPD_kPa","2026-12-08","S-C minus S-D",0.000754928652264428
+"Full","VPD_kPa","2026-12-09","S-C minus S-D",-0.000452791654405352
+"Full","VPD_kPa","2026-11-27","South minus North",-0.00100315524797583
+"Full","VPD_kPa","2026-11-28","South minus North",0.00162557883534924
+"Full","VPD_kPa","2026-11-29","South minus North",0.0152671511859556
+"Full","VPD_kPa","2026-11-30","South minus North",0.0023138665871424
+"Full","VPD_kPa","2026-12-01","South minus North",0.00339220522357511
+"Full","VPD_kPa","2026-12-02","South minus North",0.0227195194202356
+"Full","VPD_kPa","2026-12-03","South minus North",0.0210679929668542
+"Full","VPD_kPa","2026-12-04","South minus North",0.004851990032143
+"Full","VPD_kPa","2026-12-05","South minus North",0.0224789699598378
+"Full","VPD_kPa","2026-12-06","South minus North",0.00372958449494181
+"Full","VPD_kPa","2026-12-07","South minus North",0.00122387142757682
+"Full","VPD_kPa","2026-12-08","South minus North",0.0016802753008682
+"Full","VPD_kPa","2026-12-09","South minus North",0.00150936010131123
+"Full","VPD_kPa","2026-11-27","Conifer minus deciduous",0.00483775253243694
+"Full","VPD_kPa","2026-11-28","Conifer minus deciduous",0.00413401908102041
+"Full","VPD_kPa","2026-11-29","Conifer minus deciduous",0.00495519853911192
+"Full","VPD_kPa","2026-11-30","Conifer minus deciduous",0.00237298294448408
+"Full","VPD_kPa","2026-12-01","Conifer minus deciduous",0.000469519265112076
+"Full","VPD_kPa","2026-12-02","Conifer minus deciduous",-0.00478383246293582
+"Full","VPD_kPa","2026-12-03","Conifer minus deciduous",0.00150337320224956
+"Full","VPD_kPa","2026-12-04","Conifer minus deciduous",0.00356447970573598
+"Full","VPD_kPa","2026-12-05","Conifer minus deciduous",0.0060634583554318
+"Full","VPD_kPa","2026-12-06","Conifer minus deciduous",0.00164277874777215
+"Full","VPD_kPa","2026-12-07","Conifer minus deciduous",0.00241223826273038
+"Full","VPD_kPa","2026-12-08","Conifer minus deciduous",0.00160973477793269
+"Full","VPD_kPa","2026-12-09","Conifer minus deciduous",0.000515244978750965
+"Full","VPD_kPa","2026-11-27","Interaction (D - C)",-0.0135107746787209
+"Full","VPD_kPa","2026-11-28","Interaction (D - C)",-0.0146212386916014
+"Full","VPD_kPa","2026-11-29","Interaction (D - C)",-0.013699034365696
+"Full","VPD_kPa","2026-11-30","Interaction (D - C)",-0.00050400257696484
+"Full","VPD_kPa","2026-12-01","Interaction (D - C)",-0.000351009881799869
+"Full","VPD_kPa","2026-12-02","Interaction (D - C)",-0.00705606809526707
+"Full","VPD_kPa","2026-12-03","Interaction (D - C)",0.00395444933220453
+"Full","VPD_kPa","2026-12-04","Interaction (D - C)",-0.00684797562115652
+"Full","VPD_kPa","2026-12-05","Interaction (D - C)",-0.0094784703540861
+"Full","VPD_kPa","2026-12-06","Interaction (D - C)",-0.0086847782849853
+"Full","VPD_kPa","2026-12-07","Interaction (D - C)",-0.00495205460666843
+"Full","VPD_kPa","2026-12-08","Interaction (D - C)",0.00170961225133652
+"Full","VPD_kPa","2026-12-09","Interaction (D - C)",0.00193607326631263
+"Day","temp_C","2026-11-27","S-C minus N-C",0.09071875
+"Day","temp_C","2026-11-28","S-C minus N-C",-0.0529583333333333
+"Day","temp_C","2026-11-29","S-C minus N-C",0.433604166666667
+"Day","temp_C","2026-11-30","S-C minus N-C",-0.0808020833333334
+"Day","temp_C","2026-12-01","S-C minus N-C",-0.266875
+"Day","temp_C","2026-12-02","S-C minus N-C",-0.0270208333333333
+"Day","temp_C","2026-12-03","S-C minus N-C",0.113208333333334
+"Day","temp_C","2026-12-04","S-C minus N-C",-0.0549166666666663
+"Day","temp_C","2026-12-05","S-C minus N-C",1.63733333333333
+"Day","temp_C","2026-12-06","S-C minus N-C",0.267739583333333
+"Day","temp_C","2026-12-07","S-C minus N-C",0.0386979166666667
+"Day","temp_C","2026-12-08","S-C minus N-C",-0.0336666666666667
+"Day","temp_C","2026-12-09","S-C minus N-C",-0.0230729166666666
+"Day","temp_C","2026-11-27","S-D minus N-D",0.179197916666667
+"Day","temp_C","2026-11-28","S-D minus N-D",0.107385416666667
+"Day","temp_C","2026-11-29","S-D minus N-D",0.3261875
+"Day","temp_C","2026-11-30","S-D minus N-D",0.29628125
+"Day","temp_C","2026-12-01","S-D minus N-D",-0.01878125
+"Day","temp_C","2026-12-02","S-D minus N-D",0.18509375
+"Day","temp_C","2026-12-03","S-D minus N-D",0.340781249999999
+"Day","temp_C","2026-12-04","S-D minus N-D",0.135927083333334
+"Day","temp_C","2026-12-05","S-D minus N-D",1.4278125
+"Day","temp_C","2026-12-06","S-D minus N-D",-0.00382291666666656
+"Day","temp_C","2026-12-07","S-D minus N-D",0.0608541666666667
+"Day","temp_C","2026-12-08","S-D minus N-D",0.214458333333333
+"Day","temp_C","2026-12-09","S-D minus N-D",0.101510416666667
+"Day","temp_C","2026-11-27","N-C minus N-D",0.0403333333333333
+"Day","temp_C","2026-11-28","N-C minus N-D",0.0515729166666666
+"Day","temp_C","2026-11-29","N-C minus N-D",-0.0276041666666667
+"Day","temp_C","2026-11-30","N-C minus N-D",0.207
+"Day","temp_C","2026-12-01","N-C minus N-D",0.14578125
+"Day","temp_C","2026-12-02","N-C minus N-D",0.127416666666667
+"Day","temp_C","2026-12-03","N-C minus N-D",0.0732083333333327
+"Day","temp_C","2026-12-04","N-C minus N-D",0.0444166666666668
+"Day","temp_C","2026-12-05","N-C minus N-D",0.0729895833333333
+"Day","temp_C","2026-12-06","N-C minus N-D",-0.173083333333333
+"Day","temp_C","2026-12-07","N-C minus N-D",-0.0343333333333333
+"Day","temp_C","2026-12-08","N-C minus N-D",0.15134375
+"Day","temp_C","2026-12-09","N-C minus N-D",0.0841770833333333
+"Day","temp_C","2026-11-27","S-C minus S-D",-0.0481458333333334
+"Day","temp_C","2026-11-28","S-C minus S-D",-0.108770833333333
+"Day","temp_C","2026-11-29","S-C minus S-D",0.0798125000000001
+"Day","temp_C","2026-11-30","S-C minus S-D",-0.170083333333333
+"Day","temp_C","2026-12-01","S-C minus S-D",-0.1023125
+"Day","temp_C","2026-12-02","S-C minus S-D",-0.0846979166666668
+"Day","temp_C","2026-12-03","S-C minus S-D",-0.154364583333333
+"Day","temp_C","2026-12-04","S-C minus S-D",-0.146427083333333
+"Day","temp_C","2026-12-05","S-C minus S-D",0.282510416666667
+"Day","temp_C","2026-12-06","S-C minus S-D",0.0984791666666665
+"Day","temp_C","2026-12-07","S-C minus S-D",-0.0564895833333333
+"Day","temp_C","2026-12-08","S-C minus S-D",-0.09678125
+"Day","temp_C","2026-12-09","S-C minus S-D",-0.04040625
+"Day","temp_C","2026-11-27","South minus North",0.134958333333333
+"Day","temp_C","2026-11-28","South minus North",0.0272135416666666
+"Day","temp_C","2026-11-29","South minus North",0.379895833333333
+"Day","temp_C","2026-11-30","South minus North",0.107739583333333
+"Day","temp_C","2026-12-01","South minus North",-0.142828125
+"Day","temp_C","2026-12-02","South minus North",0.0790364583333336
+"Day","temp_C","2026-12-03","South minus North",0.226994791666667
+"Day","temp_C","2026-12-04","South minus North",0.0405052083333337
+"Day","temp_C","2026-12-05","South minus North",1.53257291666667
+"Day","temp_C","2026-12-06","South minus North",0.131958333333333
+"Day","temp_C","2026-12-07","South minus North",0.0497760416666667
+"Day","temp_C","2026-12-08","South minus North",0.0903958333333333
+"Day","temp_C","2026-12-09","South minus North",0.03921875
+"Day","temp_C","2026-11-27","Conifer minus deciduous",-0.00390625000000006
+"Day","temp_C","2026-11-28","Conifer minus deciduous",-0.0285989583333334
+"Day","temp_C","2026-11-29","Conifer minus deciduous",0.0261041666666667
+"Day","temp_C","2026-11-30","Conifer minus deciduous",0.0184583333333335
+"Day","temp_C","2026-12-01","Conifer minus deciduous",0.021734375
+"Day","temp_C","2026-12-02","Conifer minus deciduous",0.0213593749999998
+"Day","temp_C","2026-12-03","Conifer minus deciduous",-0.0405781250000001
+"Day","temp_C","2026-12-04","Conifer minus deciduous",-0.0510052083333332
+"Day","temp_C","2026-12-05","Conifer minus deciduous",0.17775
+"Day","temp_C","2026-12-06","Conifer minus deciduous",-0.0373020833333335
+"Day","temp_C","2026-12-07","Conifer minus deciduous",-0.0454114583333333
+"Day","temp_C","2026-12-08","Conifer minus deciduous",0.02728125
+"Day","temp_C","2026-12-09","Conifer minus deciduous",0.0218854166666667
+"Day","temp_C","2026-11-27","Interaction (D - C)",0.0884791666666668
+"Day","temp_C","2026-11-28","Interaction (D - C)",0.16034375
+"Day","temp_C","2026-11-29","Interaction (D - C)",-0.107416666666667
+"Day","temp_C","2026-11-30","Interaction (D - C)",0.377083333333333
+"Day","temp_C","2026-12-01","Interaction (D - C)",0.24809375
+"Day","temp_C","2026-12-02","Interaction (D - C)",0.212114583333333
+"Day","temp_C","2026-12-03","Interaction (D - C)",0.227572916666666
+"Day","temp_C","2026-12-04","Interaction (D - C)",0.19084375
+"Day","temp_C","2026-12-05","Interaction (D - C)",-0.209520833333333
+"Day","temp_C","2026-12-06","Interaction (D - C)",-0.2715625
+"Day","temp_C","2026-12-07","Interaction (D - C)",0.02215625
+"Day","temp_C","2026-12-08","Interaction (D - C)",0.248125
+"Day","temp_C","2026-12-09","Interaction (D - C)",0.124583333333333
+"Day","RH_pct","2026-11-27","S-C minus N-C",-0.53458333333333
+"Day","RH_pct","2026-11-28","S-C minus N-C",-1.04121875
+"Day","RH_pct","2026-11-29","S-C minus N-C",-3.79230208333334
+"Day","RH_pct","2026-11-30","S-C minus N-C",-0.24004166666667
+"Day","RH_pct","2026-12-01","S-C minus N-C",-0.40477083333333
+"Day","RH_pct","2026-12-02","S-C minus N-C",-3.73527083333333
+"Day","RH_pct","2026-12-03","S-C minus N-C",-2.05541666666667
+"Day","RH_pct","2026-12-04","S-C minus N-C",-0.596218750000006
+"Day","RH_pct","2026-12-05","S-C minus N-C",-7.07680208333333
+"Day","RH_pct","2026-12-06","S-C minus N-C",-1.74679166666667
+"Day","RH_pct","2026-12-07","S-C minus N-C",-0.885968750000004
+"Day","RH_pct","2026-12-08","S-C minus N-C",-0.14282291666666
+"Day","RH_pct","2026-12-09","S-C minus N-C",-0.139885416666658
+"Day","RH_pct","2026-11-27","S-D minus N-D",1.27432291666668
+"Day","RH_pct","2026-11-28","S-D minus N-D",0.983562499999991
+"Day","RH_pct","2026-11-29","S-D minus N-D",-1.07682291666667
+"Day","RH_pct","2026-11-30","S-D minus N-D",-0.199635416666666
+"Day","RH_pct","2026-12-01","S-D minus N-D",-0.265312500000007
+"Day","RH_pct","2026-12-02","S-D minus N-D",-2.29090625000001
+"Day","RH_pct","2026-12-03","S-D minus N-D",-2.82473958333333
+"Day","RH_pct","2026-12-04","S-D minus N-D",-0.28859374999999
+"Day","RH_pct","2026-12-05","S-D minus N-D",-6.24098958333333
+"Day","RH_pct","2026-12-06","S-D minus N-D",-0.0515312499999965
+"Day","RH_pct","2026-12-07","S-D minus N-D",0.22456249999999
+"Day","RH_pct","2026-12-08","S-D minus N-D",-0.302906249999992
+"Day","RH_pct","2026-12-09","S-D minus N-D",-0.524395833333344
+"Day","RH_pct","2026-11-27","N-C minus N-D",0.300145833333332
+"Day","RH_pct","2026-11-28","N-C minus N-D",0.391260416666654
+"Day","RH_pct","2026-11-29","N-C minus N-D",0.998052083333334
+"Day","RH_pct","2026-11-30","N-C minus N-D",-0.201479166666672
+"Day","RH_pct","2026-12-01","N-C minus N-D",0.0615729166666625
+"Day","RH_pct","2026-12-02","N-C minus N-D",1.76228125
+"Day","RH_pct","2026-12-03","N-C minus N-D",-0.357479166666664
+"Day","RH_pct","2026-12-04","N-C minus N-D",-0.074729166666657
+"Day","RH_pct","2026-12-05","N-C minus N-D",-0.304749999999999
+"Day","RH_pct","2026-12-06","N-C minus N-D",0.62590625
+"Day","RH_pct","2026-12-07","N-C minus N-D",0.166197916666661
+"Day","RH_pct","2026-12-08","N-C minus N-D",-0.294031250000003
+"Day","RH_pct","2026-12-09","N-C minus N-D",-0.157197916666675
+"Day","RH_pct","2026-11-27","S-C minus S-D",-1.50876041666668
+"Day","RH_pct","2026-11-28","S-C minus S-D",-1.63352083333334
+"Day","RH_pct","2026-11-29","S-C minus S-D",-1.71742708333333
+"Day","RH_pct","2026-11-30","S-C minus S-D",-0.241885416666676
+"Day","RH_pct","2026-12-01","S-C minus S-D",-0.0778854166666605
+"Day","RH_pct","2026-12-02","S-C minus S-D",0.317916666666676
+"Day","RH_pct","2026-12-03","S-C minus S-D",0.411843749999989
+"Day","RH_pct","2026-12-04","S-C minus S-D",-0.382354166666673
+"Day","RH_pct","2026-12-05","S-C minus S-D",-1.1405625
+"Day","RH_pct","2026-12-06","S-C minus S-D",-1.06935416666667
+"Day","RH_pct","2026-12-07","S-C minus S-D",-0.944333333333333
+"Day","RH_pct","2026-12-08","S-C minus S-D",-0.133947916666671
+"Day","RH_pct","2026-12-09","S-C minus S-D",0.227312500000011
+"Day","RH_pct","2026-11-27","South minus North",0.369869791666666
+"Day","RH_pct","2026-11-28","South minus North",-0.028828125000004
+"Day","RH_pct","2026-11-29","South minus North",-2.43456250000001
+"Day","RH_pct","2026-11-30","South minus North",-0.219838541666668
+"Day","RH_pct","2026-12-01","South minus North",-0.335041666666662
+"Day","RH_pct","2026-12-02","South minus North",-3.01308854166667
+"Day","RH_pct","2026-12-03","South minus North",-2.44007812500001
+"Day","RH_pct","2026-12-04","South minus North",-0.442406249999998
+"Day","RH_pct","2026-12-05","South minus North",-6.65889583333334
+"Day","RH_pct","2026-12-06","South minus North",-0.899161458333339
+"Day","RH_pct","2026-12-07","South minus North",-0.330703125000014
+"Day","RH_pct","2026-12-08","South minus North",-0.222864583333319
+"Day","RH_pct","2026-12-09","South minus North",-0.332140624999994
+"Day","RH_pct","2026-11-27","Conifer minus deciduous",-0.604307291666672
+"Day","RH_pct","2026-11-28","Conifer minus deciduous",-0.621130208333341
+"Day","RH_pct","2026-11-29","Conifer minus deciduous",-0.3596875
+"Day","RH_pct","2026-11-30","Conifer minus deciduous",-0.221682291666674
+"Day","RH_pct","2026-12-01","Conifer minus deciduous",-0.00815624999999898
+"Day","RH_pct","2026-12-02","Conifer minus deciduous",1.04009895833334
+"Day","RH_pct","2026-12-03","Conifer minus deciduous",0.0271822916666622
+"Day","RH_pct","2026-12-04","Conifer minus deciduous",-0.228541666666665
+"Day","RH_pct","2026-12-05","Conifer minus deciduous",-0.72265625
+"Day","RH_pct","2026-12-06","Conifer minus deciduous",-0.221723958333335
+"Day","RH_pct","2026-12-07","Conifer minus deciduous",-0.389067708333336
+"Day","RH_pct","2026-12-08","Conifer minus deciduous",-0.213989583333337
+"Day","RH_pct","2026-12-09","Conifer minus deciduous",0.0350572916666678
+"Day","RH_pct","2026-11-27","Interaction (D - C)",1.80890625000001
+"Day","RH_pct","2026-11-28","Interaction (D - C)",2.02478124999999
+"Day","RH_pct","2026-11-29","Interaction (D - C)",2.71547916666667
+"Day","RH_pct","2026-11-30","Interaction (D - C)",0.0404062500000038
+"Day","RH_pct","2026-12-01","Interaction (D - C)",0.139458333333323
+"Day","RH_pct","2026-12-02","Interaction (D - C)",1.44436458333332
+"Day","RH_pct","2026-12-03","Interaction (D - C)",-0.769322916666653
+"Day","RH_pct","2026-12-04","Interaction (D - C)",0.307625000000016
+"Day","RH_pct","2026-12-05","Interaction (D - C)",0.835812500000003
+"Day","RH_pct","2026-12-06","Interaction (D - C)",1.69526041666667
+"Day","RH_pct","2026-12-07","Interaction (D - C)",1.11053124999999
+"Day","RH_pct","2026-12-08","Interaction (D - C)",-0.160083333333333
+"Day","RH_pct","2026-12-09","Interaction (D - C)",-0.384510416666686
+"Day","es_kPa","2026-11-27","S-C minus N-C",0.00376734048505789
+"Day","es_kPa","2026-11-28","S-C minus N-C",-0.00222950000975208
+"Day","es_kPa","2026-11-29","S-C minus N-C",0.0204018434100396
+"Day","es_kPa","2026-11-30","S-C minus N-C",-0.0041937118101949
+"Day","es_kPa","2026-12-01","S-C minus N-C",-0.012655935397196
+"Day","es_kPa","2026-12-02","S-C minus N-C",-0.00204451704583342
+"Day","es_kPa","2026-12-03","S-C minus N-C",0.00647653152224648
+"Day","es_kPa","2026-12-04","S-C minus N-C",-0.00334373287152956
+"Day","es_kPa","2026-12-05","S-C minus N-C",0.0786336981872995
+"Day","es_kPa","2026-12-06","S-C minus N-C",0.00986961948453269
+"Day","es_kPa","2026-12-07","S-C minus N-C",0.00169571358394682
+"Day","es_kPa","2026-12-08","S-C minus N-C",-0.00165804782733303
+"Day","es_kPa","2026-12-09","S-C minus N-C",-0.00115014381851641
+"Day","es_kPa","2026-11-27","S-D minus N-D",0.00787126281689887
+"Day","es_kPa","2026-11-28","S-D minus N-D",0.00469177874917903
+"Day","es_kPa","2026-11-29","S-D minus N-D",0.0161951127739141
+"Day","es_kPa","2026-11-30","S-D minus N-D",0.0150349188557755
+"Day","es_kPa","2026-12-01","S-D minus N-D",-0.000786235098692356
+"Day","es_kPa","2026-12-02","S-D minus N-D",0.00984122763209694
+"Day","es_kPa","2026-12-03","S-D minus N-D",0.0197096903716517
+"Day","es_kPa","2026-12-04","S-D minus N-D",0.00825713161580832
+"Day","es_kPa","2026-12-05","S-D minus N-D",0.0685519064236179
+"Day","es_kPa","2026-12-06","S-D minus N-D",-9.95079371013396e-06
+"Day","es_kPa","2026-12-07","S-D minus N-D",0.0028996931816655
+"Day","es_kPa","2026-12-08","S-D minus N-D",0.010657122021458
+"Day","es_kPa","2026-12-09","S-D minus N-D",0.00508762473559266
+"Day","es_kPa","2026-11-27","N-C minus N-D",0.00183159384491327
+"Day","es_kPa","2026-11-28","N-C minus N-D",0.00219412791265938
+"Day","es_kPa","2026-11-29","N-C minus N-D",-0.000864911990265171
+"Day","es_kPa","2026-11-30","N-C minus N-D",0.0105342118602512
+"Day","es_kPa","2026-12-01","N-C minus N-D",0.00695263224743858
+"Day","es_kPa","2026-12-02","N-C minus N-D",0.00713918511762557
+"Day","es_kPa","2026-12-03","N-C minus N-D",0.00408725090297923
+"Day","es_kPa","2026-12-04","N-C minus N-D",0.00268744898935125
+"Day","es_kPa","2026-12-05","N-C minus N-D",0.00334829960743943
+"Day","es_kPa","2026-12-06","N-C minus N-D",-0.00633417552295285
+"Day","es_kPa","2026-12-07","N-C minus N-D",-0.00150955624823046
+"Day","es_kPa","2026-12-08","N-C minus N-D",0.00746825520998995
+"Day","es_kPa","2026-12-09","N-C minus N-D",0.00419251949728061
+"Day","es_kPa","2026-11-27","S-C minus S-D",-0.00227232848692771
+"Day","es_kPa","2026-11-28","S-C minus S-D",-0.00472715084627173
+"Day","es_kPa","2026-11-29","S-C minus S-D",0.00334181864586036
+"Day","es_kPa","2026-11-30","S-C minus S-D",-0.0086944188057192
+"Day","es_kPa","2026-12-01","S-C minus S-D",-0.00491706805106507
+"Day","es_kPa","2026-12-02","S-C minus S-D",-0.00474655956030479
+"Day","es_kPa","2026-12-03","S-C minus S-D",-0.009145907946426
+"Day","es_kPa","2026-12-04","S-C minus S-D",-0.00891341549798663
+"Day","es_kPa","2026-12-05","S-C minus S-D",0.0134300913711211
+"Day","es_kPa","2026-12-06","S-C minus S-D",0.00354539475528998
+"Day","es_kPa","2026-12-07","S-C minus S-D",-0.00271353584594913
+"Day","es_kPa","2026-12-08","S-C minus S-D",-0.00484691463880105
+"Day","es_kPa","2026-12-09","S-C minus S-D",-0.00204524905682846
+"Day","es_kPa","2026-11-27","South minus North",0.00581930165097833
+"Day","es_kPa","2026-11-28","South minus North",0.00123113936971347
+"Day","es_kPa","2026-11-29","South minus North",0.0182984780919768
+"Day","es_kPa","2026-11-30","South minus North",0.00542060352279028
+"Day","es_kPa","2026-12-01","South minus North",-0.00672108524794424
+"Day","es_kPa","2026-12-02","South minus North",0.00389835529313182
+"Day","es_kPa","2026-12-03","South minus North",0.0130931109469491
+"Day","es_kPa","2026-12-04","South minus North",0.00245669937213944
+"Day","es_kPa","2026-12-05","South minus North",0.0735928023054587
+"Day","es_kPa","2026-12-06","South minus North",0.00492983434541125
+"Day","es_kPa","2026-12-07","South minus North",0.00229770338280622
+"Day","es_kPa","2026-12-08","South minus North",0.00449953709706252
+"Day","es_kPa","2026-12-09","South minus North",0.00196874045853818
+"Day","es_kPa","2026-11-27","Conifer minus deciduous",-0.00022036732100722
+"Day","es_kPa","2026-11-28","Conifer minus deciduous",-0.00126651146680617
+"Day","es_kPa","2026-11-29","Conifer minus deciduous",0.0012384533277976
+"Day","es_kPa","2026-11-30","Conifer minus deciduous",0.000919896527265984
+"Day","es_kPa","2026-12-01","Conifer minus deciduous",0.00101778209818676
+"Day","es_kPa","2026-12-02","Conifer minus deciduous",0.00119631277866039
+"Day","es_kPa","2026-12-03","Conifer minus deciduous",-0.00252932852172338
+"Day","es_kPa","2026-12-04","Conifer minus deciduous",-0.00311298325431769
+"Day","es_kPa","2026-12-05","Conifer minus deciduous",0.00838919548928024
+"Day","es_kPa","2026-12-06","Conifer minus deciduous",-0.00139439038383143
+"Day","es_kPa","2026-12-07","Conifer minus deciduous",-0.0021115460470898
+"Day","es_kPa","2026-12-08","Conifer minus deciduous",0.00131067028559445
+"Day","es_kPa","2026-12-09","Conifer minus deciduous",0.00107363522022608
+"Day","es_kPa","2026-11-27","Interaction (D - C)",0.00410392233184098
+"Day","es_kPa","2026-11-28","Interaction (D - C)",0.00692127875893112
+"Day","es_kPa","2026-11-29","Interaction (D - C)",-0.00420673063612553
+"Day","es_kPa","2026-11-30","Interaction (D - C)",0.0192286306659704
+"Day","es_kPa","2026-12-01","Interaction (D - C)",0.0118697002985036
+"Day","es_kPa","2026-12-02","Interaction (D - C)",0.0118857446779304
+"Day","es_kPa","2026-12-03","Interaction (D - C)",0.0132331588494052
+"Day","es_kPa","2026-12-04","Interaction (D - C)",0.0116008644873379
+"Day","es_kPa","2026-12-05","Interaction (D - C)",-0.0100817917636816
+"Day","es_kPa","2026-12-06","Interaction (D - C)",-0.00987957027824277
+"Day","es_kPa","2026-12-07","Interaction (D - C)",0.00120397959771867
+"Day","es_kPa","2026-12-08","Interaction (D - C)",0.012315169848791
+"Day","es_kPa","2026-12-09","Interaction (D - C)",0.00623776855410907
+"Day","ea_kPa","2026-11-27","S-C minus N-C",-0.000279491921399699
+"Day","ea_kPa","2026-11-28","S-C minus N-C",-0.00779079415884221
+"Day","ea_kPa","2026-11-29","S-C minus N-C",-0.00850007108817141
+"Day","ea_kPa","2026-11-30","S-C minus N-C",-0.00570484948475924
+"Day","ea_kPa","2026-12-01","S-C minus N-C",-0.0146623970285837
+"Day","ea_kPa","2026-12-02","S-C minus N-C",-0.0302727623484962
+"Day","ea_kPa","2026-12-03","S-C minus N-C",-0.0108582600884225
+"Day","ea_kPa","2026-12-04","S-C minus N-C",-0.00827150308444469
+"Day","ea_kPa","2026-12-05","S-C minus N-C",0.0180154350837741
+"Day","ea_kPa","2026-12-06","S-C minus N-C",0.00081090131364997
+"Day","ea_kPa","2026-12-07","S-C minus N-C",-0.00369969512182944
+"Day","ea_kPa","2026-12-08","S-C minus N-C",-0.00261132232926831
+"Day","ea_kPa","2026-12-09","S-C minus N-C",-0.00212607158089828
+"Day","ea_kPa","2026-11-27","S-D minus N-D",0.0130975225561947
+"Day","ea_kPa","2026-11-28","S-D minus N-D",0.00936822469421833
+"Day","ea_kPa","2026-11-29","S-D minus N-D",0.00505421480356238
+"Day","ea_kPa","2026-11-30","S-D minus N-D",0.0130604051404644
+"Day","ea_kPa","2026-12-01","S-D minus N-D",-0.00248427359097791
+"Day","ea_kPa","2026-12-02","S-D minus N-D",-0.00872516409710622
+"Day","ea_kPa","2026-12-03","S-D minus N-D",-0.00545969125605783
+"Day","ea_kPa","2026-12-04","S-D minus N-D",0.00530479764442537
+"Day","ea_kPa","2026-12-05","S-D minus N-D",0.0151329317750331
+"Day","ea_kPa","2026-12-06","S-D minus N-D",-0.000263383506963588
+"Day","ea_kPa","2026-12-07","S-D minus N-D",0.00412550868840278
+"Day","ea_kPa","2026-12-08","S-D minus N-D",0.0084594655631488
+"Day","ea_kPa","2026-12-09","S-D minus N-D",0.00135647761103297
+"Day","ea_kPa","2026-11-27","N-C minus N-D",0.00313071107630419
+"Day","ea_kPa","2026-11-28","N-C minus N-D",0.00402506393939089
+"Day","ea_kPa","2026-11-29","N-C minus N-D",0.0054693459489491
+"Day","ea_kPa","2026-11-30","N-C minus N-D",0.00877097789227377
+"Day","ea_kPa","2026-12-01","N-C minus N-D",0.00706724925089219
+"Day","ea_kPa","2026-12-02","N-C minus N-D",0.0200066114791527
+"Day","ea_kPa","2026-12-03","N-C minus N-D",0.000876122270735524
+"Day","ea_kPa","2026-12-04","N-C minus N-D",0.00191504904938511
+"Day","ea_kPa","2026-12-05","N-C minus N-D",0.00100680987508039
+"Day","ea_kPa","2026-12-06","N-C minus N-D",-0.00300103086791409
+"Day","ea_kPa","2026-12-07","N-C minus N-D",-0.000463464445003448
+"Day","ea_kPa","2026-12-08","N-C minus N-D",0.00538712098013683
+"Day","ea_kPa","2026-12-09","N-C minus N-D",0.00306845464044947
+"Day","ea_kPa","2026-11-27","S-C minus S-D",-0.0102463034012902
+"Day","ea_kPa","2026-11-28","S-C minus S-D",-0.0131339549136696
+"Day","ea_kPa","2026-11-29","S-C minus S-D",-0.0080849399427847
+"Day","ea_kPa","2026-11-30","S-C minus S-D",-0.00999427673294984
+"Day","ea_kPa","2026-12-01","S-C minus S-D",-0.00511087418671363
+"Day","ea_kPa","2026-12-02","S-C minus S-D",-0.00154098677223724
+"Day","ea_kPa","2026-12-03","S-C minus S-D",-0.00452244656162915
+"Day","ea_kPa","2026-12-04","S-C minus S-D",-0.011661251679485
+"Day","ea_kPa","2026-12-05","S-C minus S-D",0.00388931318382146
+"Day","ea_kPa","2026-12-06","S-C minus S-D",-0.00192674604730053
+"Day","ea_kPa","2026-12-07","S-C minus S-D",-0.00828866825523566
+"Day","ea_kPa","2026-12-08","S-C minus S-D",-0.00568366691228028
+"Day","ea_kPa","2026-12-09","S-C minus S-D",-0.000414094551481781
+"Day","ea_kPa","2026-11-27","South minus North",0.00640901531739754
+"Day","ea_kPa","2026-11-28","South minus North",0.000788715267688034
+"Day","ea_kPa","2026-11-29","South minus North",-0.00172292814230446
+"Day","ea_kPa","2026-11-30","South minus North",0.00367777782785256
+"Day","ea_kPa","2026-12-01","South minus North",-0.00857333530978077
+"Day","ea_kPa","2026-12-02","South minus North",-0.0194989632228013
+"Day","ea_kPa","2026-12-03","South minus North",-0.00815897567224022
+"Day","ea_kPa","2026-12-04","South minus North",-0.00148335272000966
+"Day","ea_kPa","2026-12-05","South minus North",0.0165741834294036
+"Day","ea_kPa","2026-12-06","South minus North",0.000273758903343219
+"Day","ea_kPa","2026-12-07","South minus North",0.00021290678328667
+"Day","ea_kPa","2026-12-08","South minus North",0.00292407161694025
+"Day","ea_kPa","2026-12-09","South minus North",-0.000384796984932712
+"Day","ea_kPa","2026-11-27","Conifer minus deciduous",-0.00355779616249302
+"Day","ea_kPa","2026-11-28","Conifer minus deciduous",-0.00455444548713937
+"Day","ea_kPa","2026-11-29","Conifer minus deciduous",-0.0013077969969178
+"Day","ea_kPa","2026-11-30","Conifer minus deciduous",-0.000611649420338034
+"Day","ea_kPa","2026-12-01","Conifer minus deciduous",0.000978187532089281
+"Day","ea_kPa","2026-12-02","Conifer minus deciduous",0.00923281235345774
+"Day","ea_kPa","2026-12-03","Conifer minus deciduous",-0.00182316214544681
+"Day","ea_kPa","2026-12-04","Conifer minus deciduous",-0.00487310131504992
+"Day","ea_kPa","2026-12-05","Conifer minus deciduous",0.00244806152945093
+"Day","ea_kPa","2026-12-06","Conifer minus deciduous",-0.00246388845760731
+"Day","ea_kPa","2026-12-07","Conifer minus deciduous",-0.00437606635011956
+"Day","ea_kPa","2026-12-08","Conifer minus deciduous",-0.000148272966071727
+"Day","ea_kPa","2026-12-09","Conifer minus deciduous",0.00132718004448384
+"Day","ea_kPa","2026-11-27","Interaction (D - C)",0.0133770144775944
+"Day","ea_kPa","2026-11-28","Interaction (D - C)",0.0171590188530605
+"Day","ea_kPa","2026-11-29","Interaction (D - C)",0.0135542858917338
+"Day","ea_kPa","2026-11-30","Interaction (D - C)",0.0187652546252236
+"Day","ea_kPa","2026-12-01","Interaction (D - C)",0.0121781234376058
+"Day","ea_kPa","2026-12-02","Interaction (D - C)",0.02154759825139
+"Day","ea_kPa","2026-12-03","Interaction (D - C)",0.00539856883236467
+"Day","ea_kPa","2026-12-04","Interaction (D - C)",0.0135763007288701
+"Day","ea_kPa","2026-12-05","Interaction (D - C)",-0.00288250330874107
+"Day","ea_kPa","2026-12-06","Interaction (D - C)",-0.00107428482061356
+"Day","ea_kPa","2026-12-07","Interaction (D - C)",0.00782520381023222
+"Day","ea_kPa","2026-12-08","Interaction (D - C)",0.0110707878924171
+"Day","ea_kPa","2026-12-09","Interaction (D - C)",0.00348254919193125
+"Day","VPD_kPa","2026-11-27","S-C minus N-C",0.00404683240645759
+"Day","VPD_kPa","2026-11-28","S-C minus N-C",0.00556129414909018
+"Day","VPD_kPa","2026-11-29","S-C minus N-C",0.028901914498211
+"Day","VPD_kPa","2026-11-30","S-C minus N-C",0.00151113767456442
+"Day","VPD_kPa","2026-12-01","S-C minus N-C",0.00200646163138775
+"Day","VPD_kPa","2026-12-02","S-C minus N-C",0.0282282453026629
+"Day","VPD_kPa","2026-12-03","S-C minus N-C",0.0173347916106689
+"Day","VPD_kPa","2026-12-04","S-C minus N-C",0.00492777021291512
+"Day","VPD_kPa","2026-12-05","S-C minus N-C",0.0606182631035253
+"Day","VPD_kPa","2026-12-06","S-C minus N-C",0.00905871817088273
+"Day","VPD_kPa","2026-12-07","S-C minus N-C",0.00539540870577626
+"Day","VPD_kPa","2026-12-08","S-C minus N-C",0.000953274501935367
+"Day","VPD_kPa","2026-12-09","S-C minus N-C",0.000975927762381867
+"Day","VPD_kPa","2026-11-27","S-D minus N-D",-0.00522625973929577
+"Day","VPD_kPa","2026-11-28","S-D minus N-D",-0.00467644594503927
+"Day","VPD_kPa","2026-11-29","S-D minus N-D",0.0111408979703518
+"Day","VPD_kPa","2026-11-30","S-D minus N-D",0.00197451371531111
+"Day","VPD_kPa","2026-12-01","S-D minus N-D",0.00169803849228554
+"Day","VPD_kPa","2026-12-02","S-D minus N-D",0.0185663917292031
+"Day","VPD_kPa","2026-12-03","S-D minus N-D",0.0251693816277095
+"Day","VPD_kPa","2026-12-04","S-D minus N-D",0.00295233397138298
+"Day","VPD_kPa","2026-12-05","S-D minus N-D",0.0534189746485849
+"Day","VPD_kPa","2026-12-06","S-D minus N-D",0.000253432713253485
+"Day","VPD_kPa","2026-12-07","S-D minus N-D",-0.00122581550673721
+"Day","VPD_kPa","2026-12-08","S-D minus N-D",0.00219765645830908
+"Day","VPD_kPa","2026-12-09","S-D minus N-D",0.00373114712455969
+"Day","VPD_kPa","2026-11-27","N-C minus N-D",-0.00129911723139089
+"Day","VPD_kPa","2026-11-28","N-C minus N-D",-0.00183093602673148
+"Day","VPD_kPa","2026-11-29","N-C minus N-D",-0.00633425793921422
+"Day","VPD_kPa","2026-11-30","N-C minus N-D",0.00176323396797737
+"Day","VPD_kPa","2026-12-01","N-C minus N-D",-0.000114617003453627
+"Day","VPD_kPa","2026-12-02","N-C minus N-D",-0.0128674263615272
+"Day","VPD_kPa","2026-12-03","N-C minus N-D",0.0032111286322437
+"Day","VPD_kPa","2026-12-04","N-C minus N-D",0.000772399939966188
+"Day","VPD_kPa","2026-12-05","N-C minus N-D",0.0023414897323592
+"Day","VPD_kPa","2026-12-06","N-C minus N-D",-0.00333314465503876
+"Day","VPD_kPa","2026-12-07","N-C minus N-D",-0.00104609180322705
+"Day","VPD_kPa","2026-12-08","N-C minus N-D",0.00208113422985307
+"Day","VPD_kPa","2026-12-09","N-C minus N-D",0.0011240648568311
+"Day","VPD_kPa","2026-11-27","S-C minus S-D",0.00797397491436247
+"Day","VPD_kPa","2026-11-28","S-C minus S-D",0.00840680406739797
+"Day","VPD_kPa","2026-11-29","S-C minus S-D",0.0114267585886449
+"Day","VPD_kPa","2026-11-30","S-C minus S-D",0.00129985792723068
+"Day","VPD_kPa","2026-12-01","S-C minus S-D",0.00019380613564858
+"Day","VPD_kPa","2026-12-02","S-C minus S-D",-0.00320557278806745
+"Day","VPD_kPa","2026-12-03","S-C minus S-D",-0.00462346138479687
+"Day","VPD_kPa","2026-12-04","S-C minus S-D",0.00274783618149833
+"Day","VPD_kPa","2026-12-05","S-C minus S-D",0.00954077818729959
+"Day","VPD_kPa","2026-12-06","S-C minus S-D",0.00547214080259049
+"Day","VPD_kPa","2026-12-07","S-C minus S-D",0.00557513240928642
+"Day","VPD_kPa","2026-12-08","S-C minus S-D",0.000836752273479352
+"Day","VPD_kPa","2026-12-09","S-C minus S-D",-0.00163115450534672
+"Day","VPD_kPa","2026-11-27","South minus North",-0.000589713666419078
+"Day","VPD_kPa","2026-11-28","South minus North",0.000442424102025454
+"Day","VPD_kPa","2026-11-29","South minus North",0.0200214062342814
+"Day","VPD_kPa","2026-11-30","South minus North",0.00174282569493777
+"Day","VPD_kPa","2026-12-01","South minus North",0.00185225006183664
+"Day","VPD_kPa","2026-12-02","South minus North",0.023397318515933
+"Day","VPD_kPa","2026-12-03","South minus North",0.0212520866191892
+"Day","VPD_kPa","2026-12-04","South minus North",0.00394005209214905
+"Day","VPD_kPa","2026-12-05","South minus North",0.0570186188760551
+"Day","VPD_kPa","2026-12-06","South minus North",0.00465607544206811
+"Day","VPD_kPa","2026-12-07","South minus North",0.00208479659951953
+"Day","VPD_kPa","2026-12-08","South minus North",0.00157546548012222
+"Day","VPD_kPa","2026-12-09","South minus North",0.00235353744347078
+"Day","VPD_kPa","2026-11-27","Conifer minus deciduous",0.00333742884148579
+"Day","VPD_kPa","2026-11-28","Conifer minus deciduous",0.00328793402033324
+"Day","VPD_kPa","2026-11-29","Conifer minus deciduous",0.00254625032471537
+"Day","VPD_kPa","2026-11-30","Conifer minus deciduous",0.00153154594760403
+"Day","VPD_kPa","2026-12-01","Conifer minus deciduous",3.95945660974749e-05
+"Day","VPD_kPa","2026-12-02","Conifer minus deciduous",-0.00803649957479732
+"Day","VPD_kPa","2026-12-03","Conifer minus deciduous",-0.000706166376276587
+"Day","VPD_kPa","2026-12-04","Conifer minus deciduous",0.00176011806073226
+"Day","VPD_kPa","2026-12-05","Conifer minus deciduous",0.00594113395982939
+"Day","VPD_kPa","2026-12-06","Conifer minus deciduous",0.00106949807377586
+"Day","VPD_kPa","2026-12-07","Conifer minus deciduous",0.00226452030302969
+"Day","VPD_kPa","2026-12-08","Conifer minus deciduous",0.00145894325166621
+"Day","VPD_kPa","2026-12-09","Conifer minus deciduous",-0.000253544824257809
+"Day","VPD_kPa","2026-11-27","Interaction (D - C)",-0.00927309214575336
+"Day","VPD_kPa","2026-11-28","Interaction (D - C)",-0.0102377400941294
+"Day","VPD_kPa","2026-11-29","Interaction (D - C)",-0.0177610165278592
+"Day","VPD_kPa","2026-11-30","Interaction (D - C)",0.000463376040746689
+"Day","VPD_kPa","2026-12-01","Interaction (D - C)",-0.000308423139102211
+"Day","VPD_kPa","2026-12-02","Interaction (D - C)",-0.00966185357345975
+"Day","VPD_kPa","2026-12-03","Interaction (D - C)",0.00783459001704057
+"Day","VPD_kPa","2026-12-04","Interaction (D - C)",-0.00197543624153215
+"Day","VPD_kPa","2026-12-05","Interaction (D - C)",-0.0071992884549404
+"Day","VPD_kPa","2026-12-06","Interaction (D - C)",-0.00880528545762925
+"Day","VPD_kPa","2026-12-07","Interaction (D - C)",-0.00662122421251347
+"Day","VPD_kPa","2026-12-08","Interaction (D - C)",0.00124438195637371
+"Day","VPD_kPa","2026-12-09","Interaction (D - C)",0.00275521936217782
+"Night","temp_C","2026-11-27","S-C minus N-C",0.0680520833333333
+"Night","temp_C","2026-11-28","S-C minus N-C",0.09459375
+"Night","temp_C","2026-11-29","S-C minus N-C",0.265755208333333
+"Night","temp_C","2026-11-30","S-C minus N-C",-0.0555
+"Night","temp_C","2026-12-01","S-C minus N-C",-0.0745
+"Night","temp_C","2026-12-02","S-C minus N-C",0.181317708333333
+"Night","temp_C","2026-12-03","S-C minus N-C",0.208302083333333
+"Night","temp_C","2026-12-04","S-C minus N-C",0.0319739583333334
+"Night","temp_C","2026-12-05","S-C minus N-C",0.0730729166666666
+"Night","temp_C","2026-12-06","S-C minus N-C",0.16640625
+"Night","temp_C","2026-12-07","S-C minus N-C",0.0583229166666667
+"Night","temp_C","2026-12-08","S-C minus N-C",-0.0985260416666667
+"Night","temp_C","2026-12-09","S-C minus N-C",-0.118005208333333
+"Night","temp_C","2026-11-27","S-D minus N-D",-0.05334375
+"Night","temp_C","2026-11-28","S-D minus N-D",-0.0217500000000002
+"Night","temp_C","2026-11-29","S-D minus N-D",0.144333333333333
+"Night","temp_C","2026-11-30","S-D minus N-D",0.141807291666667
+"Night","temp_C","2026-12-01","S-D minus N-D",0.0905468749999999
+"Night","temp_C","2026-12-02","S-D minus N-D",0.304197916666667
+"Night","temp_C","2026-12-03","S-D minus N-D",0.315317708333334
+"Night","temp_C","2026-12-04","S-D minus N-D",-0.0102447916666666
+"Night","temp_C","2026-12-05","S-D minus N-D",-0.18171875
+"Night","temp_C","2026-12-06","S-D minus N-D",-0.238979166666666
+"Night","temp_C","2026-12-07","S-D minus N-D",-0.0752447916666668
+"Night","temp_C","2026-12-08","S-D minus N-D",0.130807291666667
+"Night","temp_C","2026-12-09","S-D minus N-D",0.0348020833333331
+"Night","temp_C","2026-11-27","N-C minus N-D",0.0309895833333333
+"Night","temp_C","2026-11-28","N-C minus N-D",-0.0279166666666668
+"Night","temp_C","2026-11-29","N-C minus N-D",0.033109375
+"Night","temp_C","2026-11-30","N-C minus N-D",0.143598958333333
+"Night","temp_C","2026-12-01","N-C minus N-D",0.131979166666667
+"Night","temp_C","2026-12-02","N-C minus N-D",0.0868229166666667
+"Night","temp_C","2026-12-03","N-C minus N-D",0.0965937500000003
+"Night","temp_C","2026-12-04","N-C minus N-D",0.031822916666667
+"Night","temp_C","2026-12-05","N-C minus N-D",0.090078125
+"Night","temp_C","2026-12-06","N-C minus N-D",-0.0949479166666665
+"Night","temp_C","2026-12-07","N-C minus N-D",-0.00645312500000006
+"Night","temp_C","2026-12-08","N-C minus N-D",0.169213541666667
+"Night","temp_C","2026-12-09","N-C minus N-D",0.139255208333334
+"Night","temp_C","2026-11-27","S-C minus S-D",0.152385416666667
+"Night","temp_C","2026-11-28","S-C minus S-D",0.0884270833333334
+"Night","temp_C","2026-11-29","S-C minus S-D",0.15453125
+"Night","temp_C","2026-11-30","S-C minus S-D",-0.0537083333333332
+"Night","temp_C","2026-12-01","S-C minus S-D",-0.0330677083333333
+"Night","temp_C","2026-12-02","S-C minus S-D",-0.0360572916666668
+"Night","temp_C","2026-12-03","S-C minus S-D",-0.010421875
+"Night","temp_C","2026-12-04","S-C minus S-D",0.074041666666667
+"Night","temp_C","2026-12-05","S-C minus S-D",0.344869791666667
+"Night","temp_C","2026-12-06","S-C minus S-D",0.3104375
+"Night","temp_C","2026-12-07","S-C minus S-D",0.127114583333333
+"Night","temp_C","2026-12-08","S-C minus S-D",-0.0601197916666667
+"Night","temp_C","2026-12-09","S-C minus S-D",-0.0135520833333329
+"Night","temp_C","2026-11-27","South minus North",0.00735416666666677
+"Night","temp_C","2026-11-28","South minus North",0.0364218749999998
+"Night","temp_C","2026-11-29","South minus North",0.205044270833333
+"Night","temp_C","2026-11-30","South minus North",0.0431536458333334
+"Night","temp_C","2026-12-01","South minus North",0.0080234374999999
+"Night","temp_C","2026-12-02","South minus North",0.2427578125
+"Night","temp_C","2026-12-03","South minus North",0.261809895833333
+"Night","temp_C","2026-12-04","South minus North",0.0108645833333334
+"Night","temp_C","2026-12-05","South minus North",-0.0543229166666667
+"Night","temp_C","2026-12-06","South minus North",-0.0362864583333331
+"Night","temp_C","2026-12-07","South minus North",-0.00846093749999999
+"Night","temp_C","2026-12-08","South minus North",0.016140625
+"Night","temp_C","2026-12-09","South minus North",-0.0416015624999999
+"Night","temp_C","2026-11-27","Conifer minus deciduous",0.0916875
+"Night","temp_C","2026-11-28","Conifer minus deciduous",0.0302552083333333
+"Night","temp_C","2026-11-29","Conifer minus deciduous",0.0938203125
+"Night","temp_C","2026-11-30","Conifer minus deciduous",0.0449453125000001
+"Night","temp_C","2026-12-01","Conifer minus deciduous",0.0494557291666667
+"Night","temp_C","2026-12-02","Conifer minus deciduous",0.0253828125
+"Night","temp_C","2026-12-03","Conifer minus deciduous",0.0430859375000001
+"Night","temp_C","2026-12-04","Conifer minus deciduous",0.052932291666667
+"Night","temp_C","2026-12-05","Conifer minus deciduous",0.217473958333333
+"Night","temp_C","2026-12-06","Conifer minus deciduous",0.107744791666667
+"Night","temp_C","2026-12-07","Conifer minus deciduous",0.0603307291666667
+"Night","temp_C","2026-12-08","Conifer minus deciduous",0.054546875
+"Night","temp_C","2026-12-09","Conifer minus deciduous",0.0628515625000003
+"Night","temp_C","2026-11-27","Interaction (D - C)",-0.121395833333333
+"Night","temp_C","2026-11-28","Interaction (D - C)",-0.11634375
+"Night","temp_C","2026-11-29","Interaction (D - C)",-0.121421875
+"Night","temp_C","2026-11-30","Interaction (D - C)",0.197307291666667
+"Night","temp_C","2026-12-01","Interaction (D - C)",0.165046875
+"Night","temp_C","2026-12-02","Interaction (D - C)",0.122880208333334
+"Night","temp_C","2026-12-03","Interaction (D - C)",0.107015625
+"Night","temp_C","2026-12-04","Interaction (D - C)",-0.04221875
+"Night","temp_C","2026-12-05","Interaction (D - C)",-0.254791666666667
+"Night","temp_C","2026-12-06","Interaction (D - C)",-0.405385416666666
+"Night","temp_C","2026-12-07","Interaction (D - C)",-0.133567708333333
+"Night","temp_C","2026-12-08","Interaction (D - C)",0.229333333333333
+"Night","temp_C","2026-12-09","Interaction (D - C)",0.152807291666667
+"Night","RH_pct","2026-11-27","S-C minus N-C",-1.04194791666667
+"Night","RH_pct","2026-11-28","S-C minus N-C",-1.769734375
+"Night","RH_pct","2026-11-29","S-C minus N-C",-2.75178645833333
+"Night","RH_pct","2026-11-30","S-C minus N-C",-0.504489583333338
+"Night","RH_pct","2026-12-01","S-C minus N-C",-0.651072916666664
+"Night","RH_pct","2026-12-02","S-C minus N-C",-3.35960416666667
+"Night","RH_pct","2026-12-03","S-C minus N-C",-2.50289062500001
+"Night","RH_pct","2026-12-04","S-C minus N-C",-1.26406249999999
+"Night","RH_pct","2026-12-05","S-C minus N-C",-1.79340624999999
+"Night","RH_pct","2026-12-06","S-C minus N-C",-1.51419791666667
+"Night","RH_pct","2026-12-07","S-C minus N-C",-0.536911458333336
+"Night","RH_pct","2026-12-08","S-C minus N-C",-0.123864583333329
+"Night","RH_pct","2026-12-09","S-C minus N-C",-0.0631145833333449
+"Night","RH_pct","2026-11-27","S-D minus N-D",1.55065104166667
+"Night","RH_pct","2026-11-28","S-D minus N-D",1.08874479166667
+"Night","RH_pct","2026-11-29","S-D minus N-D",-0.85913020833334
+"Night","RH_pct","2026-11-30","S-D minus N-D",-0.284598958333333
+"Night","RH_pct","2026-12-01","S-D minus N-D",-0.558473958333337
+"Night","RH_pct","2026-12-02","S-D minus N-D",-2.50972916666667
+"Night","RH_pct","2026-12-03","S-D minus N-D",-2.71446354166666
+"Night","RH_pct","2026-12-04","S-D minus N-D",-0.056958333333327
+"Night","RH_pct","2026-12-05","S-D minus N-D",-0.0661822916666779
+"Night","RH_pct","2026-12-06","S-D minus N-D",0.138593749999998
+"Night","RH_pct","2026-12-07","S-D minus N-D",0.22317708333334
+"Night","RH_pct","2026-12-08","S-D minus N-D",-0.387557291666667
+"Night","RH_pct","2026-12-09","S-D minus N-D",-0.265348958333334
+"Night","RH_pct","2026-11-27","N-C minus N-D",0.448531250000002
+"Night","RH_pct","2026-11-28","N-C minus N-D",0.653119791666668
+"Night","RH_pct","2026-11-29","N-C minus N-D",0.0132239583333273
+"Night","RH_pct","2026-11-30","N-C minus N-D",-0.317005208333327
+"Night","RH_pct","2026-12-01","N-C minus N-D",-0.0612135416666746
+"Night","RH_pct","2026-12-02","N-C minus N-D",0.875255208333328
+"Night","RH_pct","2026-12-03","N-C minus N-D",-0.417911458333322
+"Night","RH_pct","2026-12-04","N-C minus N-D",0.052734375
+"Night","RH_pct","2026-12-05","N-C minus N-D",-0.08431250000001
+"Night","RH_pct","2026-12-06","N-C minus N-D",0.46459895833334
+"Night","RH_pct","2026-12-07","N-C minus N-D",-0.0399895833333233
+"Night","RH_pct","2026-12-08","N-C minus N-D",-0.375916666666669
+"Night","RH_pct","2026-12-09","N-C minus N-D",-0.207130208333325
+"Night","RH_pct","2026-11-27","S-C minus S-D",-2.14406770833334
+"Night","RH_pct","2026-11-28","S-C minus S-D",-2.205359375
+"Night","RH_pct","2026-11-29","S-C minus S-D",-1.87943229166666
+"Night","RH_pct","2026-11-30","S-C minus S-D",-0.536895833333332
+"Night","RH_pct","2026-12-01","S-C minus S-D",-0.153812500000001
+"Night","RH_pct","2026-12-02","S-C minus S-D",0.0253802083333312
+"Night","RH_pct","2026-12-03","S-C minus S-D",-0.206338541666668
+"Night","RH_pct","2026-12-04","S-C minus S-D",-1.15436979166667
+"Night","RH_pct","2026-12-05","S-C minus S-D",-1.81153645833332
+"Night","RH_pct","2026-12-06","S-C minus S-D",-1.18819270833333
+"Night","RH_pct","2026-12-07","S-C minus S-D",-0.800078124999999
+"Night","RH_pct","2026-12-08","S-C minus S-D",-0.112223958333331
+"Night","RH_pct","2026-12-09","S-C minus S-D",-0.00489583333333599
+"Night","RH_pct","2026-11-27","South minus North",0.254351562499998
+"Night","RH_pct","2026-11-28","South minus North",-0.340494791666657
+"Night","RH_pct","2026-11-29","South minus North",-1.80545833333333
+"Night","RH_pct","2026-11-30","South minus North",-0.394544270833343
+"Night","RH_pct","2026-12-01","South minus North",-0.604773437500008
+"Night","RH_pct","2026-12-02","South minus North",-2.93466666666667
+"Night","RH_pct","2026-12-03","South minus North",-2.60867708333333
+"Night","RH_pct","2026-12-04","South minus North",-0.660510416666661
+"Night","RH_pct","2026-12-05","South minus North",-0.929794270833334
+"Night","RH_pct","2026-12-06","South minus North",-0.687802083333338
+"Night","RH_pct","2026-12-07","South minus North",-0.156867187499998
+"Night","RH_pct","2026-12-08","South minus North",-0.255710937500005
+"Night","RH_pct","2026-12-09","South minus North",-0.164231770833339
+"Night","RH_pct","2026-11-27","Conifer minus deciduous",-0.847768229166668
+"Night","RH_pct","2026-11-28","Conifer minus deciduous",-0.776119791666666
+"Night","RH_pct","2026-11-29","Conifer minus deciduous",-0.933104166666666
+"Night","RH_pct","2026-11-30","Conifer minus deciduous",-0.42695052083333
+"Night","RH_pct","2026-12-01","Conifer minus deciduous",-0.107513020833338
+"Night","RH_pct","2026-12-02","Conifer minus deciduous",0.45031770833333
+"Night","RH_pct","2026-12-03","Conifer minus deciduous",-0.312124999999995
+"Night","RH_pct","2026-12-04","Conifer minus deciduous",-0.550817708333334
+"Night","RH_pct","2026-12-05","Conifer minus deciduous",-0.947924479166666
+"Night","RH_pct","2026-12-06","Conifer minus deciduous",-0.361796874999996
+"Night","RH_pct","2026-12-07","Conifer minus deciduous",-0.420033854166661
+"Night","RH_pct","2026-12-08","Conifer minus deciduous",-0.2440703125
+"Night","RH_pct","2026-12-09","Conifer minus deciduous",-0.106013020833331
+"Night","RH_pct","2026-11-27","Interaction (D - C)",2.59259895833334
+"Night","RH_pct","2026-11-28","Interaction (D - C)",2.85847916666667
+"Night","RH_pct","2026-11-29","Interaction (D - C)",1.89265624999999
+"Night","RH_pct","2026-11-30","Interaction (D - C)",0.219890625000005
+"Night","RH_pct","2026-12-01","Interaction (D - C)",0.0925989583333262
+"Night","RH_pct","2026-12-02","Interaction (D - C)",0.849874999999997
+"Night","RH_pct","2026-12-03","Interaction (D - C)",-0.211572916666654
+"Night","RH_pct","2026-12-04","Interaction (D - C)",1.20710416666667
+"Night","RH_pct","2026-12-05","Interaction (D - C)",1.72722395833331
+"Night","RH_pct","2026-12-06","Interaction (D - C)",1.65279166666667
+"Night","RH_pct","2026-12-07","Interaction (D - C)",0.760088541666676
+"Night","RH_pct","2026-12-08","Interaction (D - C)",-0.263692708333338
+"Night","RH_pct","2026-12-09","Interaction (D - C)",-0.202234374999989
+"Night","es_kPa","2026-11-27","S-C minus N-C",0.00278081212288861
+"Night","es_kPa","2026-11-28","S-C minus N-C",0.00404866693063288
+"Night","es_kPa","2026-11-29","S-C minus N-C",0.0119468770658823
+"Night","es_kPa","2026-11-30","S-C minus N-C",-0.00261633860425803
+"Night","es_kPa","2026-12-01","S-C minus N-C",-0.00328926227648774
+"Night","es_kPa","2026-12-02","S-C minus N-C",0.00943103137154588
+"Night","es_kPa","2026-12-03","S-C minus N-C",0.0112408649074464
+"Night","es_kPa","2026-12-04","S-C minus N-C",0.00187655364540529
+"Night","es_kPa","2026-12-05","S-C minus N-C",0.00289365767341343
+"Night","es_kPa","2026-12-06","S-C minus N-C",0.00601323657046821
+"Night","es_kPa","2026-12-07","S-C minus N-C",0.00214665327412611
+"Night","es_kPa","2026-12-08","S-C minus N-C",-0.00519825653035
+"Night","es_kPa","2026-12-09","S-C minus N-C",-0.00747356164566415
+"Night","es_kPa","2026-11-27","S-D minus N-D",-0.00216762762853795
+"Night","es_kPa","2026-11-28","S-D minus N-D",-0.000899749000593864
+"Night","es_kPa","2026-11-29","S-D minus N-D",0.00693646075370224
+"Night","es_kPa","2026-11-30","S-D minus N-D",0.00667045778706443
+"Night","es_kPa","2026-12-01","S-D minus N-D",0.004442875365267
+"Night","es_kPa","2026-12-02","S-D minus N-D",0.0156648549281453
+"Night","es_kPa","2026-12-03","S-D minus N-D",0.0171258508421537
+"Night","es_kPa","2026-12-04","S-D minus N-D",-0.000318005607647609
+"Night","es_kPa","2026-12-05","S-D minus N-D",-0.00685371662433221
+"Night","es_kPa","2026-12-06","S-D minus N-D",-0.0084373975575317
+"Night","es_kPa","2026-12-07","S-D minus N-D",-0.00263643417466841
+"Night","es_kPa","2026-12-08","S-D minus N-D",0.00637283900192698
+"Night","es_kPa","2026-12-09","S-D minus N-D",0.000665770355609663
+"Night","es_kPa","2026-11-27","N-C minus N-D",0.00126831105042202
+"Night","es_kPa","2026-11-28","N-C minus N-D",-0.00122631577423216
+"Night","es_kPa","2026-11-29","N-C minus N-D",0.00155199518483717
+"Night","es_kPa","2026-11-30","N-C minus N-D",0.00673464367156495
+"Night","es_kPa","2026-12-01","N-C minus N-D",0.00613191514323885
+"Night","es_kPa","2026-12-02","N-C minus N-D",0.00439890022189415
+"Night","es_kPa","2026-12-03","N-C minus N-D",0.00520883299513109
+"Night","es_kPa","2026-12-04","N-C minus N-D",0.00170230624734724
+"Night","es_kPa","2026-12-05","N-C minus N-D",0.00383709815099165
+"Night","es_kPa","2026-12-06","N-C minus N-D",-0.00344307371287811
+"Night","es_kPa","2026-12-07","N-C minus N-D",-5.0219737131818e-05
+"Night","es_kPa","2026-12-08","N-C minus N-D",0.00853270231088299
+"Night","es_kPa","2026-12-09","N-C minus N-D",0.00760821855089744
+"Night","es_kPa","2026-11-27","S-C minus S-D",0.00621675080184858
+"Night","es_kPa","2026-11-28","S-C minus S-D",0.00372210015699459
+"Night","es_kPa","2026-11-29","S-C minus S-D",0.0065624114970172
+"Night","es_kPa","2026-11-30","S-C minus S-D",-0.00255215271975751
+"Night","es_kPa","2026-12-01","S-C minus S-D",-0.00160022249851588
+"Night","es_kPa","2026-12-02","S-C minus S-D",-0.00183492333470525
+"Night","es_kPa","2026-12-03","S-C minus S-D",-0.000676152939576236
+"Night","es_kPa","2026-12-04","S-C minus S-D",0.00389686550040014
+"Night","es_kPa","2026-12-05","S-C minus S-D",0.0135844724487373
+"Night","es_kPa","2026-12-06","S-C minus S-D",0.0110075604151218
+"Night","es_kPa","2026-12-07","S-C minus S-D",0.0047328677116627
+"Night","es_kPa","2026-12-08","S-C minus S-D",-0.00303839322139399
+"Night","es_kPa","2026-12-09","S-C minus S-D",-0.000531113450376375
+"Night","es_kPa","2026-11-27","South minus North",0.000306592247175275
+"Night","es_kPa","2026-11-28","South minus North",0.00157445896501945
+"Night","es_kPa","2026-11-29","South minus North",0.00944166890979231
+"Night","es_kPa","2026-11-30","South minus North",0.0020270595914032
+"Night","es_kPa","2026-12-01","South minus North",0.00057680654438963
+"Night","es_kPa","2026-12-02","South minus North",0.0125479431498455
+"Night","es_kPa","2026-12-03","South minus North",0.0141833578748001
+"Night","es_kPa","2026-12-04","South minus North",0.000779274018878895
+"Night","es_kPa","2026-12-05","South minus North",-0.00198002947545939
+"Night","es_kPa","2026-12-06","South minus North",-0.00121208049353175
+"Night","es_kPa","2026-12-07","South minus North",-0.000244890450271096
+"Night","es_kPa","2026-12-08","South minus North",0.00058729123578849
+"Night","es_kPa","2026-12-09","South minus North",-0.00340389564502724
+"Night","es_kPa","2026-11-27","Conifer minus deciduous",0.0037425309261353
+"Night","es_kPa","2026-11-28","Conifer minus deciduous",0.00124789219138122
+"Night","es_kPa","2026-11-29","Conifer minus deciduous",0.00405720334092718
+"Night","es_kPa","2026-11-30","Conifer minus deciduous",0.00209124547590372
+"Night","es_kPa","2026-12-01","Conifer minus deciduous",0.00226584632236149
+"Night","es_kPa","2026-12-02","Conifer minus deciduous",0.00128198844359445
+"Night","es_kPa","2026-12-03","Conifer minus deciduous",0.00226634002777742
+"Night","es_kPa","2026-12-04","Conifer minus deciduous",0.00279958587387369
+"Night","es_kPa","2026-12-05","Conifer minus deciduous",0.00871078529986447
+"Night","es_kPa","2026-12-06","Conifer minus deciduous",0.00378224335112184
+"Night","es_kPa","2026-12-07","Conifer minus deciduous",0.00234132398726544
+"Night","es_kPa","2026-12-08","Conifer minus deciduous",0.0027471545447445
+"Night","es_kPa","2026-12-09","Conifer minus deciduous",0.00353855255026053
+"Night","es_kPa","2026-11-27","Interaction (D - C)",-0.00494843975142656
+"Night","es_kPa","2026-11-28","Interaction (D - C)",-0.00494841593122675
+"Night","es_kPa","2026-11-29","Interaction (D - C)",-0.00501041631218002
+"Night","es_kPa","2026-11-30","Interaction (D - C)",0.00928679639132246
+"Night","es_kPa","2026-12-01","Interaction (D - C)",0.00773213764175473
+"Night","es_kPa","2026-12-02","Interaction (D - C)",0.0062338235565994
+"Night","es_kPa","2026-12-03","Interaction (D - C)",0.00588498593470732
+"Night","es_kPa","2026-12-04","Interaction (D - C)",-0.0021945592530529
+"Night","es_kPa","2026-12-05","Interaction (D - C)",-0.00974737429774564
+"Night","es_kPa","2026-12-06","Interaction (D - C)",-0.0144506341279999
+"Night","es_kPa","2026-12-07","Interaction (D - C)",-0.00478308744879452
+"Night","es_kPa","2026-12-08","Interaction (D - C)",0.011571095532277
+"Night","es_kPa","2026-12-09","Interaction (D - C)",0.00813933200127381
+"Night","ea_kPa","2026-11-27","S-C minus N-C",-0.00382411981095948
+"Night","ea_kPa","2026-11-28","S-C minus N-C",-0.00657498326654693
+"Night","ea_kPa","2026-11-29","S-C minus N-C",-0.00677716823821761
+"Night","ea_kPa","2026-11-30","S-C minus N-C",-0.00570957158041296
+"Night","ea_kPa","2026-12-01","S-C minus N-C",-0.00763759670750652
+"Night","ea_kPa","2026-12-02","S-C minus N-C",-0.0158261761789263
+"Night","ea_kPa","2026-12-03","S-C minus N-C",-0.00872789173834709
+"Night","ea_kPa","2026-12-04","S-C minus N-C",-0.00807352801221894
+"Night","ea_kPa","2026-12-05","S-C minus N-C",-0.00762451848014534
+"Night","ea_kPa","2026-12-06","S-C minus N-C",-0.00156536480024211
+"Night","ea_kPa","2026-12-07","S-C minus N-C",-0.00070549046935231
+"Night","ea_kPa","2026-12-08","S-C minus N-C",-0.00595982304218223
+"Night","ea_kPa","2026-12-09","S-C minus N-C",-0.00779758296670541
+"Night","ea_kPa","2026-11-27","S-D minus N-D",0.00685705638281847
+"Night","ea_kPa","2026-11-28","S-D minus N-D",0.00528958879256375
+"Night","ea_kPa","2026-11-29","S-D minus N-D",-0.000119541265783285
+"Night","ea_kPa","2026-11-30","S-D minus N-D",0.00456491669672998
+"Night","ea_kPa","2026-12-01","S-D minus N-D",0.000466844187396953
+"Night","ea_kPa","2026-12-02","S-D minus N-D",-0.00383917726615624
+"Night","ea_kPa","2026-12-03","S-D minus N-D",-0.0048572847934264
+"Night","ea_kPa","2026-12-04","S-D minus N-D",-0.000983841954303233
+"Night","ea_kPa","2026-12-05","S-D minus N-D",-0.00675383147423192
+"Night","ea_kPa","2026-12-06","S-D minus N-D",-0.00739147422957864
+"Night","ea_kPa","2026-12-07","S-D minus N-D",-0.00137110811440089
+"Night","ea_kPa","2026-12-08","S-D minus N-D",0.00366904509127675
+"Night","ea_kPa","2026-12-09","S-D minus N-D",-0.00118475118381189
+"Night","ea_kPa","2026-11-27","N-C minus N-D",0.00349520464511172
+"Night","ea_kPa","2026-11-28","N-C minus N-D",0.0026231166095726
+"Night","ea_kPa","2026-11-29","N-C minus N-D",0.00122634418083423
+"Night","ea_kPa","2026-11-30","N-C minus N-D",0.00443478817155107
+"Night","ea_kPa","2026-12-01","N-C minus N-D",0.00563358515519374
+"Night","ea_kPa","2026-12-02","N-C minus N-D",0.0104329868069846
+"Night","ea_kPa","2026-12-03","N-C minus N-D",0.00159350050872509
+"Night","ea_kPa","2026-12-04","N-C minus N-D",0.00187776837459375
+"Night","ea_kPa","2026-12-05","N-C minus N-D",0.00302150824958813
+"Night","ea_kPa","2026-12-06","N-C minus N-D",-0.00106023044831666
+"Night","ea_kPa","2026-12-07","N-C minus N-D",-0.000477582077839656
+"Night","ea_kPa","2026-12-08","N-C minus N-D",0.00587645807040804
+"Night","ea_kPa","2026-12-09","N-C minus N-D",0.00594532856145191
+"Night","ea_kPa","2026-11-27","S-C minus S-D",-0.00718597154866624
+"Night","ea_kPa","2026-11-28","S-C minus S-D",-0.00924145544953808
+"Night","ea_kPa","2026-11-29","S-C minus S-D",-0.0054312827916001
+"Night","ea_kPa","2026-11-30","S-C minus S-D",-0.00583970010559187
+"Night","ea_kPa","2026-12-01","S-C minus S-D",-0.00247085573970973
+"Night","ea_kPa","2026-12-02","S-C minus S-D",-0.00155401210578554
+"Night","ea_kPa","2026-12-03","S-C minus S-D",-0.00227710643619561
+"Night","ea_kPa","2026-12-04","S-C minus S-D",-0.00521191768332196
+"Night","ea_kPa","2026-12-05","S-C minus S-D",0.00215082124367472
+"Night","ea_kPa","2026-12-06","S-C minus S-D",0.00476587898101988
+"Night","ea_kPa","2026-12-07","S-C minus S-D",0.000188035567208922
+"Night","ea_kPa","2026-12-08","S-C minus S-D",-0.00375241006305094
+"Night","ea_kPa","2026-12-09","S-C minus S-D",-0.000667503221441601
+"Night","ea_kPa","2026-11-27","South minus North",0.00151646828592947
+"Night","ea_kPa","2026-11-28","South minus North",-0.000642697236991591
+"Night","ea_kPa","2026-11-29","South minus North",-0.00344835475200045
+"Night","ea_kPa","2026-11-30","South minus North",-0.000572327441841547
+"Night","ea_kPa","2026-12-01","South minus North",-0.00358537626005484
+"Night","ea_kPa","2026-12-02","South minus North",-0.00983267672254129
+"Night","ea_kPa","2026-12-03","South minus North",-0.00679258826588675
+"Night","ea_kPa","2026-12-04","South minus North",-0.00452868498326114
+"Night","ea_kPa","2026-12-05","South minus North",-0.00718917497718863
+"Night","ea_kPa","2026-12-06","South minus North",-0.0044784195149104
+"Night","ea_kPa","2026-12-07","South minus North",-0.00103829929187654
+"Night","ea_kPa","2026-12-08","South minus North",-0.00114538897545274
+"Night","ea_kPa","2026-12-09","South minus North",-0.00449116707525865
+"Night","ea_kPa","2026-11-27","Conifer minus deciduous",-0.00184538345177726
+"Night","ea_kPa","2026-11-28","Conifer minus deciduous",-0.00330916941998274
+"Night","ea_kPa","2026-11-29","Conifer minus deciduous",-0.00210246930538294
+"Night","ea_kPa","2026-11-30","Conifer minus deciduous",-0.000702455967020399
+"Night","ea_kPa","2026-12-01","Conifer minus deciduous",0.00158136470774201
+"Night","ea_kPa","2026-12-02","Conifer minus deciduous",0.00443948735059951
+"Night","ea_kPa","2026-12-03","Conifer minus deciduous",-0.00034180296373526
+"Night","ea_kPa","2026-12-04","Conifer minus deciduous",-0.00166707465436411
+"Night","ea_kPa","2026-12-05","Conifer minus deciduous",0.00258616474663143
+"Night","ea_kPa","2026-12-06","Conifer minus deciduous",0.00185282426635161
+"Night","ea_kPa","2026-12-07","Conifer minus deciduous",-0.000144773255315367
+"Night","ea_kPa","2026-12-08","Conifer minus deciduous",0.00106202400367855
+"Night","ea_kPa","2026-12-09","Conifer minus deciduous",0.00263891267000516
+"Night","ea_kPa","2026-11-27","Interaction (D - C)",0.010681176193778
+"Night","ea_kPa","2026-11-28","Interaction (D - C)",0.0118645720591107
+"Night","ea_kPa","2026-11-29","Interaction (D - C)",0.00665762697243433
+"Night","ea_kPa","2026-11-30","Interaction (D - C)",0.0102744882771429
+"Night","ea_kPa","2026-12-01","Interaction (D - C)",0.00810444089490348
+"Night","ea_kPa","2026-12-02","Interaction (D - C)",0.0119869989127701
+"Night","ea_kPa","2026-12-03","Interaction (D - C)",0.0038706069449207
+"Night","ea_kPa","2026-12-04","Interaction (D - C)",0.00708968605791571
+"Night","ea_kPa","2026-12-05","Interaction (D - C)",0.000870687005913418
+"Night","ea_kPa","2026-12-06","Interaction (D - C)",-0.00582610942933653
+"Night","ea_kPa","2026-12-07","Interaction (D - C)",-0.000665617645048577
+"Night","ea_kPa","2026-12-08","Interaction (D - C)",0.00962886813345898
+"Night","ea_kPa","2026-12-09","Interaction (D - C)",0.00661283178289351
+"Night","VPD_kPa","2026-11-27","S-C minus N-C",0.00660493193384812
+"Night","VPD_kPa","2026-11-28","S-C minus N-C",0.0106236501971798
+"Night","VPD_kPa","2026-11-29","S-C minus N-C",0.0187240453040998
+"Night","VPD_kPa","2026-11-30","S-C minus N-C",0.00309323297615502
+"Night","VPD_kPa","2026-12-01","S-C minus N-C",0.00434833443101869
+"Night","VPD_kPa","2026-12-02","S-C minus N-C",0.0252572075504723
+"Night","VPD_kPa","2026-12-03","S-C minus N-C",0.0199687566457935
+"Night","VPD_kPa","2026-12-04","S-C minus N-C",0.00995008165762432
+"Night","VPD_kPa","2026-12-05","S-C minus N-C",0.0105181761535587
+"Night","VPD_kPa","2026-12-06","S-C minus N-C",0.00757860137071032
+"Night","VPD_kPa","2026-12-07","S-C minus N-C",0.00285214374347841
+"Night","VPD_kPa","2026-12-08","S-C minus N-C",0.000761566511832226
+"Night","VPD_kPa","2026-12-09","S-C minus N-C",0.00032402132104143
+"Night","VPD_kPa","2026-11-27","S-D minus N-D",-0.00902468401135646
+"Night","VPD_kPa","2026-11-28","S-D minus N-D",-0.00618933779315753
+"Night","VPD_kPa","2026-11-29","S-D minus N-D",0.00705600201948549
+"Night","VPD_kPa","2026-11-30","S-D minus N-D",0.00210554109033441
+"Night","VPD_kPa","2026-12-01","S-D minus N-D",0.00397603117786999
+"Night","VPD_kPa","2026-12-02","S-D minus N-D",0.0195040321943016
+"Night","VPD_kPa","2026-12-03","S-D minus N-D",0.02198313563558
+"Night","VPD_kPa","2026-12-04","S-D minus N-D",0.00066583634665561
+"Night","VPD_kPa","2026-12-05","S-D minus N-D",-9.98851501002665e-05
+"Night","VPD_kPa","2026-12-06","S-D minus N-D",-0.001045923327953
+"Night","VPD_kPa","2026-12-07","S-D minus N-D",-0.00126532606026749
+"Night","VPD_kPa","2026-12-08","S-D minus N-D",0.00270379391065015
+"Night","VPD_kPa","2026-12-09","S-D minus N-D",0.00185052153942147
+"Night","VPD_kPa","2026-11-27","N-C minus N-D",-0.00222689359468978
+"Night","VPD_kPa","2026-11-28","N-C minus N-D",-0.00384943238380468
+"Night","VPD_kPa","2026-11-29","N-C minus N-D",0.000325651004003016
+"Night","VPD_kPa","2026-11-30","N-C minus N-D",0.00229985550001381
+"Night","VPD_kPa","2026-12-01","N-C minus N-D",0.000498329988045023
+"Night","VPD_kPa","2026-12-02","N-C minus N-D",-0.00603408658509043
+"Night","VPD_kPa","2026-12-03","N-C minus N-D",0.00361533248640589
+"Night","VPD_kPa","2026-12-04","N-C minus N-D",-0.00017546212724652
+"Night","VPD_kPa","2026-12-05","N-C minus N-D",0.000815589901403513
+"Night","VPD_kPa","2026-12-06","N-C minus N-D",-0.00238284326456138
+"Night","VPD_kPa","2026-12-07","N-C minus N-D",0.000427362340707782
+"Night","VPD_kPa","2026-12-08","N-C minus N-D",0.00265624424047489
+"Night","VPD_kPa","2026-12-09","N-C minus N-D",0.00166288998944537
+"Night","VPD_kPa","2026-11-27","S-C minus S-D",0.0134027223505148
+"Night","VPD_kPa","2026-11-28","S-C minus S-D",0.0129635556065327
+"Night","VPD_kPa","2026-11-29","S-C minus S-D",0.0119936942886174
+"Night","VPD_kPa","2026-11-30","S-C minus S-D",0.00328754738583441
+"Night","VPD_kPa","2026-12-01","S-C minus S-D",0.00087063324119372
+"Night","VPD_kPa","2026-12-02","S-C minus S-D",-0.000280911228919684
+"Night","VPD_kPa","2026-12-03","S-C minus S-D",0.00160095349661937
+"Night","VPD_kPa","2026-12-04","S-C minus S-D",0.00910878318372219
+"Night","VPD_kPa","2026-12-05","S-C minus S-D",0.0114336512050625
+"Night","VPD_kPa","2026-12-06","S-C minus S-D",0.00624168143410195
+"Night","VPD_kPa","2026-12-07","S-C minus S-D",0.00454483214445368
+"Night","VPD_kPa","2026-12-08","S-C minus S-D",0.000714016841656968
+"Night","VPD_kPa","2026-12-09","S-C minus S-D",0.00013638977106533
+"Night","VPD_kPa","2026-11-27","South minus North",-0.00120987603875416
+"Night","VPD_kPa","2026-11-28","South minus North",0.00221715620201113
+"Night","VPD_kPa","2026-11-29","South minus North",0.0128900236617927
+"Night","VPD_kPa","2026-11-30","South minus North",0.00259938703324472
+"Night","VPD_kPa","2026-12-01","South minus North",0.00416218280444434
+"Night","VPD_kPa","2026-12-02","South minus North",0.0223806198723869
+"Night","VPD_kPa","2026-12-03","South minus North",0.0209759461406867
+"Night","VPD_kPa","2026-12-04","South minus North",0.00530795900213997
+"Night","VPD_kPa","2026-12-05","South minus North",0.00520914550172922
+"Night","VPD_kPa","2026-12-06","South minus North",0.00326633902137866
+"Night","VPD_kPa","2026-12-07","South minus North",0.000793408841605459
+"Night","VPD_kPa","2026-12-08","South minus North",0.00173268021124119
+"Night","VPD_kPa","2026-12-09","South minus North",0.00108727143023145
+"Night","VPD_kPa","2026-11-27","Conifer minus deciduous",0.00558791437791251
+"Night","VPD_kPa","2026-11-28","Conifer minus deciduous",0.00455706161136399
+"Night","VPD_kPa","2026-11-29","Conifer minus deciduous",0.00615967264631019
+"Night","VPD_kPa","2026-11-30","Conifer minus deciduous",0.00279370144292411
+"Night","VPD_kPa","2026-12-01","Conifer minus deciduous",0.000684481614619372
+"Night","VPD_kPa","2026-12-02","Conifer minus deciduous",-0.00315749890700506
+"Night","VPD_kPa","2026-12-03","Conifer minus deciduous",0.00260814299151263
+"Night","VPD_kPa","2026-12-04","Conifer minus deciduous",0.00446666052823784
+"Night","VPD_kPa","2026-12-05","Conifer minus deciduous",0.006124620553233
+"Night","VPD_kPa","2026-12-06","Conifer minus deciduous",0.00192941908477029
+"Night","VPD_kPa","2026-12-07","Conifer minus deciduous",0.00248609724258073
+"Night","VPD_kPa","2026-12-08","Conifer minus deciduous",0.00168513054106593
+"Night","VPD_kPa","2026-12-09","Conifer minus deciduous",0.000899639880255349
+"Night","VPD_kPa","2026-11-27","Interaction (D - C)",-0.0156296159452046
+"Night","VPD_kPa","2026-11-28","Interaction (D - C)",-0.0168129879903373
+"Night","VPD_kPa","2026-11-29","Interaction (D - C)",-0.0116680432846143
+"Night","VPD_kPa","2026-11-30","Interaction (D - C)",-0.000987691885820603
+"Night","VPD_kPa","2026-12-01","Interaction (D - C)",-0.000372303253148697
+"Night","VPD_kPa","2026-12-02","Interaction (D - C)",-0.00575317535617074
+"Night","VPD_kPa","2026-12-03","Interaction (D - C)",0.00201437898978651
+"Night","VPD_kPa","2026-12-04","Interaction (D - C)",-0.00928424531096871
+"Night","VPD_kPa","2026-12-05","Interaction (D - C)",-0.010618061303659
+"Night","VPD_kPa","2026-12-06","Interaction (D - C)",-0.00862452469866332
+"Night","VPD_kPa","2026-12-07","Interaction (D - C)",-0.0041174698037459
+"Night","VPD_kPa","2026-12-08","Interaction (D - C)",0.00194222739881792
+"Night","VPD_kPa","2026-12-09","Interaction (D - C)",0.00152650021838004

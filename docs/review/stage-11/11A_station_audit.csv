@@ -1,0 +1,6 @@
+"product","file","source","md5","expected","found","duplicates","flags"
+"N","produkt_n_stunde_20250619_20261220_01691.txt","https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/hourly/cloudiness/recent/stundenwerte_N_01691_akt.zip","817ebc40ab67a429f13b7dd5a81aaf35",328,328,0,"1"
+"RR","produkt_rr_stunde_20250618_20261219_01691.txt","https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/hourly/precipitation/recent/stundenwerte_RR_01691_akt.zip","4a2c6ed69455a1471fb493d4230e3219",328,328,0,"1"
+"TU","produkt_tu_stunde_20250618_20261219_01691.txt","https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/hourly/air_temperature/recent/stundenwerte_TU_01691_akt.zip","2cbd7548063b840e926b02b6b7897541",328,328,0,"1"
+"FF","produkt_ff_stunde_20250619_20261220_01691.txt","https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/hourly/wind/recent/stundenwerte_FF_01691_akt.zip","4b528e26f0a7bd07367416cdf2e8cd48",328,328,0,"1"
+"SD","produkt_sd_stunde_20250619_20260615_01691.txt","https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/hourly/sun/recent/stundenwerte_SD_01691_akt.zip","4996136e7208cbee42df78298997e6a1",328,0,0,""

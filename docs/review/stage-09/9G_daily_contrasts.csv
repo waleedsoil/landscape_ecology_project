@@ -1,0 +1,638 @@
+"metric","date","contrast","value"
+"day_mean","2026-11-27","S-C minus N-C",450.06875
+"day_mean","2026-11-28","S-C minus N-C",284.2375
+"day_mean","2026-11-29","S-C minus N-C",1834.253125
+"day_mean","2026-11-30","S-C minus N-C",-116.715625
+"day_mean","2026-12-01","S-C minus N-C",-50.1218749999998
+"day_mean","2026-12-02","S-C minus N-C",163.478125
+"day_mean","2026-12-03","S-C minus N-C",-95.5218750000001
+"day_mean","2026-12-04","S-C minus N-C",-5.04375000000005
+"day_mean","2026-12-05","S-C minus N-C",9680.846875
+"day_mean","2026-12-06","S-C minus N-C",167.509375
+"day_mean","2026-12-07","S-C minus N-C",129.853125
+"day_mean","2026-12-08","S-C minus N-C",9.75312499999995
+"day_mean","2026-12-09","S-C minus N-C",49.76875
+"day_mean","2026-11-27","S-D minus N-D",1229.79375
+"day_mean","2026-11-28","S-D minus N-D",696.2875
+"day_mean","2026-11-29","S-D minus N-D",1921.709375
+"day_mean","2026-11-30","S-D minus N-D",-155.084375
+"day_mean","2026-12-01","S-D minus N-D",451.08125
+"day_mean","2026-12-02","S-D minus N-D",967.740625
+"day_mean","2026-12-03","S-D minus N-D",378.759375
+"day_mean","2026-12-04","S-D minus N-D",305.0875
+"day_mean","2026-12-05","S-D minus N-D",4691.403125
+"day_mean","2026-12-06","S-D minus N-D",379.09375
+"day_mean","2026-12-07","S-D minus N-D",509.934375
+"day_mean","2026-12-08","S-D minus N-D",74.99375
+"day_mean","2026-12-09","S-D minus N-D",135.89375
+"day_mean","2026-11-27","N-C minus N-D",-508.921875
+"day_mean","2026-11-28","N-C minus N-D",-379.09375
+"day_mean","2026-11-29","N-C minus N-D",-646.525
+"day_mean","2026-11-30","N-C minus N-D",-180.303125
+"day_mean","2026-12-01","N-C minus N-D",-270.1
+"day_mean","2026-12-02","N-C minus N-D",-336.04375
+"day_mean","2026-12-03","N-C minus N-D",-233.45
+"day_mean","2026-12-04","N-C minus N-D",-191.065625
+"day_mean","2026-12-05","N-C minus N-D",-657.95625
+"day_mean","2026-12-06","N-C minus N-D",-204.85
+"day_mean","2026-12-07","N-C minus N-D",-270.125
+"day_mean","2026-12-08","N-C minus N-D",-64.253125
+"day_mean","2026-12-09","N-C minus N-D",-106.946875
+"day_mean","2026-11-27","S-C minus S-D",-1288.646875
+"day_mean","2026-11-28","S-C minus S-D",-791.14375
+"day_mean","2026-11-29","S-C minus S-D",-733.98125
+"day_mean","2026-11-30","S-C minus S-D",-141.934375
+"day_mean","2026-12-01","S-C minus S-D",-771.303125
+"day_mean","2026-12-02","S-C minus S-D",-1140.30625
+"day_mean","2026-12-03","S-C minus S-D",-707.73125
+"day_mean","2026-12-04","S-C minus S-D",-501.196875
+"day_mean","2026-12-05","S-C minus S-D",4331.4875
+"day_mean","2026-12-06","S-C minus S-D",-416.434375
+"day_mean","2026-12-07","S-C minus S-D",-650.20625
+"day_mean","2026-12-08","S-C minus S-D",-129.49375
+"day_mean","2026-12-09","S-C minus S-D",-193.071875
+"day_mean","2026-11-27","South minus North",839.93125
+"day_mean","2026-11-28","South minus North",490.2625
+"day_mean","2026-11-29","South minus North",1877.98125
+"day_mean","2026-11-30","South minus North",-135.9
+"day_mean","2026-12-01","South minus North",200.4796875
+"day_mean","2026-12-02","South minus North",565.609375
+"day_mean","2026-12-03","South minus North",141.61875
+"day_mean","2026-12-04","South minus North",150.021875
+"day_mean","2026-12-05","South minus North",7186.125
+"day_mean","2026-12-06","South minus North",273.3015625
+"day_mean","2026-12-07","South minus North",319.89375
+"day_mean","2026-12-08","South minus North",42.3734375
+"day_mean","2026-12-09","South minus North",92.8312499999999
+"day_mean","2026-11-27","Conifer minus deciduous",-898.784375
+"day_mean","2026-11-28","Conifer minus deciduous",-585.11875
+"day_mean","2026-11-29","Conifer minus deciduous",-690.253125
+"day_mean","2026-11-30","Conifer minus deciduous",-161.11875
+"day_mean","2026-12-01","Conifer minus deciduous",-520.7015625
+"day_mean","2026-12-02","Conifer minus deciduous",-738.175
+"day_mean","2026-12-03","Conifer minus deciduous",-470.590625
+"day_mean","2026-12-04","Conifer minus deciduous",-346.13125
+"day_mean","2026-12-05","Conifer minus deciduous",1836.765625
+"day_mean","2026-12-06","Conifer minus deciduous",-310.6421875
+"day_mean","2026-12-07","Conifer minus deciduous",-460.165625
+"day_mean","2026-12-08","Conifer minus deciduous",-96.8734375
+"day_mean","2026-12-09","Conifer minus deciduous",-150.009375
+"day_mean","2026-11-27","Interaction (D - C)",779.725
+"day_mean","2026-11-28","Interaction (D - C)",412.05
+"day_mean","2026-11-29","Interaction (D - C)",87.4562500000002
+"day_mean","2026-11-30","Interaction (D - C)",-38.3687500000003
+"day_mean","2026-12-01","Interaction (D - C)",501.203125
+"day_mean","2026-12-02","Interaction (D - C)",804.2625
+"day_mean","2026-12-03","Interaction (D - C)",474.28125
+"day_mean","2026-12-04","Interaction (D - C)",310.13125
+"day_mean","2026-12-05","Interaction (D - C)",-4989.44375
+"day_mean","2026-12-06","Interaction (D - C)",211.584375
+"day_mean","2026-12-07","Interaction (D - C)",380.081250000001
+"day_mean","2026-12-08","Interaction (D - C)",65.240625
+"day_mean","2026-12-09","Interaction (D - C)",86.125
+"day_median","2026-11-27","S-C minus N-C",258.3
+"day_median","2026-11-28","S-C minus N-C",172.3
+"day_median","2026-11-29","S-C minus N-C",516.7
+"day_median","2026-11-30","S-C minus N-C",-215.25
+"day_median","2026-12-01","S-C minus N-C",0
+"day_median","2026-12-02","S-C minus N-C",430.6
+"day_median","2026-12-03","S-C minus N-C",-43.0500000000002
+"day_median","2026-12-04","S-C minus N-C",-43.05
+"day_median","2026-12-05","S-C minus N-C",3358.4
+"day_median","2026-12-06","S-C minus N-C",139.9
+"day_median","2026-12-07","S-C minus N-C",129.15
+"day_median","2026-12-08","S-C minus N-C",0
+"day_median","2026-12-09","S-C minus N-C",16.1
+"day_median","2026-11-27","S-D minus N-D",688.849999999999
+"day_median","2026-11-28","S-D minus N-D",775
+"day_median","2026-11-29","S-D minus N-D",947.150000000001
+"day_median","2026-11-30","S-D minus N-D",-172.25
+"day_median","2026-12-01","S-D minus N-D",387.45
+"day_median","2026-12-02","S-D minus N-D",1205.6
+"day_median","2026-12-03","S-D minus N-D",344.45
+"day_median","2026-12-04","S-D minus N-D",344.4
+"day_median","2026-12-05","S-D minus N-D",3487.45
+"day_median","2026-12-06","S-D minus N-D",301.4
+"day_median","2026-12-07","S-D minus N-D",473.65
+"day_median","2026-12-08","S-D minus N-D",64.5500000000001
+"day_median","2026-12-09","S-D minus N-D",96.85
+"day_median","2026-11-27","N-C minus N-D",-430.55
+"day_median","2026-11-28","N-C minus N-D",-430.6
+"day_median","2026-11-29","N-C minus N-D",-688.95
+"day_median","2026-11-30","N-C minus N-D",-172.25
+"day_median","2026-12-01","N-C minus N-D",-301.45
+"day_median","2026-12-02","N-C minus N-D",-516.7
+"day_median","2026-12-03","N-C minus N-D",-258.35
+"day_median","2026-12-04","N-C minus N-D",-172.3
+"day_median","2026-12-05","N-C minus N-D",-301.45
+"day_median","2026-12-06","N-C minus N-D",-226
+"day_median","2026-12-07","N-C minus N-D",-258.3
+"day_median","2026-12-08","N-C minus N-D",-64.6499999999999
+"day_median","2026-12-09","N-C minus N-D",-64.5500000000001
+"day_median","2026-11-27","S-C minus S-D",-861.099999999999
+"day_median","2026-11-28","S-C minus S-D",-1033.3
+"day_median","2026-11-29","S-C minus S-D",-1119.4
+"day_median","2026-11-30","S-C minus S-D",-215.25
+"day_median","2026-12-01","S-C minus S-D",-688.9
+"day_median","2026-12-02","S-C minus S-D",-1291.7
+"day_median","2026-12-03","S-C minus S-D",-645.85
+"day_median","2026-12-04","S-C minus S-D",-559.75
+"day_median","2026-12-05","S-C minus S-D",-430.5
+"day_median","2026-12-06","S-C minus S-D",-387.5
+"day_median","2026-12-07","S-C minus S-D",-602.8
+"day_median","2026-12-08","S-C minus S-D",-129.2
+"day_median","2026-12-09","S-C minus S-D",-145.3
+"day_median","2026-11-27","South minus North",473.575
+"day_median","2026-11-28","South minus North",473.65
+"day_median","2026-11-29","South minus North",731.925000000001
+"day_median","2026-11-30","South minus North",-193.75
+"day_median","2026-12-01","South minus North",193.725
+"day_median","2026-12-02","South minus North",818.1
+"day_median","2026-12-03","South minus North",150.7
+"day_median","2026-12-04","South minus North",150.675
+"day_median","2026-12-05","South minus North",3422.925
+"day_median","2026-12-06","South minus North",220.65
+"day_median","2026-12-07","South minus North",301.4
+"day_median","2026-12-08","South minus North",32.275
+"day_median","2026-12-09","South minus North",56.475
+"day_median","2026-11-27","Conifer minus deciduous",-645.825
+"day_median","2026-11-28","Conifer minus deciduous",-731.95
+"day_median","2026-11-29","Conifer minus deciduous",-904.175
+"day_median","2026-11-30","Conifer minus deciduous",-193.75
+"day_median","2026-12-01","Conifer minus deciduous",-495.175
+"day_median","2026-12-02","Conifer minus deciduous",-904.2
+"day_median","2026-12-03","Conifer minus deciduous",-452.1
+"day_median","2026-12-04","Conifer minus deciduous",-366.025
+"day_median","2026-12-05","Conifer minus deciduous",-365.975
+"day_median","2026-12-06","Conifer minus deciduous",-306.75
+"day_median","2026-12-07","Conifer minus deciduous",-430.55
+"day_median","2026-12-08","Conifer minus deciduous",-96.9249999999999
+"day_median","2026-12-09","Conifer minus deciduous",-104.925
+"day_median","2026-11-27","Interaction (D - C)",430.549999999999
+"day_median","2026-11-28","Interaction (D - C)",602.7
+"day_median","2026-11-29","Interaction (D - C)",430.450000000001
+"day_median","2026-11-30","Interaction (D - C)",43
+"day_median","2026-12-01","Interaction (D - C)",387.45
+"day_median","2026-12-02","Interaction (D - C)",775
+"day_median","2026-12-03","Interaction (D - C)",387.5
+"day_median","2026-12-04","Interaction (D - C)",387.45
+"day_median","2026-12-05","Interaction (D - C)",129.05
+"day_median","2026-12-06","Interaction (D - C)",161.5
+"day_median","2026-12-07","Interaction (D - C)",344.5
+"day_median","2026-12-08","Interaction (D - C)",64.5500000000001
+"day_median","2026-12-09","Interaction (D - C)",80.75
+"day_peak","2026-11-27","S-C minus N-C",1377.8
+"day_peak","2026-11-28","S-C minus N-C",688.9
+"day_peak","2026-11-29","S-C minus N-C",10333.4
+"day_peak","2026-11-30","S-C minus N-C",-516.7
+"day_peak","2026-12-01","S-C minus N-C",172.2
+"day_peak","2026-12-02","S-C minus N-C",0
+"day_peak","2026-12-03","S-C minus N-C",0
+"day_peak","2026-12-04","S-C minus N-C",344.5
+"day_peak","2026-12-05","S-C minus N-C",61828.2
+"day_peak","2026-12-06","S-C minus N-C",344.5
+"day_peak","2026-12-07","S-C minus N-C",344.4
+"day_peak","2026-12-08","S-C minus N-C",-10.8000000000002
+"day_peak","2026-12-09","S-C minus N-C",172.2
+"day_peak","2026-11-27","S-D minus N-D",4133.4
+"day_peak","2026-11-28","S-D minus N-D",2238.9
+"day_peak","2026-11-29","S-D minus N-D",6889
+"day_peak","2026-11-30","S-D minus N-D",-344.5
+"day_peak","2026-12-01","S-D minus N-D",2066.7
+"day_peak","2026-12-02","S-D minus N-D",2066.7
+"day_peak","2026-12-03","S-D minus N-D",861.099999999999
+"day_peak","2026-12-04","S-D minus N-D",861.1
+"day_peak","2026-12-05","S-D minus N-D",14466.8
+"day_peak","2026-12-06","S-D minus N-D",688.9
+"day_peak","2026-12-07","S-D minus N-D",1033.3
+"day_peak","2026-12-08","S-D minus N-D",118.4
+"day_peak","2026-12-09","S-D minus N-D",516.6
+"day_peak","2026-11-27","N-C minus N-D",-2066.7
+"day_peak","2026-11-28","N-C minus N-D",-688.9
+"day_peak","2026-11-29","N-C minus N-D",-1377.8
+"day_peak","2026-11-30","N-C minus N-D",0
+"day_peak","2026-12-01","N-C minus N-D",-516.6
+"day_peak","2026-12-02","N-C minus N-D",-1033.4
+"day_peak","2026-12-03","N-C minus N-D",-516.7
+"day_peak","2026-12-04","N-C minus N-D",-688.9
+"day_peak","2026-12-05","N-C minus N-D",-3272.2
+"day_peak","2026-12-06","N-C minus N-D",-516.7
+"day_peak","2026-12-07","N-C minus N-D",-516.7
+"day_peak","2026-12-08","N-C minus N-D",-139.9
+"day_peak","2026-12-09","N-C minus N-D",-344.5
+"day_peak","2026-11-27","S-C minus S-D",-4822.3
+"day_peak","2026-11-28","S-C minus S-D",-2238.9
+"day_peak","2026-11-29","S-C minus S-D",2066.6
+"day_peak","2026-11-30","S-C minus S-D",-172.2
+"day_peak","2026-12-01","S-C minus S-D",-2411.1
+"day_peak","2026-12-02","S-C minus S-D",-3100.1
+"day_peak","2026-12-03","S-C minus S-D",-1377.8
+"day_peak","2026-12-04","S-C minus S-D",-1205.5
+"day_peak","2026-12-05","S-C minus S-D",44089.2
+"day_peak","2026-12-06","S-C minus S-D",-861.099999999999
+"day_peak","2026-12-07","S-C minus S-D",-1205.6
+"day_peak","2026-12-08","S-C minus S-D",-269.1
+"day_peak","2026-12-09","S-C minus S-D",-688.9
+"day_peak","2026-11-27","South minus North",2755.6
+"day_peak","2026-11-28","South minus North",1463.9
+"day_peak","2026-11-29","South minus North",8611.2
+"day_peak","2026-11-30","South minus North",-430.6
+"day_peak","2026-12-01","South minus North",1119.45
+"day_peak","2026-12-02","South minus North",1033.35
+"day_peak","2026-12-03","South minus North",430.55
+"day_peak","2026-12-04","South minus North",602.8
+"day_peak","2026-12-05","South minus North",38147.5
+"day_peak","2026-12-06","South minus North",516.7
+"day_peak","2026-12-07","South minus North",688.85
+"day_peak","2026-12-08","South minus North",53.8000000000001
+"day_peak","2026-12-09","South minus North",344.4
+"day_peak","2026-11-27","Conifer minus deciduous",-3444.5
+"day_peak","2026-11-28","Conifer minus deciduous",-1463.9
+"day_peak","2026-11-29","Conifer minus deciduous",344.400000000001
+"day_peak","2026-11-30","Conifer minus deciduous",-86.1000000000001
+"day_peak","2026-12-01","Conifer minus deciduous",-1463.85
+"day_peak","2026-12-02","Conifer minus deciduous",-2066.75
+"day_peak","2026-12-03","Conifer minus deciduous",-947.25
+"day_peak","2026-12-04","Conifer minus deciduous",-947.2
+"day_peak","2026-12-05","Conifer minus deciduous",20408.5
+"day_peak","2026-12-06","Conifer minus deciduous",-688.9
+"day_peak","2026-12-07","Conifer minus deciduous",-861.15
+"day_peak","2026-12-08","Conifer minus deciduous",-204.5
+"day_peak","2026-12-09","Conifer minus deciduous",-516.7
+"day_peak","2026-11-27","Interaction (D - C)",2755.6
+"day_peak","2026-11-28","Interaction (D - C)",1550
+"day_peak","2026-11-29","Interaction (D - C)",-3444.4
+"day_peak","2026-11-30","Interaction (D - C)",172.2
+"day_peak","2026-12-01","Interaction (D - C)",1894.5
+"day_peak","2026-12-02","Interaction (D - C)",2066.7
+"day_peak","2026-12-03","Interaction (D - C)",861.099999999999
+"day_peak","2026-12-04","Interaction (D - C)",516.6
+"day_peak","2026-12-05","Interaction (D - C)",-47361.4
+"day_peak","2026-12-06","Interaction (D - C)",344.399999999999
+"day_peak","2026-12-07","Interaction (D - C)",688.900000000001
+"day_peak","2026-12-08","Interaction (D - C)",129.2
+"day_peak","2026-12-09","Interaction (D - C)",344.4
+"peak_lux","2026-11-27","S-C minus N-C",1377.8
+"peak_lux","2026-11-28","S-C minus N-C",688.9
+"peak_lux","2026-11-29","S-C minus N-C",10333.4
+"peak_lux","2026-11-30","S-C minus N-C",-516.7
+"peak_lux","2026-12-01","S-C minus N-C",172.2
+"peak_lux","2026-12-02","S-C minus N-C",0
+"peak_lux","2026-12-03","S-C minus N-C",0
+"peak_lux","2026-12-04","S-C minus N-C",344.5
+"peak_lux","2026-12-05","S-C minus N-C",61828.2
+"peak_lux","2026-12-06","S-C minus N-C",344.5
+"peak_lux","2026-12-07","S-C minus N-C",344.4
+"peak_lux","2026-12-08","S-C minus N-C",-10.8000000000002
+"peak_lux","2026-12-09","S-C minus N-C",172.2
+"peak_lux","2026-11-27","S-D minus N-D",4133.4
+"peak_lux","2026-11-28","S-D minus N-D",2238.9
+"peak_lux","2026-11-29","S-D minus N-D",6889
+"peak_lux","2026-11-30","S-D minus N-D",-344.5
+"peak_lux","2026-12-01","S-D minus N-D",2066.7
+"peak_lux","2026-12-02","S-D minus N-D",2066.7
+"peak_lux","2026-12-03","S-D minus N-D",861.099999999999
+"peak_lux","2026-12-04","S-D minus N-D",861.1
+"peak_lux","2026-12-05","S-D minus N-D",14466.8
+"peak_lux","2026-12-06","S-D minus N-D",688.9
+"peak_lux","2026-12-07","S-D minus N-D",1033.3
+"peak_lux","2026-12-08","S-D minus N-D",118.4
+"peak_lux","2026-12-09","S-D minus N-D",516.6
+"peak_lux","2026-11-27","N-C minus N-D",-2066.7
+"peak_lux","2026-11-28","N-C minus N-D",-688.9
+"peak_lux","2026-11-29","N-C minus N-D",-1377.8
+"peak_lux","2026-11-30","N-C minus N-D",0
+"peak_lux","2026-12-01","N-C minus N-D",-516.6
+"peak_lux","2026-12-02","N-C minus N-D",-1033.4
+"peak_lux","2026-12-03","N-C minus N-D",-516.7
+"peak_lux","2026-12-04","N-C minus N-D",-688.9
+"peak_lux","2026-12-05","N-C minus N-D",-3272.2
+"peak_lux","2026-12-06","N-C minus N-D",-516.7
+"peak_lux","2026-12-07","N-C minus N-D",-516.7
+"peak_lux","2026-12-08","N-C minus N-D",-139.9
+"peak_lux","2026-12-09","N-C minus N-D",-344.5
+"peak_lux","2026-11-27","S-C minus S-D",-4822.3
+"peak_lux","2026-11-28","S-C minus S-D",-2238.9
+"peak_lux","2026-11-29","S-C minus S-D",2066.6
+"peak_lux","2026-11-30","S-C minus S-D",-172.2
+"peak_lux","2026-12-01","S-C minus S-D",-2411.1
+"peak_lux","2026-12-02","S-C minus S-D",-3100.1
+"peak_lux","2026-12-03","S-C minus S-D",-1377.8
+"peak_lux","2026-12-04","S-C minus S-D",-1205.5
+"peak_lux","2026-12-05","S-C minus S-D",44089.2
+"peak_lux","2026-12-06","S-C minus S-D",-861.099999999999
+"peak_lux","2026-12-07","S-C minus S-D",-1205.6
+"peak_lux","2026-12-08","S-C minus S-D",-269.1
+"peak_lux","2026-12-09","S-C minus S-D",-688.9
+"peak_lux","2026-11-27","South minus North",2755.6
+"peak_lux","2026-11-28","South minus North",1463.9
+"peak_lux","2026-11-29","South minus North",8611.2
+"peak_lux","2026-11-30","South minus North",-430.6
+"peak_lux","2026-12-01","South minus North",1119.45
+"peak_lux","2026-12-02","South minus North",1033.35
+"peak_lux","2026-12-03","South minus North",430.55
+"peak_lux","2026-12-04","South minus North",602.8
+"peak_lux","2026-12-05","South minus North",38147.5
+"peak_lux","2026-12-06","South minus North",516.7
+"peak_lux","2026-12-07","South minus North",688.85
+"peak_lux","2026-12-08","South minus North",53.8000000000001
+"peak_lux","2026-12-09","South minus North",344.4
+"peak_lux","2026-11-27","Conifer minus deciduous",-3444.5
+"peak_lux","2026-11-28","Conifer minus deciduous",-1463.9
+"peak_lux","2026-11-29","Conifer minus deciduous",344.400000000001
+"peak_lux","2026-11-30","Conifer minus deciduous",-86.1000000000001
+"peak_lux","2026-12-01","Conifer minus deciduous",-1463.85
+"peak_lux","2026-12-02","Conifer minus deciduous",-2066.75
+"peak_lux","2026-12-03","Conifer minus deciduous",-947.25
+"peak_lux","2026-12-04","Conifer minus deciduous",-947.2
+"peak_lux","2026-12-05","Conifer minus deciduous",20408.5
+"peak_lux","2026-12-06","Conifer minus deciduous",-688.9
+"peak_lux","2026-12-07","Conifer minus deciduous",-861.15
+"peak_lux","2026-12-08","Conifer minus deciduous",-204.5
+"peak_lux","2026-12-09","Conifer minus deciduous",-516.7
+"peak_lux","2026-11-27","Interaction (D - C)",2755.6
+"peak_lux","2026-11-28","Interaction (D - C)",1550
+"peak_lux","2026-11-29","Interaction (D - C)",-3444.4
+"peak_lux","2026-11-30","Interaction (D - C)",172.2
+"peak_lux","2026-12-01","Interaction (D - C)",1894.5
+"peak_lux","2026-12-02","Interaction (D - C)",2066.7
+"peak_lux","2026-12-03","Interaction (D - C)",861.099999999999
+"peak_lux","2026-12-04","Interaction (D - C)",516.6
+"peak_lux","2026-12-05","Interaction (D - C)",-47361.4
+"peak_lux","2026-12-06","Interaction (D - C)",344.399999999999
+"peak_lux","2026-12-07","Interaction (D - C)",688.900000000001
+"peak_lux","2026-12-08","Interaction (D - C)",129.2
+"peak_lux","2026-12-09","Interaction (D - C)",344.4
+"lux_h_day","2026-11-27","S-C minus N-C",3600.55
+"lux_h_day","2026-11-28","S-C minus N-C",2273.9
+"lux_h_day","2026-11-29","S-C minus N-C",14674.025
+"lux_h_day","2026-11-30","S-C minus N-C",-933.724999999999
+"lux_h_day","2026-12-01","S-C minus N-C",-400.974999999999
+"lux_h_day","2026-12-02","S-C minus N-C",1307.825
+"lux_h_day","2026-12-03","S-C minus N-C",-764.175000000001
+"lux_h_day","2026-12-04","S-C minus N-C",-40.3500000000004
+"lux_h_day","2026-12-05","S-C minus N-C",77446.775
+"lux_h_day","2026-12-06","S-C minus N-C",1340.075
+"lux_h_day","2026-12-07","S-C minus N-C",1038.825
+"lux_h_day","2026-12-08","S-C minus N-C",78.0249999999996
+"lux_h_day","2026-12-09","S-C minus N-C",398.15
+"lux_h_day","2026-11-27","S-D minus N-D",9838.35
+"lux_h_day","2026-11-28","S-D minus N-D",5570.3
+"lux_h_day","2026-11-29","S-D minus N-D",15373.675
+"lux_h_day","2026-11-30","S-D minus N-D",-1240.675
+"lux_h_day","2026-12-01","S-D minus N-D",3608.65
+"lux_h_day","2026-12-02","S-D minus N-D",7741.925
+"lux_h_day","2026-12-03","S-D minus N-D",3030.075
+"lux_h_day","2026-12-04","S-D minus N-D",2440.7
+"lux_h_day","2026-12-05","S-D minus N-D",37531.225
+"lux_h_day","2026-12-06","S-D minus N-D",3032.75
+"lux_h_day","2026-12-07","S-D minus N-D",4079.475
+"lux_h_day","2026-12-08","S-D minus N-D",599.95
+"lux_h_day","2026-12-09","S-D minus N-D",1087.15
+"lux_h_day","2026-11-27","N-C minus N-D",-4071.375
+"lux_h_day","2026-11-28","N-C minus N-D",-3032.75
+"lux_h_day","2026-11-29","N-C minus N-D",-5172.2
+"lux_h_day","2026-11-30","N-C minus N-D",-1442.425
+"lux_h_day","2026-12-01","N-C minus N-D",-2160.8
+"lux_h_day","2026-12-02","N-C minus N-D",-2688.35
+"lux_h_day","2026-12-03","N-C minus N-D",-1867.6
+"lux_h_day","2026-12-04","N-C minus N-D",-1528.525
+"lux_h_day","2026-12-05","N-C minus N-D",-5263.65
+"lux_h_day","2026-12-06","N-C minus N-D",-1638.8
+"lux_h_day","2026-12-07","N-C minus N-D",-2161
+"lux_h_day","2026-12-08","N-C minus N-D",-514.025
+"lux_h_day","2026-12-09","N-C minus N-D",-855.575
+"lux_h_day","2026-11-27","S-C minus S-D",-10309.175
+"lux_h_day","2026-11-28","S-C minus S-D",-6329.15
+"lux_h_day","2026-11-29","S-C minus S-D",-5871.85
+"lux_h_day","2026-11-30","S-C minus S-D",-1135.475
+"lux_h_day","2026-12-01","S-C minus S-D",-6170.425
+"lux_h_day","2026-12-02","S-C minus S-D",-9122.45
+"lux_h_day","2026-12-03","S-C minus S-D",-5661.85
+"lux_h_day","2026-12-04","S-C minus S-D",-4009.575
+"lux_h_day","2026-12-05","S-C minus S-D",34651.9
+"lux_h_day","2026-12-06","S-C minus S-D",-3331.475
+"lux_h_day","2026-12-07","S-C minus S-D",-5201.65
+"lux_h_day","2026-12-08","S-C minus S-D",-1035.95
+"lux_h_day","2026-12-09","S-C minus S-D",-1544.575
+"lux_h_day","2026-11-27","South minus North",6719.45
+"lux_h_day","2026-11-28","South minus North",3922.1
+"lux_h_day","2026-11-29","South minus North",15023.85
+"lux_h_day","2026-11-30","South minus North",-1087.2
+"lux_h_day","2026-12-01","South minus North",1603.8375
+"lux_h_day","2026-12-02","South minus North",4524.875
+"lux_h_day","2026-12-03","South minus North",1132.95
+"lux_h_day","2026-12-04","South minus North",1200.175
+"lux_h_day","2026-12-05","South minus North",57489
+"lux_h_day","2026-12-06","South minus North",2186.4125
+"lux_h_day","2026-12-07","South minus North",2559.15
+"lux_h_day","2026-12-08","South minus North",338.9875
+"lux_h_day","2026-12-09","South minus North",742.649999999999
+"lux_h_day","2026-11-27","Conifer minus deciduous",-7190.275
+"lux_h_day","2026-11-28","Conifer minus deciduous",-4680.95
+"lux_h_day","2026-11-29","Conifer minus deciduous",-5522.025
+"lux_h_day","2026-11-30","Conifer minus deciduous",-1288.95
+"lux_h_day","2026-12-01","Conifer minus deciduous",-4165.6125
+"lux_h_day","2026-12-02","Conifer minus deciduous",-5905.4
+"lux_h_day","2026-12-03","Conifer minus deciduous",-3764.725
+"lux_h_day","2026-12-04","Conifer minus deciduous",-2769.05
+"lux_h_day","2026-12-05","Conifer minus deciduous",14694.125
+"lux_h_day","2026-12-06","Conifer minus deciduous",-2485.1375
+"lux_h_day","2026-12-07","Conifer minus deciduous",-3681.325
+"lux_h_day","2026-12-08","Conifer minus deciduous",-774.9875
+"lux_h_day","2026-12-09","Conifer minus deciduous",-1200.075
+"lux_h_day","2026-11-27","Interaction (D - C)",6237.8
+"lux_h_day","2026-11-28","Interaction (D - C)",3296.4
+"lux_h_day","2026-11-29","Interaction (D - C)",699.650000000001
+"lux_h_day","2026-11-30","Interaction (D - C)",-306.950000000003
+"lux_h_day","2026-12-01","Interaction (D - C)",4009.625
+"lux_h_day","2026-12-02","Interaction (D - C)",6434.1
+"lux_h_day","2026-12-03","Interaction (D - C)",3794.25
+"lux_h_day","2026-12-04","Interaction (D - C)",2481.05
+"lux_h_day","2026-12-05","Interaction (D - C)",-39915.55
+"lux_h_day","2026-12-06","Interaction (D - C)",1692.675
+"lux_h_day","2026-12-07","Interaction (D - C)",3040.65000000001
+"lux_h_day","2026-12-08","Interaction (D - C)",521.925
+"lux_h_day","2026-12-09","Interaction (D - C)",689
+"lux_h_24h","2026-11-27","S-C minus N-C",3597.85
+"lux_h_24h","2026-11-28","S-C minus N-C",2271.2
+"lux_h_24h","2026-11-29","S-C minus N-C",14676.7
+"lux_h_24h","2026-11-30","S-C minus N-C",-944.525
+"lux_h_24h","2026-12-01","S-C minus N-C",-400.974999999999
+"lux_h_24h","2026-12-02","S-C minus N-C",1299.75
+"lux_h_24h","2026-12-03","S-C minus N-C",-766.85
+"lux_h_24h","2026-12-04","S-C minus N-C",-45.7250000000004
+"lux_h_24h","2026-12-05","S-C minus N-C",77481.775
+"lux_h_24h","2026-12-06","S-C minus N-C",1342.775
+"lux_h_24h","2026-12-07","S-C minus N-C",1033.425
+"lux_h_24h","2026-12-08","S-C minus N-C",78.0250000000001
+"lux_h_24h","2026-12-09","S-C minus N-C",395.45
+"lux_h_24h","2026-11-27","S-D minus N-D",9881.35
+"lux_h_24h","2026-11-28","S-D minus N-D",5597.225
+"lux_h_24h","2026-11-29","S-D minus N-D",15387.125
+"lux_h_24h","2026-11-30","S-D minus N-D",-1246.05
+"lux_h_24h","2026-12-01","S-D minus N-D",3630.175
+"lux_h_24h","2026-12-02","S-D minus N-D",7763.45
+"lux_h_24h","2026-12-03","S-D minus N-D",3040.85
+"lux_h_24h","2026-12-04","S-D minus N-D",2448.75
+"lux_h_24h","2026-12-05","S-D minus N-D",37587.725
+"lux_h_24h","2026-12-06","S-D minus N-D",3043.525
+"lux_h_24h","2026-12-07","S-D minus N-D",4090.225
+"lux_h_24h","2026-12-08","S-D minus N-D",597.275
+"lux_h_24h","2026-12-09","S-D minus N-D",1087.15
+"lux_h_24h","2026-11-27","N-C minus N-D",-4084.85
+"lux_h_24h","2026-11-28","N-C minus N-D",-3043.5
+"lux_h_24h","2026-11-29","N-C minus N-D",-5185.65
+"lux_h_24h","2026-11-30","N-C minus N-D",-1453.15
+"lux_h_24h","2026-12-01","N-C minus N-D",-2176.95
+"lux_h_24h","2026-12-02","N-C minus N-D",-2696.45
+"lux_h_24h","2026-12-03","N-C minus N-D",-1872.975
+"lux_h_24h","2026-12-04","N-C minus N-D",-1533.925
+"lux_h_24h","2026-12-05","N-C minus N-D",-5263.675
+"lux_h_24h","2026-12-06","N-C minus N-D",-1646.875
+"lux_h_24h","2026-12-07","N-C minus N-D",-2177.175
+"lux_h_24h","2026-12-08","N-C minus N-D",-516.7
+"lux_h_24h","2026-12-09","N-C minus N-D",-858.275
+"lux_h_24h","2026-11-27","S-C minus S-D",-10368.35
+"lux_h_24h","2026-11-28","S-C minus S-D",-6369.525
+"lux_h_24h","2026-11-29","S-C minus S-D",-5896.075
+"lux_h_24h","2026-11-30","S-C minus S-D",-1151.625
+"lux_h_24h","2026-12-01","S-C minus S-D",-6208.1
+"lux_h_24h","2026-12-02","S-C minus S-D",-9160.15
+"lux_h_24h","2026-12-03","S-C minus S-D",-5680.675
+"lux_h_24h","2026-12-04","S-C minus S-D",-4028.4
+"lux_h_24h","2026-12-05","S-C minus S-D",34630.375
+"lux_h_24h","2026-12-06","S-C minus S-D",-3347.625
+"lux_h_24h","2026-12-07","S-C minus S-D",-5233.975
+"lux_h_24h","2026-12-08","S-C minus S-D",-1035.95
+"lux_h_24h","2026-12-09","S-C minus S-D",-1549.975
+"lux_h_24h","2026-11-27","South minus North",6739.6
+"lux_h_24h","2026-11-28","South minus North",3934.2125
+"lux_h_24h","2026-11-29","South minus North",15031.9125
+"lux_h_24h","2026-11-30","South minus North",-1095.2875
+"lux_h_24h","2026-12-01","South minus North",1614.6
+"lux_h_24h","2026-12-02","South minus North",4531.6
+"lux_h_24h","2026-12-03","South minus North",1137
+"lux_h_24h","2026-12-04","South minus North",1201.5125
+"lux_h_24h","2026-12-05","South minus North",57534.75
+"lux_h_24h","2026-12-06","South minus North",2193.15
+"lux_h_24h","2026-12-07","South minus North",2561.825
+"lux_h_24h","2026-12-08","South minus North",337.65
+"lux_h_24h","2026-12-09","South minus North",741.3
+"lux_h_24h","2026-11-27","Conifer minus deciduous",-7226.6
+"lux_h_24h","2026-11-28","Conifer minus deciduous",-4706.5125
+"lux_h_24h","2026-11-29","Conifer minus deciduous",-5540.8625
+"lux_h_24h","2026-11-30","Conifer minus deciduous",-1302.3875
+"lux_h_24h","2026-12-01","Conifer minus deciduous",-4192.525
+"lux_h_24h","2026-12-02","Conifer minus deciduous",-5928.3
+"lux_h_24h","2026-12-03","Conifer minus deciduous",-3776.825
+"lux_h_24h","2026-12-04","Conifer minus deciduous",-2781.1625
+"lux_h_24h","2026-12-05","Conifer minus deciduous",14683.35
+"lux_h_24h","2026-12-06","Conifer minus deciduous",-2497.25
+"lux_h_24h","2026-12-07","Conifer minus deciduous",-3705.575
+"lux_h_24h","2026-12-08","Conifer minus deciduous",-776.325
+"lux_h_24h","2026-12-09","Conifer minus deciduous",-1204.125
+"lux_h_24h","2026-11-27","Interaction (D - C)",6283.5
+"lux_h_24h","2026-11-28","Interaction (D - C)",3326.025
+"lux_h_24h","2026-11-29","Interaction (D - C)",710.425000000003
+"lux_h_24h","2026-11-30","Interaction (D - C)",-301.525
+"lux_h_24h","2026-12-01","Interaction (D - C)",4031.15
+"lux_h_24h","2026-12-02","Interaction (D - C)",6463.7
+"lux_h_24h","2026-12-03","Interaction (D - C)",3807.7
+"lux_h_24h","2026-12-04","Interaction (D - C)",2494.475
+"lux_h_24h","2026-12-05","Interaction (D - C)",-39894.05
+"lux_h_24h","2026-12-06","Interaction (D - C)",1700.75
+"lux_h_24h","2026-12-07","Interaction (D - C)",3056.8
+"lux_h_24h","2026-12-08","Interaction (D - C)",519.249999999999
+"lux_h_24h","2026-12-09","Interaction (D - C)",691.700000000001
+"day_mean_drop_one_max","2026-11-27","S-C minus N-C",420.141935483871
+"day_mean_drop_one_max","2026-11-28","S-C minus N-C",271.183870967742
+"day_mean_drop_one_max","2026-11-29","S-C minus N-C",1560.08709677419
+"day_mean_drop_one_max","2026-11-30","S-C minus N-C",-103.812903225806
+"day_mean_drop_one_max","2026-12-01","S-C minus N-C",-57.293548387097
+"day_mean_drop_one_max","2026-12-02","S-C minus N-C",168.751612903226
+"day_mean_drop_one_max","2026-12-03","S-C minus N-C",-98.6032258064515
+"day_mean_drop_one_max","2026-12-04","S-C minus N-C",-16.3193548387098
+"day_mean_drop_one_max","2026-12-05","S-C minus N-C",7998.67419354839
+"day_mean_drop_one_max","2026-12-06","S-C minus N-C",161.8
+"day_mean_drop_one_max","2026-12-07","S-C minus N-C",122.932258064516
+"day_mean_drop_one_max","2026-12-08","S-C minus N-C",10.4161290322581
+"day_mean_drop_one_max","2026-12-09","S-C minus N-C",45.8193548387097
+"day_mean_drop_one_max","2026-11-27","S-D minus N-D",1136.12903225806
+"day_mean_drop_one_max","2026-11-28","S-D minus N-D",646.525806451613
+"day_mean_drop_one_max","2026-11-29","S-D minus N-D",1761.47419354839
+"day_mean_drop_one_max","2026-11-30","S-D minus N-D",-148.974193548387
+"day_mean_drop_one_max","2026-12-01","S-D minus N-D",398.964516129032
+"day_mean_drop_one_max","2026-12-02","S-D minus N-D",932.290322580645
+"day_mean_drop_one_max","2026-12-03","S-D minus N-D",363.2
+"day_mean_drop_one_max","2026-12-04","S-D minus N-D",287.151612903226
+"day_mean_drop_one_max","2026-12-05","S-D minus N-D",4376.06774193548
+"day_mean_drop_one_max","2026-12-06","S-D minus N-D",369.1
+"day_mean_drop_one_max","2026-12-07","S-D minus N-D",493.051612903226
+"day_mean_drop_one_max","2026-12-08","S-D minus N-D",73.5935483870967
+"day_mean_drop_one_max","2026-12-09","S-D minus N-D",123.612903225806
+"day_mean_drop_one_max","2026-11-27","N-C minus N-D",-458.670967741935
+"day_mean_drop_one_max","2026-11-28","N-C minus N-D",-369.1
+"day_mean_drop_one_max","2026-11-29","N-C minus N-D",-622.935483870968
+"day_mean_drop_one_max","2026-11-30","N-C minus N-D",-186.11935483871
+"day_mean_drop_one_max","2026-12-01","N-C minus N-D",-262.148387096774
+"day_mean_drop_one_max","2026-12-02","N-C minus N-D",-313.548387096774
+"day_mean_drop_one_max","2026-12-03","N-C minus N-D",-224.312903225806
+"day_mean_drop_one_max","2026-12-04","N-C minus N-D",-175.006451612903
+"day_mean_drop_one_max","2026-12-05","N-C minus N-D",-573.625806451613
+"day_mean_drop_one_max","2026-12-06","N-C minus N-D",-194.790322580645
+"day_mean_drop_one_max","2026-12-07","N-C minus N-D",-262.170967741936
+"day_mean_drop_one_max","2026-12-08","N-C minus N-D",-61.8129032258065
+"day_mean_drop_one_max","2026-12-09","N-C minus N-D",-99.283870967742
+"day_mean_drop_one_max","2026-11-27","S-C minus S-D",-1174.65806451613
+"day_mean_drop_one_max","2026-11-28","S-C minus S-D",-744.441935483871
+"day_mean_drop_one_max","2026-11-29","S-C minus S-D",-824.322580645161
+"day_mean_drop_one_max","2026-11-30","S-C minus S-D",-140.958064516129
+"day_mean_drop_one_max","2026-12-01","S-C minus S-D",-718.406451612903
+"day_mean_drop_one_max","2026-12-02","S-C minus S-D",-1077.08709677419
+"day_mean_drop_one_max","2026-12-03","S-C minus S-D",-686.116129032258
+"day_mean_drop_one_max","2026-12-04","S-C minus S-D",-478.477419354839
+"day_mean_drop_one_max","2026-12-05","S-C minus S-D",3048.98064516129
+"day_mean_drop_one_max","2026-12-06","S-C minus S-D",-402.090322580645
+"day_mean_drop_one_max","2026-12-07","S-C minus S-D",-632.290322580645
+"day_mean_drop_one_max","2026-12-08","S-C minus S-D",-124.990322580645
+"day_mean_drop_one_max","2026-12-09","S-C minus S-D",-177.077419354839
+"day_mean_drop_one_max","2026-11-27","South minus North",778.135483870967
+"day_mean_drop_one_max","2026-11-28","South minus North",458.854838709678
+"day_mean_drop_one_max","2026-11-29","South minus North",1660.78064516129
+"day_mean_drop_one_max","2026-11-30","South minus North",-126.393548387097
+"day_mean_drop_one_max","2026-12-01","South minus North",170.835483870968
+"day_mean_drop_one_max","2026-12-02","South minus North",550.520967741935
+"day_mean_drop_one_max","2026-12-03","South minus North",132.298387096774
+"day_mean_drop_one_max","2026-12-04","South minus North",135.416129032258
+"day_mean_drop_one_max","2026-12-05","South minus North",6187.37096774194
+"day_mean_drop_one_max","2026-12-06","South minus North",265.45
+"day_mean_drop_one_max","2026-12-07","South minus North",307.991935483871
+"day_mean_drop_one_max","2026-12-08","South minus North",42.0048387096774
+"day_mean_drop_one_max","2026-12-09","South minus North",84.716129032258
+"day_mean_drop_one_max","2026-11-27","Conifer minus deciduous",-816.664516129032
+"day_mean_drop_one_max","2026-11-28","Conifer minus deciduous",-556.770967741935
+"day_mean_drop_one_max","2026-11-29","Conifer minus deciduous",-723.629032258064
+"day_mean_drop_one_max","2026-11-30","Conifer minus deciduous",-163.538709677419
+"day_mean_drop_one_max","2026-12-01","Conifer minus deciduous",-490.277419354839
+"day_mean_drop_one_max","2026-12-02","Conifer minus deciduous",-695.317741935484
+"day_mean_drop_one_max","2026-12-03","Conifer minus deciduous",-455.214516129032
+"day_mean_drop_one_max","2026-12-04","Conifer minus deciduous",-326.741935483871
+"day_mean_drop_one_max","2026-12-05","Conifer minus deciduous",1237.67741935484
+"day_mean_drop_one_max","2026-12-06","Conifer minus deciduous",-298.440322580645
+"day_mean_drop_one_max","2026-12-07","Conifer minus deciduous",-447.23064516129
+"day_mean_drop_one_max","2026-12-08","Conifer minus deciduous",-93.4016129032258
+"day_mean_drop_one_max","2026-12-09","Conifer minus deciduous",-138.18064516129
+"day_mean_drop_one_max","2026-11-27","Interaction (D - C)",715.987096774194
+"day_mean_drop_one_max","2026-11-28","Interaction (D - C)",375.341935483871
+"day_mean_drop_one_max","2026-11-29","Interaction (D - C)",201.387096774193
+"day_mean_drop_one_max","2026-11-30","Interaction (D - C)",-45.161290322581
+"day_mean_drop_one_max","2026-12-01","Interaction (D - C)",456.258064516129
+"day_mean_drop_one_max","2026-12-02","Interaction (D - C)",763.538709677419
+"day_mean_drop_one_max","2026-12-03","Interaction (D - C)",461.803225806452
+"day_mean_drop_one_max","2026-12-04","Interaction (D - C)",303.470967741936
+"day_mean_drop_one_max","2026-12-05","Interaction (D - C)",-3622.6064516129
+"day_mean_drop_one_max","2026-12-06","Interaction (D - C)",207.3
+"day_mean_drop_one_max","2026-12-07","Interaction (D - C)",370.11935483871
+"day_mean_drop_one_max","2026-12-08","Interaction (D - C)",63.1774193548385
+"day_mean_drop_one_max","2026-12-09","Interaction (D - C)",77.7935483870967

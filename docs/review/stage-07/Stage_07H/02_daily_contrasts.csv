@@ -1,0 +1,274 @@
+"metric","date","contrast","value"
+"mean_counts","2026-11-27","South - North | C",-185.399305555556
+"mean_counts","2026-11-28","South - North | C",-201.461805555556
+"mean_counts","2026-11-29","South - North | C",-191.666666666667
+"mean_counts","2026-11-30","South - North | C",-205.076388888889
+"mean_counts","2026-12-01","South - North | C",-228.715277777778
+"mean_counts","2026-12-02","South - North | C",-224.006944444445
+"mean_counts","2026-12-03","South - North | C",-251.017361111111
+"mean_counts","2026-12-04","South - North | C",-271.885416666667
+"mean_counts","2026-12-05","South - North | C",-269.815972222222
+"mean_counts","2026-12-06","South - North | C",-248.871527777778
+"mean_counts","2026-12-07","South - North | C",-264.333333333333
+"mean_counts","2026-12-08","South - North | C",-274.538194444444
+"mean_counts","2026-12-09","South - North | C",-179.798611111111
+"mean_counts","2026-11-27","South - North | D",-316.309027777778
+"mean_counts","2026-11-28","South - North | D",-311.673611111111
+"mean_counts","2026-11-29","South - North | D",-321.815972222222
+"mean_counts","2026-11-30","South - North | D",-207.84375
+"mean_counts","2026-12-01","South - North | D",-230.430555555555
+"mean_counts","2026-12-02","South - North | D",-245.302083333333
+"mean_counts","2026-12-03","South - North | D",-239.208333333333
+"mean_counts","2026-12-04","South - North | D",-233.868055555556
+"mean_counts","2026-12-05","South - North | D",-249.170138888889
+"mean_counts","2026-12-06","South - North | D",-273.121527777778
+"mean_counts","2026-12-07","South - North | D",-276.319444444445
+"mean_counts","2026-12-08","South - North | D",-248.704861111111
+"mean_counts","2026-12-09","South - North | D",-266.743055555556
+"mean_counts","2026-11-27","C - D | North",-341.315972222222
+"mean_counts","2026-11-28","C - D | North",-314.621527777778
+"mean_counts","2026-11-29","C - D | North",-295.552083333333
+"mean_counts","2026-11-30","C - D | North",-296.729166666667
+"mean_counts","2026-12-01","C - D | North",-283.934027777778
+"mean_counts","2026-12-02","C - D | North",-273.4375
+"mean_counts","2026-12-03","C - D | North",-257.663194444444
+"mean_counts","2026-12-04","C - D | North",-245.270833333333
+"mean_counts","2026-12-05","C - D | North",-246.836805555555
+"mean_counts","2026-12-06","C - D | North",-268.673611111111
+"mean_counts","2026-12-07","C - D | North",-248.180555555556
+"mean_counts","2026-12-08","C - D | North",-106.059027777778
+"mean_counts","2026-12-09","C - D | North",-71.9930555555557
+"mean_counts","2026-11-27","C - D | South",-210.40625
+"mean_counts","2026-11-28","C - D | South",-204.409722222222
+"mean_counts","2026-11-29","C - D | South",-165.402777777778
+"mean_counts","2026-11-30","C - D | South",-293.961805555555
+"mean_counts","2026-12-01","C - D | South",-282.21875
+"mean_counts","2026-12-02","C - D | South",-252.142361111111
+"mean_counts","2026-12-03","C - D | South",-269.472222222222
+"mean_counts","2026-12-04","C - D | South",-283.288194444444
+"mean_counts","2026-12-05","C - D | South",-267.482638888889
+"mean_counts","2026-12-06","C - D | South",-244.423611111111
+"mean_counts","2026-12-07","C - D | South",-236.194444444445
+"mean_counts","2026-12-08","C - D | South",-131.892361111111
+"mean_counts","2026-12-09","C - D | South",14.9513888888891
+"mean_counts","2026-11-27","South - North | pooled",-250.854166666667
+"mean_counts","2026-11-28","South - North | pooled",-256.567708333333
+"mean_counts","2026-11-29","South - North | pooled",-256.741319444444
+"mean_counts","2026-11-30","South - North | pooled",-206.460069444444
+"mean_counts","2026-12-01","South - North | pooled",-229.572916666667
+"mean_counts","2026-12-02","South - North | pooled",-234.654513888889
+"mean_counts","2026-12-03","South - North | pooled",-245.112847222222
+"mean_counts","2026-12-04","South - North | pooled",-252.876736111111
+"mean_counts","2026-12-05","South - North | pooled",-259.493055555556
+"mean_counts","2026-12-06","South - North | pooled",-260.996527777778
+"mean_counts","2026-12-07","South - North | pooled",-270.326388888889
+"mean_counts","2026-12-08","South - North | pooled",-261.621527777777
+"mean_counts","2026-12-09","South - North | pooled",-223.270833333333
+"mean_counts","2026-11-27","C - D | pooled",-275.861111111111
+"mean_counts","2026-11-28","C - D | pooled",-259.515625
+"mean_counts","2026-11-29","C - D | pooled",-230.477430555556
+"mean_counts","2026-11-30","C - D | pooled",-295.345486111111
+"mean_counts","2026-12-01","C - D | pooled",-283.076388888889
+"mean_counts","2026-12-02","C - D | pooled",-262.789930555556
+"mean_counts","2026-12-03","C - D | pooled",-263.567708333333
+"mean_counts","2026-12-04","C - D | pooled",-264.279513888889
+"mean_counts","2026-12-05","C - D | pooled",-257.159722222222
+"mean_counts","2026-12-06","C - D | pooled",-256.548611111111
+"mean_counts","2026-12-07","C - D | pooled",-242.1875
+"mean_counts","2026-12-08","C - D | pooled",-118.975694444445
+"mean_counts","2026-12-09","C - D | pooled",-28.5208333333333
+"mean_counts","2026-11-27","Interaction | D minus C aspect contrast",-130.909722222222
+"mean_counts","2026-11-28","Interaction | D minus C aspect contrast",-110.211805555555
+"mean_counts","2026-11-29","Interaction | D minus C aspect contrast",-130.149305555556
+"mean_counts","2026-11-30","Interaction | D minus C aspect contrast",-2.76736111111131
+"mean_counts","2026-12-01","Interaction | D minus C aspect contrast",-1.7152777777776
+"mean_counts","2026-12-02","Interaction | D minus C aspect contrast",-21.2951388888889
+"mean_counts","2026-12-03","Interaction | D minus C aspect contrast",11.8090277777781
+"mean_counts","2026-12-04","Interaction | D minus C aspect contrast",38.0173611111109
+"mean_counts","2026-12-05","Interaction | D minus C aspect contrast",20.6458333333335
+"mean_counts","2026-12-06","Interaction | D minus C aspect contrast",-24.25
+"mean_counts","2026-12-07","Interaction | D minus C aspect contrast",-11.9861111111111
+"mean_counts","2026-12-08","Interaction | D minus C aspect contrast",25.8333333333335
+"mean_counts","2026-12-09","Interaction | D minus C aspect contrast",-86.9444444444448
+"amplitude","2026-11-27","South - North | C",-2.33333333333326
+"amplitude","2026-11-28","South - North | C",-28.0000000000002
+"amplitude","2026-11-29","South - North | C",42.6666666666665
+"amplitude","2026-11-30","South - North | C",-64.3333333333333
+"amplitude","2026-12-01","South - North | C",-13
+"amplitude","2026-12-02","South - North | C",-15.6666666666667
+"amplitude","2026-12-03","South - North | C",41
+"amplitude","2026-12-04","South - North | C",-4.00000000000023
+"amplitude","2026-12-05","South - North | C",-7.33333333333326
+"amplitude","2026-12-06","South - North | C",-9.99999999999977
+"amplitude","2026-12-07","South - North | C",-42.6666666666665
+"amplitude","2026-12-08","South - North | C",114.666666666667
+"amplitude","2026-12-09","South - North | C",8.33333333333348
+"amplitude","2026-11-27","South - North | D",9.66666666666652
+"amplitude","2026-11-28","South - North | D",7.00000000000023
+"amplitude","2026-11-29","South - North | D",8.66666666666652
+"amplitude","2026-11-30","South - North | D",126
+"amplitude","2026-12-01","South - North | D",7.99999999999977
+"amplitude","2026-12-02","South - North | D",8.33333333333326
+"amplitude","2026-12-03","South - North | D",-18.0000000000002
+"amplitude","2026-12-04","South - North | D",3.33333333333326
+"amplitude","2026-12-05","South - North | D",-10
+"amplitude","2026-12-06","South - North | D",12.3333333333335
+"amplitude","2026-12-07","South - North | D",2.66666666666697
+"amplitude","2026-12-08","South - North | D",60
+"amplitude","2026-12-09","South - North | D",23.3333333333335
+"amplitude","2026-11-27","C - D | North",35.6666666666665
+"amplitude","2026-11-28","C - D | North",37.3333333333335
+"amplitude","2026-11-29","C - D | North",3.33333333333326
+"amplitude","2026-11-30","C - D | North",7.99999999999977
+"amplitude","2026-12-01","C - D | North",17.9999999999998
+"amplitude","2026-12-02","C - D | North",11.3333333333333
+"amplitude","2026-12-03","C - D | North",-7.66666666666697
+"amplitude","2026-12-04","C - D | North",9.33333333333326
+"amplitude","2026-12-05","C - D | North",-5.33333333333326
+"amplitude","2026-12-06","C - D | North",4.00000000000023
+"amplitude","2026-12-07","C - D | North",42.3333333333335
+"amplitude","2026-12-08","C - D | North",148.666666666667
+"amplitude","2026-12-09","C - D | North",57
+"amplitude","2026-11-27","C - D | South",23.6666666666667
+"amplitude","2026-11-28","C - D | South",2.33333333333303
+"amplitude","2026-11-29","C - D | South",37.3333333333333
+"amplitude","2026-11-30","C - D | South",-182.333333333333
+"amplitude","2026-12-01","C - D | South",-3
+"amplitude","2026-12-02","C - D | South",-12.6666666666667
+"amplitude","2026-12-03","C - D | South",51.3333333333333
+"amplitude","2026-12-04","C - D | South",1.99999999999977
+"amplitude","2026-12-05","C - D | South",-2.66666666666652
+"amplitude","2026-12-06","C - D | South",-18.333333333333
+"amplitude","2026-12-07","C - D | South",-3
+"amplitude","2026-12-08","C - D | South",203.333333333333
+"amplitude","2026-12-09","C - D | South",42
+"amplitude","2026-11-27","South - North | pooled",3.66666666666663
+"amplitude","2026-11-28","South - North | pooled",-10.5
+"amplitude","2026-11-29","South - North | pooled",25.6666666666665
+"amplitude","2026-11-30","South - North | pooled",30.8333333333333
+"amplitude","2026-12-01","South - North | pooled",-2.50000000000011
+"amplitude","2026-12-02","South - North | pooled",-3.66666666666674
+"amplitude","2026-12-03","South - North | pooled",11.4999999999999
+"amplitude","2026-12-04","South - North | pooled",-0.333333333333485
+"amplitude","2026-12-05","South - North | pooled",-8.66666666666663
+"amplitude","2026-12-06","South - North | pooled",1.16666666666686
+"amplitude","2026-12-07","South - North | pooled",-19.9999999999998
+"amplitude","2026-12-08","South - North | pooled",87.3333333333334
+"amplitude","2026-12-09","South - North | pooled",15.8333333333335
+"amplitude","2026-11-27","C - D | pooled",29.6666666666666
+"amplitude","2026-11-28","C - D | pooled",19.8333333333333
+"amplitude","2026-11-29","C - D | pooled",20.3333333333333
+"amplitude","2026-11-30","C - D | pooled",-87.1666666666667
+"amplitude","2026-12-01","C - D | pooled",7.49999999999989
+"amplitude","2026-12-02","C - D | pooled",-0.666666666666742
+"amplitude","2026-12-03","C - D | pooled",21.8333333333331
+"amplitude","2026-12-04","C - D | pooled",5.66666666666652
+"amplitude","2026-12-05","C - D | pooled",-3.99999999999989
+"amplitude","2026-12-06","C - D | pooled",-7.1666666666664
+"amplitude","2026-12-07","C - D | pooled",19.6666666666667
+"amplitude","2026-12-08","C - D | pooled",176
+"amplitude","2026-12-09","C - D | pooled",49.5
+"amplitude","2026-11-27","Interaction | D minus C aspect contrast",11.9999999999998
+"amplitude","2026-11-28","Interaction | D minus C aspect contrast",35.0000000000005
+"amplitude","2026-11-29","Interaction | D minus C aspect contrast",-34
+"amplitude","2026-11-30","Interaction | D minus C aspect contrast",190.333333333333
+"amplitude","2026-12-01","Interaction | D minus C aspect contrast",20.9999999999998
+"amplitude","2026-12-02","Interaction | D minus C aspect contrast",24
+"amplitude","2026-12-03","Interaction | D minus C aspect contrast",-59.0000000000002
+"amplitude","2026-12-04","Interaction | D minus C aspect contrast",7.33333333333348
+"amplitude","2026-12-05","Interaction | D minus C aspect contrast",-2.66666666666674
+"amplitude","2026-12-06","Interaction | D minus C aspect contrast",22.3333333333333
+"amplitude","2026-12-07","Interaction | D minus C aspect contrast",45.3333333333335
+"amplitude","2026-12-08","Interaction | D minus C aspect contrast",-54.6666666666667
+"amplitude","2026-12-09","Interaction | D minus C aspect contrast",15
+"mean_spatial_SD","2026-11-27","South - North | C",89.4231052340809
+"mean_spatial_SD","2026-11-28","South - North | C",51.0588047419061
+"mean_spatial_SD","2026-11-29","South - North | C",0.97156603530064
+"mean_spatial_SD","2026-11-30","South - North | C",-100.394022354183
+"mean_spatial_SD","2026-12-01","South - North | C",-157.259030192044
+"mean_spatial_SD","2026-12-02","South - North | C",-154.99475852178
+"mean_spatial_SD","2026-12-03","South - North | C",-90.0527779479901
+"mean_spatial_SD","2026-12-04","South - North | C",-43.4109113874912
+"mean_spatial_SD","2026-12-05","South - North | C",-30.4178125470695
+"mean_spatial_SD","2026-12-06","South - North | C",-44.1504223990864
+"mean_spatial_SD","2026-12-07","South - North | C",-40.0721908013941
+"mean_spatial_SD","2026-12-08","South - North | C",-129.746132853598
+"mean_spatial_SD","2026-12-09","South - North | C",-354.232663240552
+"mean_spatial_SD","2026-11-27","South - North | D",66.5956685154677
+"mean_spatial_SD","2026-11-28","South - North | D",43.7473600151291
+"mean_spatial_SD","2026-11-29","South - North | D",57.278611141337
+"mean_spatial_SD","2026-11-30","South - North | D",140.029481278813
+"mean_spatial_SD","2026-12-01","South - North | D",144.309637529291
+"mean_spatial_SD","2026-12-02","South - North | D",132.491529687924
+"mean_spatial_SD","2026-12-03","South - North | D",117.45138266167
+"mean_spatial_SD","2026-12-04","South - North | D",106.34023198136
+"mean_spatial_SD","2026-12-05","South - North | D",103.872719048563
+"mean_spatial_SD","2026-12-06","South - North | D",111.665222169076
+"mean_spatial_SD","2026-12-07","South - North | D",108.176235991998
+"mean_spatial_SD","2026-12-08","South - North | D",36.6831596375981
+"mean_spatial_SD","2026-12-09","South - North | D",61.5500445257397
+"mean_spatial_SD","2026-11-27","C - D | North",57.4227453462381
+"mean_spatial_SD","2026-11-28","C - D | North",77.4234535808434
+"mean_spatial_SD","2026-11-29","C - D | North",95.5273498487282
+"mean_spatial_SD","2026-11-30","C - D | North",123.416603345314
+"mean_spatial_SD","2026-12-01","C - D | North",180.944945289181
+"mean_spatial_SD","2026-12-02","C - D | North",179.889937099865
+"mean_spatial_SD","2026-12-03","C - D | North",171.109880805175
+"mean_spatial_SD","2026-12-04","C - D | North",166.098390045313
+"mean_spatial_SD","2026-12-05","C - D | North",151.056955388804
+"mean_spatial_SD","2026-12-06","C - D | North",154.668264930221
+"mean_spatial_SD","2026-12-07","C - D | North",149.785599624559
+"mean_spatial_SD","2026-12-08","C - D | North",140.897363833926
+"mean_spatial_SD","2026-12-09","C - D | North",218.454770025094
+"mean_spatial_SD","2026-11-27","C - D | South",80.2501820648513
+"mean_spatial_SD","2026-11-28","C - D | South",84.7348983076205
+"mean_spatial_SD","2026-11-29","C - D | South",39.2203047426919
+"mean_spatial_SD","2026-11-30","C - D | South",-117.006900287682
+"mean_spatial_SD","2026-12-01","C - D | South",-120.623722432154
+"mean_spatial_SD","2026-12-02","C - D | South",-107.596351109839
+"mean_spatial_SD","2026-12-03","C - D | South",-36.3942798044851
+"mean_spatial_SD","2026-12-04","C - D | South",16.3472466764619
+"mean_spatial_SD","2026-12-05","C - D | South",16.7664237931709
+"mean_spatial_SD","2026-12-06","C - D | South",-1.1473796379417
+"mean_spatial_SD","2026-12-07","C - D | South",1.53717283116686
+"mean_spatial_SD","2026-12-08","C - D | South",-25.5319286572699
+"mean_spatial_SD","2026-12-09","C - D | South",-197.327937741198
+"mean_spatial_SD","2026-11-27","South - North | pooled",78.0093868747743
+"mean_spatial_SD","2026-11-28","South - North | pooled",47.4030823785176
+"mean_spatial_SD","2026-11-29","South - North | pooled",29.1250885883188
+"mean_spatial_SD","2026-11-30","South - North | pooled",19.8177294623152
+"mean_spatial_SD","2026-12-01","South - North | pooled",-6.47469633137672
+"mean_spatial_SD","2026-12-02","South - North | pooled",-11.2516144169282
+"mean_spatial_SD","2026-12-03","South - North | pooled",13.6993023568399
+"mean_spatial_SD","2026-12-04","South - North | pooled",31.4646602969343
+"mean_spatial_SD","2026-12-05","South - North | pooled",36.7274532507469
+"mean_spatial_SD","2026-12-06","South - North | pooled",33.7573998849947
+"mean_spatial_SD","2026-12-07","South - North | pooled",34.0520225953019
+"mean_spatial_SD","2026-12-08","South - North | pooled",-46.5314866079998
+"mean_spatial_SD","2026-12-09","South - North | pooled",-146.341309357406
+"mean_spatial_SD","2026-11-27","C - D | pooled",68.8364637055447
+"mean_spatial_SD","2026-11-28","C - D | pooled",81.0791759442319
+"mean_spatial_SD","2026-11-29","C - D | pooled",67.37382729571
+"mean_spatial_SD","2026-11-30","C - D | pooled",3.20485152881605
+"mean_spatial_SD","2026-12-01","C - D | pooled",30.1606114285135
+"mean_spatial_SD","2026-12-02","C - D | pooled",36.1467929950133
+"mean_spatial_SD","2026-12-03","C - D | pooled",67.3578005003449
+"mean_spatial_SD","2026-12-04","C - D | pooled",91.2228183608873
+"mean_spatial_SD","2026-12-05","C - D | pooled",83.9116895909873
+"mean_spatial_SD","2026-12-06","C - D | pooled",76.7604426461394
+"mean_spatial_SD","2026-12-07","C - D | pooled",75.6613862278629
+"mean_spatial_SD","2026-12-08","C - D | pooled",57.682717588328
+"mean_spatial_SD","2026-12-09","C - D | pooled",10.5634161419481
+"mean_spatial_SD","2026-11-27","Interaction | D minus C aspect contrast",-22.8274367186132
+"mean_spatial_SD","2026-11-28","Interaction | D minus C aspect contrast",-7.31144472677707
+"mean_spatial_SD","2026-11-29","Interaction | D minus C aspect contrast",56.3070451060363
+"mean_spatial_SD","2026-11-30","Interaction | D minus C aspect contrast",240.423503632996
+"mean_spatial_SD","2026-12-01","Interaction | D minus C aspect contrast",301.568667721335
+"mean_spatial_SD","2026-12-02","Interaction | D minus C aspect contrast",287.486288209704
+"mean_spatial_SD","2026-12-03","Interaction | D minus C aspect contrast",207.50416060966
+"mean_spatial_SD","2026-12-04","Interaction | D minus C aspect contrast",149.751143368851
+"mean_spatial_SD","2026-12-05","Interaction | D minus C aspect contrast",134.290531595633
+"mean_spatial_SD","2026-12-06","Interaction | D minus C aspect contrast",155.815644568162
+"mean_spatial_SD","2026-12-07","Interaction | D minus C aspect contrast",148.248426793392
+"mean_spatial_SD","2026-12-08","Interaction | D minus C aspect contrast",166.429292491196
+"mean_spatial_SD","2026-12-09","Interaction | D minus C aspect contrast",415.782707766292
