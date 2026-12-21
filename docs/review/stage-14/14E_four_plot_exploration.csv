@@ -1,0 +1,71 @@
+"x","y","plots","rho_four_plots"
+"litter_cm","light_lux",4,0
+"litter_cm","light_no05",4,0.6
+"litter_cm","air1m_to_soil6cm_buffer_pct",4,0.6
+"litter_cm","air1m_to_soil6cm_atten_K",4,0
+"litter_cm","soil6cm_range_K",4,-0.6
+"o_horizon_cm","light_lux",4,-0.8
+"o_horizon_cm","light_no05",4,-0.4
+"o_horizon_cm","air1m_to_soil6cm_buffer_pct",4,-0.4
+"o_horizon_cm","air1m_to_soil6cm_atten_K",4,-0.8
+"o_horizon_cm","soil6cm_range_K",4,0.4
+"ph_water_0_5cm","light_lux",4,-0.4
+"ph_water_0_5cm","light_no05",4,-0.2
+"ph_water_0_5cm","air1m_to_soil6cm_buffer_pct",4,-0.2
+"ph_water_0_5cm","air1m_to_soil6cm_atten_K",4,-0.4
+"ph_water_0_5cm","soil6cm_range_K",4,0.2
+"ph_water_5_15cm","light_lux",4,-0.8
+"ph_water_5_15cm","light_no05",4,-0.4
+"ph_water_5_15cm","air1m_to_soil6cm_buffer_pct",4,-0.4
+"ph_water_5_15cm","air1m_to_soil6cm_atten_K",4,-0.8
+"ph_water_5_15cm","soil6cm_range_K",4,0.4
+"canopy_openness_pct","light_lux",4,0.8
+"canopy_openness_pct","light_no05",4,1
+"canopy_openness_pct","air1m_to_soil6cm_buffer_pct",4,1
+"canopy_openness_pct","air1m_to_soil6cm_atten_K",4,0.8
+"canopy_openness_pct","soil6cm_range_K",4,-1
+"sky_pct","light_lux",4,0.4
+"sky_pct","light_no05",4,0.8
+"sky_pct","air1m_to_soil6cm_buffer_pct",4,0.8
+"sky_pct","air1m_to_soil6cm_atten_K",4,0.4
+"sky_pct","soil6cm_range_K",4,-0.8
+"sky_pct_t100","light_lux",4,0.4
+"sky_pct_t100","light_no05",4,0.8
+"sky_pct_t100","air1m_to_soil6cm_buffer_pct",4,0.8
+"sky_pct_t100","air1m_to_soil6cm_atten_K",4,0.4
+"sky_pct_t100","soil6cm_range_K",4,-0.8
+"sky_pct_t140","light_lux",4,0.4
+"sky_pct_t140","light_no05",4,0.8
+"sky_pct_t140","air1m_to_soil6cm_buffer_pct",4,0.8
+"sky_pct_t140","air1m_to_soil6cm_atten_K",4,0.4
+"sky_pct_t140","soil6cm_range_K",4,-0.8
+"sky_pct_t180","light_lux",4,0.4
+"sky_pct_t180","light_no05",4,0.8
+"sky_pct_t180","air1m_to_soil6cm_buffer_pct",4,0.8
+"sky_pct_t180","air1m_to_soil6cm_atten_K",4,0.4
+"sky_pct_t180","soil6cm_range_K",4,-0.8
+"sample_share_pct_Sandy clay","light_lux",4,0.258198889747161
+"sample_share_pct_Sandy clay","light_no05",4,-0.258198889747161
+"sample_share_pct_Sandy clay","air1m_to_soil6cm_buffer_pct",4,-0.258198889747161
+"sample_share_pct_Sandy clay","air1m_to_soil6cm_atten_K",4,0.258198889747161
+"sample_share_pct_Sandy clay","soil6cm_range_K",4,0.258198889747161
+"sample_share_pct_Sandy clay loam","light_lux",4,-0.774596669241483
+"sample_share_pct_Sandy clay loam","light_no05",4,-0.774596669241483
+"sample_share_pct_Sandy clay loam","air1m_to_soil6cm_buffer_pct",4,-0.774596669241483
+"sample_share_pct_Sandy clay loam","air1m_to_soil6cm_atten_K",4,-0.774596669241483
+"sample_share_pct_Sandy clay loam","soil6cm_range_K",4,0.774596669241483
+"sample_share_pct_Silt loam","light_lux",4,0.774596669241483
+"sample_share_pct_Silt loam","light_no05",4,0.774596669241483
+"sample_share_pct_Silt loam","air1m_to_soil6cm_buffer_pct",4,0.774596669241483
+"sample_share_pct_Silt loam","air1m_to_soil6cm_atten_K",4,0.774596669241483
+"sample_share_pct_Silt loam","soil6cm_range_K",4,-0.774596669241483
+"sample_share_pct_Silty clay","light_lux",4,0
+"sample_share_pct_Silty clay","light_no05",4,0
+"sample_share_pct_Silty clay","air1m_to_soil6cm_buffer_pct",4,0
+"sample_share_pct_Silty clay","air1m_to_soil6cm_atten_K",4,0
+"sample_share_pct_Silty clay","soil6cm_range_K",4,0
+"sample_share_pct_Silty clay loam","light_lux",4,-0.258198889747161
+"sample_share_pct_Silty clay loam","light_no05",4,0.258198889747161
+"sample_share_pct_Silty clay loam","air1m_to_soil6cm_buffer_pct",4,0.258198889747161
+"sample_share_pct_Silty clay loam","air1m_to_soil6cm_atten_K",4,-0.258198889747161
+"sample_share_pct_Silty clay loam","soil6cm_range_K",4,-0.258198889747161
