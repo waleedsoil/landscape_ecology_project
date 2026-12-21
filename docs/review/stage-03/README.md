@@ -16,3 +16,34 @@ For each measurement, A shows plot means with ±1 spatial standard deviation acr
 | Illuminance at 2 m | Single sensor | [B](08B_light_2m_lux.png) |
 
 [Vertical temperature variability](09_vertical_variability.png) shows the average spatial standard deviation over 1,309 timestamps. It describes variation between sensors at each position. Daily temperature range is a separate calculation.
+
+## Review files
+
+[All stages and run instructions](../) · Preliminary results for these four stands only.
+
+### R scripts in run order
+
+- [01_Stage_03_Plot_Dynamics.R](01_Stage_03_Plot_Dynamics.R)
+
+### R figures
+
+- [01A_air_temp_1m_C.png](01A_air_temp_1m_C.png)
+- [01B_air_temp_1m_C.png](01B_air_temp_1m_C.png)
+- [02A_air_temp_15cm_C.png](02A_air_temp_15cm_C.png)
+- [02B_air_temp_15cm_C.png](02B_air_temp_15cm_C.png)
+- [03A_surface_temp_C.png](03A_surface_temp_C.png)
+- [03B_surface_temp_C.png](03B_surface_temp_C.png)
+- [04A_soil_temp_6cm_C.png](04A_soil_temp_6cm_C.png)
+- [04B_soil_temp_6cm_C.png](04B_soil_temp_6cm_C.png)
+- [05A_soil_moisture_raw_counts.png](05A_soil_moisture_raw_counts.png)
+- [05B_soil_moisture_raw_counts.png](05B_soil_moisture_raw_counts.png)
+- [06A_rel_humidity_1m_pct.png](06A_rel_humidity_1m_pct.png)
+- [06B_rel_humidity_1m_pct.png](06B_rel_humidity_1m_pct.png)
+- [07B_air_temp_2m_C.png](07B_air_temp_2m_C.png)
+- [08B_light_2m_lux.png](08B_light_2m_lux.png)
+- [09_vertical_variability.png](09_vertical_variability.png)
+
+### Tables
+
+- [period_summary.csv](period_summary.csv)
+- [plot_series_15min.csv](plot_series_15min.csv)
