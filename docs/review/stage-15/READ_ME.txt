@@ -21,7 +21,7 @@ time zone: Europe/Vienna
 tzcode source: internal
 
 attached base packages:
-[1] stats     graphics  grDevices utils     datasets  methods   base     
+[1] stats     graphics  grDevices utils     datasets  methods   base
 
 loaded via a namespace (and not attached):
-[1] compiler_4.6.2 tools_4.6.2   
+[1] compiler_4.6.2 tools_4.6.2
