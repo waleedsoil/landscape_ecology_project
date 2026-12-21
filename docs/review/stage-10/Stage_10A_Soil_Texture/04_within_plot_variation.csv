@@ -1,0 +1,9 @@
+"scope","plot","n","distinct_classes","most_frequent","max_count","different_pairs","total_pairs","different_percent"
+"All soil samples","N-C",4,1,"Sandy clay loam",4,0,6,0
+"All soil samples","N-D",4,3,"Silty clay loam",2,5,6,83.3333333333333
+"All soil samples","S-C",4,3,"Sandy clay",2,5,6,83.3333333333333
+"All soil samples","S-D",4,2,"Silt loam",3,3,6,50
+"TOMST locations","N-C",3,1,"Sandy clay loam",3,0,3,0
+"TOMST locations","N-D",3,2,"Silty clay loam",2,2,3,66.6666666666667
+"TOMST locations","S-C",3,3,"Sandy clay loam / Sandy clay / Silty clay",1,3,3,100
+"TOMST locations","S-D",3,2,"Silt loam",2,2,3,66.6666666666667

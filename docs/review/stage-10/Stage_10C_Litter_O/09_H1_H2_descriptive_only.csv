@@ -1,0 +1,6 @@
+"prediction","margin_cm","observed_direction"
+"H1 NC highest O",-1.5,"opposite"
+"H1 SD lowest O",1.5,"agrees"
+"H2 C-D North",-1.5,"opposite"
+"H2 C-D South",1.5,"agrees"
+"H2 C-D equal plot",0,"tie"

@@ -1,0 +1,5 @@
+"plot","mean_change","median_change","higher","lower","tied","n_nonzero","exact_two_sided_p","holm_p"
+"N-C",0.055,0.05,2,1,1,3,1,1
+"N-D",0.31,0.295,4,0,0,4,0.125,0.5
+"S-C",0.3575,0.365,3,1,0,4,0.625,1
+"S-D",0.1075,0.09,3,1,0,4,0.625,1
