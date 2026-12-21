@@ -1,0 +1,7 @@
+"path","observation","alternative","scope"
+"Light and RH","Brighter days had lower RH in all stands","Shared weather conditions and temperature","13 days per stand"
+"Light and VPD","Brighter days had higher VPD in all stands","VPD includes both RH and temperature","13 days per stand"
+"Surface to soil","Strongest adjusted alignment at 2-3 h across stands","Smooth autocorrelated series and shared forcing","Tested shifts only"
+"Moisture event","All 12 sensors rose between 16 and 17 CET on Dec 9","Station report time differs from local throughfall","One episode, raw counts"
+"Litter and soil range","Thicker plot litter coincided with smaller soil ranges","Texture, moisture, depth and stand differences","Four stands"
+"Canopy and light","Sky fraction and measured light rankings align better without Dec 5","Solar direction, aspect and image processing","One photograph per stand, SC identity pending"
